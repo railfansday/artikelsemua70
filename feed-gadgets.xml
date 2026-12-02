@@ -4,100 +4,102 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:50:33 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:03:40 -0000</lastBuildDate>
     
             <item>
-                <title>Industry News: Apple is getting this wrong</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apple-is-getting-this-wrong-55219.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apple-is-getting-this-wrong-55219.html</guid>
-                <description>According to recent reports, apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Apple had claimed that they contacted Op...</description>
+                <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-58302.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-58302.html</guid>
+                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. According to recent reports, in November, we launched the Sora Android app to the world, giving anyone with an Android device the ability to turn a short p...</description>
             </item>
             <item>
-                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-54954.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-54954.html</guid>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-58100.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-58100.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-54618.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-54618.html</guid>
-                <description>Industry observers note that last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but w...</description>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-57929.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-57929.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>AWS Device Farm now supports Android emulators and iOS simulators</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/aws-device-farm-now-supports-android-emulators-and-ios-simulators-54594.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/aws-device-farm-now-supports-android-emulators-and-ios-simulators-54594.html</guid>
-                <description>AWS Device Farm, a service for testing mobile and web apps, now supports Android emulators and iOS simulators alongside real devices for automated and manual testing, enabling faster testing at scale early in your development pipeline. With virtual devices, you can shift testing ...</description>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-57874.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-57874.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>PULSE: Single-Pass Pixel-Level Uncertainty for Medical Image-to-Image Models with a Beta Output Head</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/pulse-single-pass-pixel-level-uncertainty-for-medical-image-to-im-57244.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/pulse-single-pass-pixel-level-uncertainty-for-medical-image-to-im-57244.html</guid>
+                <description>arXiv:2611.36411v1 Announce Type: cross 
+Abstract: Medical image-to-image models, such as those used for low-dose CT denoising and nucleus segmentation, produce dense predictions without indicating where those predictions may be unreliable. A clinician reviewing a denoised scan t...</description>
+            </item>
+            <item>
+                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-56987.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-56987.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Evolving Pixel-Based Game Agent: Generalizable Strategy Learning from Open-World Exploration</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/evolving-pixel-based-game-agent-generalizable-strategy-learning-f-56738.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/evolving-pixel-based-game-agent-generalizable-strategy-learning-f-56738.html</guid>
+                <description>arXiv:2611.36945v1 Announce Type: latest 
+Abstract: Enabling agents to autonomously master complex, open-ended environments with minimal human preparation is a critical step toward general-purpose agents. However, existing approaches often rely on labor-intensive task-specific pr...</description>
+            </item>
+            <item>
+                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-56515.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-56515.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but weren't always sure how to get...</description>
             </item>
             <item>
                 <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--54581.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--54581.html</guid>
-                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Recent findings suggest that say a customer calls your support line. First, you want to know what they mentioned (speech recognition). Th...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--56498.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--56498.html</guid>
+                <description>In a recent development, language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Recent findings suggest that say a customer calls your support line. First, you want to know what they said (spe...</description>
             </item>
             <item>
-                <title>After 15 months with GrapheneOS, I won't go back to stock Android</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android-54459.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android-54459.html</guid>
-                <description>It has been revealed that when I’m standing in line at the grocery store checkout, I still reach for the card in my wallet, not my phone. After 15 months of daily-driving GrapheneOS, a privacy- and security-focused build of Android, on a Pixel 9a, then a Pixel 10, that’s my bigge...</description>
-            </item>
-            <item>
-                <title>Breaking: The Best Black Friday Action Camera Deals (2026)</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-the-best-black-friday-action-camera-deals-2026-54455.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-the-best-black-friday-action-camera-deals-2026-54455.html</guid>
-                <description>Action cameras can capture those moments when you don’t want to risk damage to your phone or mirrorless camera. Whether you need one strapped to your head before you leap into the void on your next bungee jump or want something waterproof to film the kids in the pool, there’s a B...</description>
-            </item>
-            <item>
-                <title>Tech Report: Setting Up Apple’s Newly introduced Parental Controls Was an Absolute Bloody Nightmare</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-setting-up-apples-newly-introduced-parental-controls--54434.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-setting-up-apples-newly-introduced-parental-controls--54434.html</guid>
-                <description>Recent findings suggest that I had such high hopes. When Apple invited WIRED to its London HQ over the summer for a preview of the much-anticipated overhaul of child safety and kids accounts, a key part of its iOS 27 rollout, the carefully curated stroll through the much-improved...</description>
-            </item>
-            <item>
-                <title>Apple launches its first (RED) products in three years</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-launches-its-first-red-products-in-three-years-54426.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-launches-its-first-red-products-in-three-years-54426.html</guid>
+                <title>Industry News: Apple releases its first (RED) products in three years</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apple-releases-its-first-red-products-in-three-year-56341.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apple-releases-its-first-red-products-in-three-year-56341.html</guid>
                 <description>After a three-year pause, Apple has released (RED) versions of several of its products, including the Apple Watch Series 12. (RED), also known as (PRODUCT)RED, is an initiative from the nonprofit The ONE Campaign that partners with businesses to raise money for HIV/AIDS programs ...</description>
             </item>
             <item>
-                <title>Industry News: I Found the Best Cyber Monday Phone Deals (2026): Last Chance for up to 50% Off</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-i-found-the-best-cyber-monday-phone-deals-2026-last-54399.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-i-found-the-best-cyber-monday-phone-deals-2026-last-54399.html</guid>
-                <description>Sources indicate that we see tempting Cyber Monday phone deals every year, and 2026 is no exception. I spotted several phones we have tested and already recommend at a cheaper price than usual, and collected them below. A few of these made our absolute best Cyber Monday deals, bu...</description>
-            </item>
-            <item>
-                <title>Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-54348.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-54348.html</guid>
-                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? The race to scale language models â and the agent ecosystem around them â is white...</description>
+                <title>Upcoming Android drop makes it easier to multitask, share photos, and keep up with email</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/upcoming-android-drop-makes-it-easier-to-multitask-share-photos-a-56321.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/upcoming-android-drop-makes-it-easier-to-multitask-share-photos-a-56321.html</guid>
+                <description>Google is sneaking in one more spate of Android updates before the year is out. Google has declared two updates today, one limited to Android 17 devices and the other rolling out to a wider range of phones and tablets. No matter what Android you’ve got in your hand, there’s proba...</description>
             </item>
             <item>
                 <title>Last Call for Black Friday iPad Deals (2026): Save Up to $150</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/last-call-for-black-friday-ipad-deals-2026-save-up-to-150-54347.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/last-call-for-black-friday-ipad-deals-2026-save-up-to-150-54347.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/last-call-for-black-friday-ipad-deals-2026-save-up-to-150-56296.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/last-call-for-black-friday-ipad-deals-2026-save-up-to-150-56296.html</guid>
                 <description>Industry observers note that there’s no denying that 2026 has been a slower year for the iPad lineup. Only the iPad Air and iPad Mini received updates (with nothing newly introduced for the iPad or iPad Pro since 2025), and in June, the entire lineup saw a painful $100 or $200 pr...</description>
             </item>
             <item>
+                <title>Cyber Monday iPhone deals: Free iPhone 18 Pro, discounted iPhone Duo</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/cyber-monday-iphone-deals-free-iphone-18-pro-discounted-iphone-du-56288.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/cyber-monday-iphone-deals-free-iphone-18-pro-discounted-iphone-du-56288.html</guid>
+                <description>According to recent reports, if you’ve been waiting for the right time to upgrade to a latest iPhone, now’s your chance. The Black Friday deals are in full swing, meaning you can save hundreds on unlocked phones, or potentially pick one up for free with a new line or trade-in. Al...</description>
+            </item>
+            <item>
+                <title>Tech Report: The Pixel 11 Pro XL comes with a free tablet and smartwatch for Cyber Monday</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-the-pixel-11-pro-xl-comes-with-a-free-tablet-and-smar-56286.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-the-pixel-11-pro-xl-comes-with-a-free-tablet-and-smar-56286.html</guid>
+                <description>Sources indicate that if you’re a Pixel user looking to upgrade your entire lineup of gadgets, Verizon’s got a Cyber Monday deal that you won’t want to miss. For customers on the carrier’s Simplicity Plan, the Google Pixel 11 Pro XL is already $580 off, which drops the price down...</description>
+            </item>
+            <item>
                 <title>Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/last-call-for-apple-cyber-monday-deals-2026-airpods-ipads-macbook-54335.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/last-call-for-apple-cyber-monday-deals-2026-airpods-ipads-macbook-54335.html</guid>
-                <description>Sources indicate that apple gear goes hand in hand with holiday sales. WIRED readers love opportunities to save on MacBooks, iPads, AirPods, and other gadgets—and while discounts on Apple products aren’t especially rare, Apple Cyber Monday deals do usually drop these sought-after...</description>
-            </item>
-            <item>
-                <title>Breaking: Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off (2026)</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-last-chance-the-best-cyber-monday-macbook-deals-take-up--54331.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-last-chance-the-best-cyber-monday-macbook-deals-take-up--54331.html</guid>
-                <description>Recent findings suggest that nearly every MacBook in the lineup is on sale for Cyber Monday, with some at their lowest prices we’ve seen in the past six months. That includes new rock-bottom prices on the MacBook Air, MacBook Neo, and newly launched M6 MacBook Pro. But these deal...</description>
-            </item>
-            <item>
-                <title>Apple Music’s Replay 2026 launches alongside newly introduced ‘Replay All Time’ dashboard</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-musics-replay-2026-launches-alongside-newly-introduced-repl-54301.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-musics-replay-2026-launches-alongside-newly-introduced-repl-54301.html</guid>
-                <description>Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with Spotify Wrapped, and YouTube Music, which offers a similar experience. According to recent reports, artists on Apple Music can also access year-over-year l...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/last-call-for-apple-cyber-monday-deals-2026-airpods-ipads-macbook-56285.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/last-call-for-apple-cyber-monday-deals-2026-airpods-ipads-macbook-56285.html</guid>
+                <description>Apple gear goes hand in hand with holiday sales. WIRED readers love opportunities to save on MacBooks, iPads, AirPods, and other gadgets—and while discounts on Apple products aren’t especially rare, Apple Cyber Monday deals do usually drop these sought-after items to their lowest...</description>
             </item>
 </channel>
 </rss>
