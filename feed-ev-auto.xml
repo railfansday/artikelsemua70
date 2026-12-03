@@ -4,8 +4,44 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 02:03:40 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:03:52 -0000</lastBuildDate>
     
+            <item>
+                <title>Building an autonomous financial analyst with o1 and o3-mini</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-60153.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-60153.html</guid>
+                <description>Recent findings suggest that endex⁠(opens in a new window), an AI platform for financial firms, is developing an AI Analyst that retrieves, synthesizes, and reasons through complex financial data. They work closely with OpenAI to reinvent the workflow of investment professionals....</description>
+            </item>
+            <item>
+                <title>Breaking: DevRev delivers autonomous self-service with GPT-6.1 Sol</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-devrev-delivers-autonomous-self-service-with-gpt-61-sol-59643.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-devrev-delivers-autonomous-self-service-with-gpt-61-sol-59643.html</guid>
+                <description>DevRev uses GPT‑6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service. DevRev⁠(opens in a upcoming window) built Computer and Operator to help service and operations teams carry even the hardest customer and employee requests through ...</description>
+            </item>
+            <item>
+                <title>Partnering with Waymo to Reshape how the World Moves</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-58772.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-58772.html</guid>
+                <description>1,190,000. Thatâs the number of road traffic deaths in a year. They are a leading cause of death for children and young adults worldwide. Ninety percent. Thatâs the reduction in serious injury crashes Waymo has achieved across 127 million fully autonomous miles. The technolog...</description>
+            </item>
+            <item>
+                <title>Partnering with Empirik: Building the Autonomous Infrastructure Engineer</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-58712.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-58712.html</guid>
+                <description>Sources indicate that change has always been the fundamental operational signal in infrastructure. Empirik is turning that signal into the foundation for autonomous, agentic infrastructure engineering. Change has always been the fundamental operational signal in infrastructure. E...</description>
+            </item>
+            <item>
+                <title>Latest Update: Waymo is opening its robotaxi services to teens in 6 more cities</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-waymo-is-opening-its-robotaxi-services-to-teens-in--58669.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-waymo-is-opening-its-robotaxi-services-to-teens-in--58669.html</guid>
+                <description>Recent findings suggest that waymo noted Wednesday it is expanding a program that allows teenagers as young as 13 to hail its robotaxis in six latest U.S. cities, the latest example of the Alphabet-owned tech giant seeking new customers. It has been revealed that the company said...</description>
+            </item>
+            <item>
+                <title>SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/spacex-tesla-merger-is-getting-closerand-with-it-a-18-billion-bit-58596.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/spacex-tesla-merger-is-getting-closerand-with-it-a-18-billion-bit-58596.html</guid>
+                <description>Live probabilities from Myriad. Odds are not certainty. → Read original article...</description>
+            </item>
             <item>
                 <title>Tech Report: CARLA-GS: Decoupling Representation, Reasoning, and Physics Simulation for Autonomous Driving Corner-Case Synthesis</title>
                 <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-carla-gs-decoupling-representation-reasoning-and-phys-57972.html</link>
@@ -19,92 +55,6 @@ Abstract: Safety evaluation for autonomous driving is dominated by rare, safety-
                 <guid>https://railfansday.github.io/artikelsemua70/artikel/guidedwam-training-free-energy-guidance-for-world-action-models-i-57701.html</guid>
                 <description>According to recent reports, arXiv:2611.07912v2 Announce Type: replace 
 Abstract: World action models (WAMs) for autonomous driving couple the driving policy and the visual world model in a single generative network whose objectives are fixed post-training. Conditioning on a new ...</description>
-            </item>
-            <item>
-                <title>Industry News: IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-iradidino-radiometric-variation-aware-domain-genera-57383.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-iradidino-radiometric-variation-aware-domain-genera-57383.html</guid>
-                <description>Industry observers note that arXiv:2611.37092v1 Announce Type: cross 
-Abstract: Cross-dataset UAV-borne thermal infrared vehicle detection suffers from radiometric shifts and complex background interference, which alter vehicle responses and create false local features, degrading...</description>
-            </item>
-            <item>
-                <title>BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/boschdreams-7v-controllable-surround-view-video-world-model-for-l-57236.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/boschdreams-7v-controllable-surround-view-video-world-model-for-l-57236.html</guid>
-                <description>Recent findings suggest that arXiv:2611.36334v1 Announce Type: cross 
-Abstract: Closed-loop validation of autonomous driving requires surround-camera video streams that preserve 3D geometric coherence across overlapping views, remain visually stable over multi-minute rollouts, re...</description>
-            </item>
-            <item>
-                <title>A 360 Vision Dataset for Two-Wheeler-Centric Autonomous Driving in Mixed Traffic</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/a-360-vision-dataset-for-two-wheeler-centric-autonomous-driving-i-57131.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/a-360-vision-dataset-for-two-wheeler-centric-autonomous-driving-i-57131.html</guid>
-                <description>arXiv:2611.35802v1 Announce Type: cross 
-Abstract: A scooter observes traffic from a low viewpoint that tilts through turns, with nearby road people visible beside and behind the rider. We introduce Indi2Go, a dataset of Indian mixed traffic collected from an electric scooter equ...</description>
-            </item>
-            <item>
-                <title>Tech Report: DevRev delivers autonomous self-service with GPT-6.1 Sol</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-devrev-delivers-autonomous-self-service-with-gpt-61-s-57068.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-devrev-delivers-autonomous-self-service-with-gpt-61-s-57068.html</guid>
-                <description>DevRev uses GPT‑6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service. Sources indicate that devRev⁠(opens in a fresh window) built Computer and Operator to help service and operations teams carry even the hardest customer and employe...</description>
-            </item>
-            <item>
-                <title>Integrating Simulation and Machine Learning for Autonomous Aerial Combat Agents</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/integrating-simulation-and-machine-learning-for-autonomous-aerial-57047.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/integrating-simulation-and-machine-learning-for-autonomous-aerial-57047.html</guid>
-                <description>arXiv:2611.35490v1 Announce Type: cross 
-Abstract: This work presents a research framework that brings together detailed simulation and machine learning to improve decision support and autonomy for aerial vehicles, with beyond-visual-range (BVR) air combat as a specific case stud...</description>
-            </item>
-            <item>
-                <title>Industry News: Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-vehicle-dynamics-aware-motion-planning-for-pothole--56963.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-vehicle-dynamics-aware-motion-planning-for-pothole--56963.html</guid>
-                <description>Recent findings suggest that arXiv:2611.35065v1 Announce Type: cross 
-Abstract: Potholes, recognized as the second most frequent pre-crash event, compromise traffic safety, vehicle structural integrity, and ride comfort. Existing countermeasures, primarily active suspension contr...</description>
-            </item>
-            <item>
-                <title>Fixed modal compression makes delay-augmented covariance estimable for motor-imagery EEG decoding: a cross-disciplinary benchmark</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/fixed-modal-compression-makes-delay-augmented-covariance-estimabl-56918.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/fixed-modal-compression-makes-delay-augmented-covariance-estimabl-56918.html</guid>
-                <description>arXiv:2611.34959v1 Announce Type: cross 
-Abstract: Motor-imagery EEG decoders usually rely on spatial filters, band powers or covariance matrices. A delay-augmented covariance matrix (ACM) adds short-lag dynamics to that object but grows quadratically with channel count and becom...</description>
-            </item>
-            <item>
-                <title>CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/cytocoscientist-within-task-recursive-self-improvement-for-autono-56861.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/cytocoscientist-within-task-recursive-self-improvement-for-autono-56861.html</guid>
-                <description>In a recent development, arXiv:2611.37495v1 Announce Type: newly introduced 
-Abstract: We present CytoCoScientist, an autonomous biological research system built for long-horizon scientific exploration that realizes within-task recursive self-improvement (RSI) under fixed model p...</description>
-            </item>
-            <item>
-                <title>Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/agree-to-disagree-multimodal-autonomous-negotiation-and-calibrati-56750.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/agree-to-disagree-multimodal-autonomous-negotiation-and-calibrati-56750.html</guid>
-                <description>arXiv:2611.36986v1 Announce Type: upcoming 
-Abstract: Learning high-quality multimodal entity representations is essential for advancing reasoning tasks such as multimodal knowledge graph completion (MMKGC). However, rigid alignment in existing fusion strategies can bias represen...</description>
-            </item>
-            <item>
-                <title>Partnering with Waymo to Reshape how the World Moves</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-56279.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-56279.html</guid>
-                <description>Recent findings suggest that 1,190,000. Thatâs the number of road traffic deaths in a year. They are a leading cause of death for children and young adults worldwide. In a recent development, ninety percent. Thatâs the reduction in serious injury crashes Waymo has achieved ac...</description>
-            </item>
-            <item>
-                <title>Breaking: Partnering with Empirik: Building the Autonomous Infrastructure Engineer</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-partnering-with-empirik-building-the-autonomous-infrastr-56197.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-partnering-with-empirik-building-the-autonomous-infrastr-56197.html</guid>
-                <description>Change has always been the fundamental operational signal in infrastructure. Empirik is turning that signal into the foundation for autonomous, agentic infrastructure engineering. Change has always been the fundamental operational signal in infrastructure. Empirik is turning that...</description>
-            </item>
-            <item>
-                <title>Tariffs and taxes push battery prices up, but maybe not for long</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long-56141.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long-56141.html</guid>
-                <description>Lithium-ion battery prices increased last year for only the second time since BloombergNEF started tracking them in 2010. Industry observers note that the organization reports that lithium-ion pack costs went up from $111 per kilowatt-hour in 2025 to $117 per kilowatt-hour this y...</description>
-            </item>
-            <item>
-                <title>Latest Update: SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-spacex-tesla-merger-is-getting-closerand-with-it-a--56073.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-spacex-tesla-merger-is-getting-closerand-with-it-a--56073.html</guid>
-                <description>Recent findings suggest that live probabilities from Myriad. Odds are not certainty. → Read original article...</description>
             </item>
 </channel>
 </rss>
