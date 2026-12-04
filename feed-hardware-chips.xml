@@ -4,96 +4,96 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 07:03:52 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:49:17 -0000</lastBuildDate>
     
             <item>
-                <title>Extensions and limitations of the neural GPU</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-60647.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-60647.html</guid>
-                <description>The Neural GPU is a recent model that can learn algorithms such as multi-digit binary addition and binary multiplication in a way that generalizes to inputs of arbitrary length. We show that there are two simple ways of improving the performance of the Neural GPU: by carefully de...</description>
-            </item>
-            <item>
-                <title>Block-sparse GPU kernels</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/block-sparse-gpu-kernels-60594.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/block-sparse-gpu-kernels-60594.html</guid>
-                <description>It has been revealed that we’re releasing highly-optimized GPU kernels for an underexplored class of neural network architectures: networks with block-sparse weights. Depending on the chosen sparsity, these kernels can run orders of magnitude faster than cuBLAS or cuSPARSE. We’ve...</description>
-            </item>
-            <item>
-                <title>Introducing Triton: Open-source GPU programming for neural networks</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-triton-open-source-gpu-programming-for-neural-network-60481.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-triton-open-source-gpu-programming-for-neural-network-60481.html</guid>
-                <description>We’re releasing Triton 1.0, an open-source Python-like programming language which enables researchers with no CUDA experience to write highly efficient GPU code—most of the time on par with what an expert would be able to produce. Sources indicate that triton makes it possible to...</description>
-            </item>
-            <item>
-                <title>How NVIDIA engineers and researchers build with Codex</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-60016.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-60016.html</guid>
-                <description>Teams use Codex with GPT‑5.5 to ship production systems and turn research ideas into runnable experiments. Speed improvement in end-to-end research workflows. Sources indicate that at NVIDIA, engineers are using Codex as their default tool for complex engineering work, and to run...</description>
-            </item>
-            <item>
-                <title>Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-governme-59813.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-governme-59813.html</guid>
-                <description>Live probabilities from Myriad. Odds are not certainty. → Read original article...</description>
-            </item>
-            <item>
-                <title>Industry News: US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-us-lawmaker-blasts-nvidias-top-lawyer-for-alarming--59664.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-us-lawmaker-blasts-nvidias-top-lawyer-for-alarming--59664.html</guid>
-                <description>John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’. → Read original article...</description>
-            </item>
-            <item>
-                <title>Breaking: Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-arm-ceo-clinches-pay-deal-worth-hundreds-of-millions-aft-59570.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-arm-ceo-clinches-pay-deal-worth-hundreds-of-millions-aft-59570.html</guid>
-                <description>Rene Haas’s package at chip group could make him among highest-paid bosses in US. → Read original article...</description>
-            </item>
-            <item>
                 <title>Scaling-up BERT Inference on CPU (Part 1)</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/scaling-up-bert-inference-on-cpu-part-1-59498.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/scaling-up-bert-inference-on-cpu-part-1-59498.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/scaling-up-bert-inference-on-cpu-part-1-62508.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/scaling-up-bert-inference-on-cpu-part-1-62508.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-scaling-up-bert-like-model-inference-on-modern-cpu--59481.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-scaling-up-bert-like-model-inference-on-modern-cpu--59481.html</guid>
+                <title>Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-62489.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-62489.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
                 <title>Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-59479.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-59479.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-62487.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-62487.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Optimize and deploy with Optimum-Intel and OpenVINO GenAI</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/optimize-and-deploy-with-optimum-intel-and-openvino-genai-59430.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/optimize-and-deploy-with-optimum-intel-and-openvino-genai-59430.html</guid>
+                <title>Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-62411.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-62411.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Introducing the AMD 5th Gen EPYC™ CPU</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-amd-5th-gen-epyc-cpu-59417.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-amd-5th-gen-epyc-cpu-59417.html</guid>
+                <title>Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerate-your-models-with-optimum-intel-and-openvino-62340.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerate-your-models-with-optimum-intel-and-openvino-62340.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Breaking: Controlling Language Model Generation with NVIDIA's LogitsProcessorZoo</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-controlling-language-model-generation-with-nvidias-logit-59378.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-controlling-language-model-generation-with-nvidias-logit-59378.html</guid>
+                <title>Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-62316.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-62316.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Visualize and understand GPU memory in PyTorch</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/visualize-and-understand-gpu-memory-in-pytorch-59377.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/visualize-and-understand-gpu-memory-in-pytorch-59377.html</guid>
+                <title>Breaking: Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 1</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-accelerating-pytorch-transformers-with-intel-sapphire-ra-62308.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-accelerating-pytorch-transformers-with-intel-sapphire-ra-62308.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Introducing AutoRound: Intel’s Advanced Quantization for LLMs and VLMs</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-autoround-intels-advanced-quantization-for-llms-and-v-59307.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-autoround-intels-advanced-quantization-for-llms-and-v-59307.html</guid>
+                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 2</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-62287.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-62287.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Industry News: Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-g-62260.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-g-62260.html</guid>
+                <description>We are excited to officially release the integration of trl with peft to make Large Language Model (LLM) fine-tuning with Reinforcement Learning more accessible to anyone! In this post, we explain why this is a competitive alternative to existing fine-tuning approaches. Note peft...</description>
+            </item>
+            <item>
+                <title>Industry News: Accelerating Stable Diffusion Inference on Intel CPUs</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-accelerating-stable-diffusion-inference-on-intel-cp-62251.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-accelerating-stable-diffusion-inference-on-intel-cp-62251.html</guid>
+                <description>Recently, we introduced the latest generation of Intel Xeon CPUs (code name Sapphire Rapids), its newly introduced hardware features for deep learning acceleration, and how to use them to accelerate distributed fine-tuning and inference for natural language processing Transformer...</description>
+            </item>
+            <item>
+                <title>Tech Report: Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-optimizing-stable-diffusion-for-intel-cpus-with-nncf--62202.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-optimizing-stable-diffusion-for-intel-cpus-with-nncf--62202.html</guid>
+                <description>Latent Diffusion models are game changers when it comes to solving text-to-image generation problems. Stable Diffusion is one of the most famous examples that got wide adoption in the community and industry. The idea behind the Stable Diffusion model is simple and compelling: you...</description>
+            </item>
+            <item>
+                <title>Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-62184.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-62184.html</guid>
+                <description>In a recent development, whether language models, large language models, or foundation models, transformers require significant computation for pre-training, fine-tuning, and inference. To help developers and organizations get the most performance bang for their infrastructure bu...</description>
+            </item>
+            <item>
+                <title>Fine-tuning Stable Diffusion models on Intel CPUs</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-62156.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-62156.html</guid>
+                <description>In a recent development, diffusion models helped popularize generative AI thanks to their uncanny ability to generate photorealistic images from text prompts. These models have now found their way into enterprise use cases like synthetic data generation or content creation. The H...</description>
+            </item>
+            <item>
+                <title>AMD + 🤗: Large Language Models Out-of-the-Box Acceleration with AMD GPU</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-62057.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-62057.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Accelerate StarCoder with 🤗 Optimum Intel on Xeon: Q8/Q4 and Speculative Decoding</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-62029.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-62029.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
 </channel>

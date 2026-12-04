@@ -4,100 +4,100 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 07:03:52 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:49:17 -0000</lastBuildDate>
     
             <item>
-                <title>Breaking: Apple is getting this wrong</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-is-getting-this-wrong-59882.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-is-getting-this-wrong-59882.html</guid>
-                <description>According to recent reports, apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. It has been revealed that apple had clai...</description>
-            </item>
-            <item>
-                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-59186.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-59186.html</guid>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-62321.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-62321.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-anylanguagemodel-10-one-year-of-local-models-on-app-59002.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-anylanguagemodel-10-one-year-of-local-models-on-app-59002.html</guid>
-                <description>According to recent reports, last November, we introduced AnyLanguageModel on this blog:
+                <title>Latest Update: Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-faster-stable-diffusion-with-core-ml-on-iphone-ipad-62178.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-faster-stable-diffusion-with-core-ml-on-iphone-ipad-62178.html</guid>
+                <description>Sources indicate that WWDC’23 (Apple Worldwide Developers Conference) was held last week. A lot of the news focused on the Vision Pro announcement during the keynote, but there’s much more to it. Like every year, WWDC week is packed with more than 200 technical sessions that dive...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-62130.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-62130.html</guid>
+                <description>I have a lot of respect for iOS/Mac developers. I started writing apps for iPhones in 2007, when not even APIs or documentation existed. The upcoming devices adopted some unfamiliar decisions in the constraint space, with a combination of power, screen real estate, UI idioms, net...</description>
+            </item>
+            <item>
+                <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-62086.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-62086.html</guid>
+                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. In a recent development, in November, we rolled out the Sora Android app to the world, giving anyone with an Android device the ability to turn a short pro...</description>
+            </item>
+            <item>
+                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-61499.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-61499.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-61183.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-61183.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but w...</description>
+but weren't always sure how to get...</description>
             </item>
             <item>
                 <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--58995.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--58995.html</guid>
-                <description>In a recent development, language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Recent findings suggest that say a customer calls your support line. First, you want to know what they said (spe...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--61153.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--61153.html</guid>
+                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they said (speech recognition). Then, you want to decide where to se...</description>
             </item>
             <item>
-                <title>Tech Report: Newly introduced Android drop makes it easier to multitask, share photos, and keep up with email</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-newly-introduced-android-drop-makes-it-easier-to-mult-58941.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-newly-introduced-android-drop-makes-it-easier-to-mult-58941.html</guid>
-                <description>Google is sneaking in one more spate of Android updates before the year is out. Google has declared two updates today, one limited to Android 17 devices and the other rolling out to a wider range of phones and tablets. No matter what Android you’ve got in your hand, there’s proba...</description>
+                <title>Industry News: Best Cyber Monday phone deals still live: Up to 33% off iPhones, Pixels and more</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-best-cyber-monday-phone-deals-still-live-up-to-33-o-60967.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-best-cyber-monday-phone-deals-still-live-up-to-33-o-60967.html</guid>
+                <description>It has been revealed that cyber Monday may be over, but you haven’t completely missed your chance to snag a new phone at a great price. You can still find some serious discounts at retailers like Amazon and Best Buy, as well as major carriers, which means you can save hundreds on...</description>
             </item>
             <item>
-                <title>Cyber Monday 2026 at Walmart: Deals on Nintendo, Apple and more are still live</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/cyber-monday-2026-at-walmart-deals-on-nintendo-apple-and-more-are-58826.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/cyber-monday-2026-at-walmart-deals-on-nintendo-apple-and-more-are-58826.html</guid>
-                <description>Even though Cyber Monday has officially passed, the deals are still going strong at Walmart. Its sale runs through Dec. 2, which means you’ve still got a few days left to take advantage of some serious savings on everyting from earbuds and gaming consoles to kitchen essentials. A...</description>
-            </item>
-            <item>
-                <title>7 Best Android Phones of 2026, Tested and Reviewed</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/7-best-android-phones-of-2026-tested-and-reviewed-58763.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/7-best-android-phones-of-2026-tested-and-reviewed-58763.html</guid>
-                <description>Industry observers note that the best Android phone means something different to everyone. It’s hard to find one that meets every need, but chances are there’s a latest smartphone that comes close to what you’re looking for. From the bottomless pit of phone choices, our favorite ...</description>
-            </item>
-            <item>
-                <title>The Best Samsung Phones of 2026: Ultra, Fold, Budget</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/the-best-samsung-phones-of-2026-ultra-fold-budget-58759.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-best-samsung-phones-of-2026-ultra-fold-budget-58759.html</guid>
-                <description>It has been revealed that there’s the iPhone, and then there are Samsung Galaxy phones—the two most popular phone brands in the US. But whereas Apple is the sole organization behind the iOS mobile operating system, even the best Samsung phones face stiff competition in the Androi...</description>
+                <title>The 10 most popular Black Friday/Cyber Monday deals you actually bought: Disney+, Brick, iPad &amp; more</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/the-10-most-popular-black-fridaycyber-monday-deals-you-actually-b-60965.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-10-most-popular-black-fridaycyber-monday-deals-you-actually-b-60965.html</guid>
+                <description>In a recent development, black Friday and Cyber Monday are over, but you can still find deals at major retailers like Amazon, Walmart, Best Buy, Target, and more, and we’ve been tracking what our readers are actually buying. This Cyber Week, streaming deals have been beloved by r...</description>
             </item>
             <item>
                 <title>Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-58749.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-58749.html</guid>
-                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? The race to scale language models â and the agent ecosystem around them â is white...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-60955.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-60955.html</guid>
+                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? In a recent development, the race to scale language models â and the agent ecosystem...</description>
             </item>
             <item>
                 <title>20% Off Samsung Promo Code | December 2026</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/20-off-samsung-promo-code-december-2026-58726.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/20-off-samsung-promo-code-december-2026-58726.html</guid>
-                <description>Recent findings suggest that samsung makes everything from smartphones and gaming monitors to smart TVs and kitchen appliances. I'm always looking for a sale (I’m assuming you are, too), and I've found the best Samsung promo codes and special offers to help you save big on your m...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/20-off-samsung-promo-code-december-2026-60954.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/20-off-samsung-promo-code-december-2026-60954.html</guid>
+                <description>Industry observers note that samsung makes everything from smartphones and gaming monitors to smart TVs and kitchen appliances. I'm always looking for a sale (I’m assuming you are, too), and I've found the best Samsung promo codes and special offers to help you save substantial o...</description>
             </item>
             <item>
-                <title>Android’s latest voice broadcasting feature could make noisy places more accessible</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/androids-latest-voice-broadcasting-feature-could-make-noisy-place-58685.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/androids-latest-voice-broadcasting-feature-could-make-noisy-place-58685.html</guid>
-                <description>With the release of Android 17’s latest update, Google is expanding its support for Auracast, a Bluetooth Low Energy (BLE) technology that lets a single device transmit audio to multiple receiving devices at once. On Android 17, the manufacturer claims users will now be able to b...</description>
+                <title>Apple latest (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-latest-red-lineup-includes-airpods-homepod-and-airtag-but-t-60784.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-latest-red-lineup-includes-airpods-homepod-and-airtag-but-t-60784.html</guid>
+                <description>According to recent reports, apple is marking World AIDS Day on Tuesday with the release of five new RED-branded products — the HomePod mini 2, Apple Watch Series 12, AirTag with FineWoven Key Ring, AirPods Pro 3 with Wrist Strap, and AirPods Max 2. Apple’s most iconic product – ...</description>
             </item>
             <item>
-                <title>Industry News: Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apples-rocky-iphone-duo-rollout-continues-with-scre-58667.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apples-rocky-iphone-duo-rollout-continues-with-scre-58667.html</guid>
-                <description>Sources indicate that apple’s iPhone Duo has been one of the most hotly anticipated tech releases this year, but its arrival has not come without hiccups. The foldable phone, which represents Apple’s first entrance into that market, has suffered a rash of screen cracks that the c...</description>
+                <title>Breaking: The iPhone Duo is outselling better foldables from Samsung – but why?</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-the-iphone-duo-is-outselling-better-foldables-from-samsu-60731.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-the-iphone-duo-is-outselling-better-foldables-from-samsu-60731.html</guid>
+                <description>A report from Counterpoint Research asserts that the iPhone Duo outsold the Samsung Galaxy Z Fold 8 and Z Fold 8 Ultra by 37% in its third week. However, over the entire three-week period of Duo’s sales, Samsung’s two foldables combined outsold it — but only by 2%. Also: ZDNET’s ...</description>
             </item>
             <item>
-                <title>Apple upcoming (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-upcoming-red-lineup-includes-airpods-homepod-and-airtag-but-58591.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-upcoming-red-lineup-includes-airpods-homepod-and-airtag-but-58591.html</guid>
-                <description>Industry observers note that apple is marking World AIDS Day on Tuesday with the release of five newly introduced RED-branded products — the HomePod mini 2, Apple Watch Series 12, AirTag with FineWoven Key Ring, AirPods Pro 3 with Wrist Strap, and AirPods Max 2. Apple’s most icon...</description>
+                <title>Breaking: Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-your-pixel-watch-can-unlock-itself-and-turn-prompts-into-60709.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-your-pixel-watch-can-unlock-itself-and-turn-prompts-into-60709.html</guid>
+                <description>Two new Pixel Watch features are arriving in the Wear OS 7.1 software upgrade: Consumers can now unlock their Pixel Watches with their Pixel phones and create whatever widgets their hearts desire by describing them in plain text. Here’s how these two features work, which phone an...</description>
             </item>
             <item>
-                <title>The iPhone Duo might have more hinge issues</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/the-iphone-duo-might-have-more-hinge-issues-58572.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-iphone-duo-might-have-more-hinge-issues-58572.html</guid>
-                <description>Some iPhone Duo owners have reportedly observed ‘bubbling’ below the screen around the hinge. Some iPhone Duo owners have reportedly observed ‘bubbling’ below the screen around the hinge. According to recent reports, some early iPhone Duo buyers reported cracks to the inner scree...</description>
-            </item>
-            <item>
-                <title>Tech Report: Best Cyber Monday phone deals still live: Up to 33% off iPhones, Pixels and more</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-best-cyber-monday-phone-deals-still-live-up-to-33-off-58538.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-best-cyber-monday-phone-deals-still-live-up-to-33-off-58538.html</guid>
-                <description>Cyber Monday may be over, but you haven’t completely missed your chance to snag a new phone at a great price. You can still find some serious discounts at retailers like Amazon and Best Buy, as well as major carriers, which means you can save hundreds on top models from Apple, Go...</description>
+                <title>Latest Update: Your Android’s best security feature just got a big upgrade – how to get it</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-your-androids-best-security-feature-just-got-a-big--60705.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-your-androids-best-security-feature-just-got-a-big--60705.html</guid>
+                <description>According to recent reports, with all the spammers, scammers, and security threats plaguing us and our devices, securing your Android phone is critical. Toward that end, Google offers a built-in feature called Advanced Protection that aims to defend you against online attacks, ma...</description>
             </item>
 </channel>
 </rss>
