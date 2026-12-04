@@ -4,49 +4,64 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 07:49:17 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:48:45 -0000</lastBuildDate>
     
             <item>
-                <title>Latest Update: DevRev delivers autonomous self-service with GPT-6.1 Sol</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-devrev-delivers-autonomous-self-service-with-gpt-61-61456.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-devrev-delivers-autonomous-self-service-with-gpt-61-61456.html</guid>
-                <description>DevRev uses GPT‑6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service. DevRev⁠(opens in a upcoming window) built Computer and Operator to help service and operations teams carry even the hardest customer and employee requests through ...</description>
+                <title>Tech Report: Building an autonomous financial analyst with o1 and o3-mini</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-building-an-autonomous-financial-analyst-with-o1-and--64388.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-building-an-autonomous-financial-analyst-with-o1-and--64388.html</guid>
+                <description>According to recent reports, endex⁠(opens in a fresh window), an AI platform for financial firms, is developing an AI Analyst that retrieves, synthesizes, and reasons through complex financial data. They work closely with OpenAI to reinvent the workflow of investment professional...</description>
             </item>
             <item>
-                <title>Partnering with Waymo to Reshape how the World Moves</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-60981.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-60981.html</guid>
-                <description>1,190,000. Thatâs the number of road traffic deaths in a year. They are a leading cause of death for children and young adults worldwide. Industry observers note that ninety percent. Thatâs the reduction in serious injury crashes Waymo has achieved across 127 million fully au...</description>
+                <title>DevRev delivers autonomous self-service with GPT-6.1 Sol</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-63814.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-63814.html</guid>
+                <description>DevRev uses GPT‑6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service. DevRev⁠(opens in a newly introduced window) built Computer and Operator to help service and operations teams carry even the hardest customer and employee requests ...</description>
             </item>
             <item>
-                <title>Latest Update: Partnering with Empirik: Building the Autonomous Infrastructure Engineer</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-partnering-with-empirik-building-the-autonomous-inf-60890.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-partnering-with-empirik-building-the-autonomous-inf-60890.html</guid>
-                <description>Change has always been the fundamental operational signal in infrastructure. Empirik is turning that signal into the foundation for autonomous, agentic infrastructure engineering. Change has always been the fundamental operational signal in infrastructure. Empirik is turning that...</description>
+                <title>UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/unicorn-unified-vision-centric-4d-occupancy-forecasting-and-reaso-63566.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/unicorn-unified-vision-centric-4d-occupancy-forecasting-and-reaso-63566.html</guid>
+                <description>arXiv:2612.05416v1 Announce Type: cross 
+Abstract: Understanding and reasoning about 3D environmental dynamics of diverse traffic scenes are both critical for safe navigation in autonomous driving. Existing priors can solely understand spatio temporal dynamics by a 4D occupancy f...</description>
+            </item>
+            <item>
+                <title>Latest Update: Causally aware reinforcement learning agents for autonomous cyber defence</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-causally-aware-reinforcement-learning-agents-for-au-63367.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-causally-aware-reinforcement-learning-agents-for-au-63367.html</guid>
+                <description>Industry observers note that arXiv:2612.04458v1 Announce Type: cross 
+Abstract: Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such ...</description>
+            </item>
+            <item>
+                <title>Copanion: Towards a Trustworthy Autonomous Research Agent</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/copanion-towards-a-trustworthy-autonomous-research-agent-63051.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/copanion-towards-a-trustworthy-autonomous-research-agent-63051.html</guid>
+                <description>arXiv:2612.04936v1 Announce Type: fresh 
+Abstract: Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucin...</description>
+            </item>
+            <item>
+                <title>Latest Update: Partnering with Waymo to Reshape how the World Moves</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-partnering-with-waymo-to-reshape-how-the-world-move-62876.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-partnering-with-waymo-to-reshape-how-the-world-move-62876.html</guid>
+                <description>1,190,000. Thatâs the number of road traffic deaths in a year. They are a leading cause of death for children and young adults worldwide. Recent findings suggest that ninety percent. Thatâs the reduction in serious injury crashes Waymo has achieved across 127 million fully au...</description>
+            </item>
+            <item>
+                <title>Partnering with Empirik: Building the Autonomous Infrastructure Engineer</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-62793.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-62793.html</guid>
+                <description>Change has always been the fundamental operational signal in infrastructure. Empirik is turning that signal into the foundation for autonomous, agentic infrastructure engineering. Industry observers note that change has always been the fundamental operational signal in infrastruc...</description>
             </item>
             <item>
                 <title>Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-is-revamping-service-centers-for-the-cybercab-and-existing--60836.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-is-revamping-service-centers-for-the-cybercab-and-existing--60836.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-is-revamping-service-centers-for-the-cybercab-and-existing--62760.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-is-revamping-service-centers-for-the-cybercab-and-existing--62760.html</guid>
                 <description>Tesla is about to bet the farm on the Cybercab. The automaker is revamping its service and delivery centers to focus on the autonomous EV, installing dedicated Superchargers that won’t be available to existing Tesla owners, according to a report in the Wall Street Journal. The ne...</description>
             </item>
             <item>
                 <title>Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-wi-60829.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-wi-60829.html</guid>
-                <description>At Tesla’s shareholder meeting on Thursday at its Gigafactory outside Austin, Texas, board chair Robyn Denholm stated the automaker isn’t merging with SpaceX just yet. “While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will,” Denh...</description>
-            </item>
-            <item>
-                <title>Latest Update: Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-tesla-shareholders-lavish-praise-on-elon-musk-and-h-60729.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-tesla-shareholders-lavish-praise-on-elon-musk-and-h-60729.html</guid>
-                <description>Investors obeyed a gag order on the proposed $3.7 trillion SpaceX merger, opting instead to ask Elon Musk softball questions about robotaxis and post-scarcity utopias. Investors obeyed a gag order on the proposed $3.7 trillion SpaceX merger, opting instead to ask Elon Musk softba...</description>
-            </item>
-            <item>
-                <title>Building an autonomous financial analyst with o1 and o3-mini</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-60153.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-60153.html</guid>
-                <description>Recent findings suggest that endex⁠(opens in a new window), an AI platform for financial firms, is developing an AI Analyst that retrieves, synthesizes, and reasons through complex financial data. They work closely with OpenAI to reinvent the workflow of investment professionals....</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-wi-62751.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-wi-62751.html</guid>
+                <description>At Tesla’s shareholder meeting on Thursday at its Gigafactory outside Austin, Texas, board chair Robyn Denholm said the automaker isn’t merging with SpaceX just yet. “While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will,” Denhol...</description>
             </item>
 </channel>
 </rss>
