@@ -4,97 +4,97 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 07:23:53 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:25:02 -0000</lastBuildDate>
     
             <item>
-                <title>My Journey to a serverless transformers pipeline on Google Cloud</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-66812.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-66812.html</guid>
-                <description>This article will discuss my journey to deploy the transformers sentiment-analysis pipeline on Google Cloud. We will start with a quick introduction to transformers and then move to the technical part of the implementation. Finally, we'll summarize this implementation and review ...</description>
+                <title>Introducing OpenAI</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-openai-68739.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-openai-68739.html</guid>
+                <description>Recent findings suggest that openAI is a non-profit artificial intelligence research company. Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole, unconstrained by a need to generate financial return. Since our research is fre...</description>
             </item>
             <item>
-                <title>Announcing the 🤗 AI Research Residency Program</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/announcing-the-ai-research-residency-program-66767.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/announcing-the-ai-research-residency-program-66767.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>OpenAI Gym Beta</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-gym-beta-68735.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-gym-beta-68735.html</guid>
+                <description>In a recent development, we’re releasing the public beta of OpenAI Gym, a toolkit for developing and comparing reinforcement learning (RL) algorithms. It consists of a growing suite of environments (from simulated robots to Atari games), and a site for comparing and reproducing r...</description>
             </item>
             <item>
-                <title>Comments on U.S. National AI Research Resource Interim Report</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/comments-on-us-national-ai-research-resource-interim-report-66719.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/comments-on-us-national-ai-research-resource-interim-report-66719.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>OpenAI technical goals</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-technical-goals-68731.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-technical-goals-68731.html</guid>
+                <description>OpenAI’s mission is to build safe AI, and ensure AI’s benefits are as widely and evenly distributed as possible. We’re trying to build AI as part of a larger community, and we want to share our plans and capabilities along the way. We’re also working to solidify our organization’...</description>
             </item>
             <item>
-                <title>Latest Update: Deploying 🤗 ViT on Vertex AI</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-deploying-vit-on-vertex-ai-66709.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-deploying-vit-on-vertex-ai-66709.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: Concrete AI safety problems</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-concrete-ai-safety-problems-68730.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-concrete-ai-safety-problems-68730.html</guid>
+                <description>We (along with researchers from Berkeley and Stanford) are co-authors on today’s paper led by Google Brain researchers, Concrete Problems in AI Safety⁠(opens in a new window). The paper explores many research problems around ensuring that modern machine learning systems operate a...</description>
             </item>
             <item>
-                <title>Breaking: OpenRAIL: Towards open and responsible AI licensing frameworks</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-openrail-towards-open-and-responsible-ai-licensing-frame-66705.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-openrail-towards-open-and-responsible-ai-licensing-frame-66705.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Latest Update: OpenAI and Microsoft</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-openai-and-microsoft-68716.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-openai-and-microsoft-68716.html</guid>
+                <description>We’re working with Microsoft to start running most of our large-scale experiments on Azure. Sources indicate that we’re working with Microsoft to start running most of our large-scale experiments on Azure. This will make Azure the primary cloud platform that OpenAI is using for d...</description>
             </item>
             <item>
-                <title>Industry News: Accelerating Document AI</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-accelerating-document-ai-66679.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-accelerating-document-ai-66679.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>OpenAI Baselines: DQN</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-baselines-dqn-68696.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-baselines-dqn-68696.html</guid>
+                <description>Recent findings suggest that we’re open-sourcing OpenAI Baselines, our internal effort to reproduce reinforcement learning algorithms with performance on par with published results. We’ll release the algorithms over upcoming months; today’s release includes DQN and three of its v...</description>
             </item>
             <item>
-                <title>AI for Game Development: Creating a Farming Game in 5 Days. Part 1</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/ai-for-game-development-creating-a-farming-game-in-5-days-part-1-66663.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/ai-for-game-development-creating-a-farming-game-in-5-days-part-1-66663.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>OpenAI Baselines: ACKTR &amp; A2C</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-baselines-acktr-a2c-68683.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-baselines-acktr-a2c-68683.html</guid>
+                <description>We’re releasing two latest OpenAI Baselines implementations: ACKTR and A2C. A2C is a synchronous, deterministic variant of Asynchronous Advantage Actor Critic (A3C) which we’ve found gives equal performance. ACKTR is a more sample-efficient reinforcement learning algorithm than T...</description>
             </item>
             <item>
-                <title>AI for Game Development: Creating a Farming Game in 5 Days. Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/ai-for-game-development-creating-a-farming-game-in-5-days-part-2-66661.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/ai-for-game-development-creating-a-farming-game-in-5-days-part-2-66661.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Meta-learning for wrestling</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/meta-learning-for-wrestling-68679.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/meta-learning-for-wrestling-68679.html</guid>
+                <description>We show that for the task of simulated robot wrestling, a meta-learning agent can learn to swiftly defeat a stronger non-meta-learning agent, and also show that the meta-learning agent can adapt to physical malfunction. According to recent reports, we’ve extended the Model-Agnost...</description>
             </item>
             <item>
-                <title>3D Asset Generation: AI for Game Development #3</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/3d-asset-generation-ai-for-game-development-3-66657.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/3d-asset-generation-ai-for-game-development-3-66657.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Asymmetric actor critic for image-based robot learning</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/asymmetric-actor-critic-for-image-based-robot-learning-68676.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/asymmetric-actor-critic-for-image-based-robot-learning-68676.html</guid>
+                <description>Deep reinforcement learning (RL) has proven a powerful technique in many sequential decision making domains. However, Robotics poses many challenges for RL, most notably training on a physical system can be expensive and dangerous, which has sparked significant interest in learni...</description>
             </item>
             <item>
-                <title>2D Asset Generation: AI for Game Development #4</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/2d-asset-generation-ai-for-game-development-4-66653.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/2d-asset-generation-ai-for-game-development-4-66653.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>OpenAI supporters</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-supporters-68665.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-supporters-68665.html</guid>
+                <description>We’re excited to welcome new donors to OpenAI. Illustration: Justin Jay Wang × DALL·E. Sources indicate that we’re excited to welcome the following latest donors to OpenAI: Jed McCaleb⁠(opens in a new window), Gabe Newell⁠(opens in a new window), Michael Seibel⁠(opens in a new wi...</description>
             </item>
             <item>
-                <title>Introducing ⚔️ AI vs. AI ⚔️ a deep reinforcement learning multi-agents competition system</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-ai-vs-ai-a-deep-reinforcement-learning-multi-agents-c-66649.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-ai-vs-ai-a-deep-reinforcement-learning-multi-agents-c-66649.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Preparing for malicious uses of AI</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/preparing-for-malicious-uses-of-ai-68664.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/preparing-for-malicious-uses-of-ai-68664.html</guid>
+                <description>It has been revealed that we’ve co-authored a paper that forecasts how malicious actors could misuse AI technology, and potential ways we can prevent and mitigate these threats. This paper is the outcome of almost a year of sustained work with our colleagues at the Future of Huma...</description>
             </item>
             <item>
-                <title>Generating Stories: AI for Game Development #5</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/generating-stories-ai-for-game-development-5-66648.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/generating-stories-ai-for-game-development-5-66648.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>OpenAI hackathon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-hackathon-68663.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-hackathon-68663.html</guid>
+                <description>Come to OpenAI’s office in San Francisco’s Mission District for talks and a hackathon on Saturday, March 3rd. Sources indicate that come to OpenAI’s office in San Francisco’s Mission District for talks and a hackathon on Saturday, March 3rd. (RSVPs are now closed. We have limited...</description>
             </item>
             <item>
-                <title>Hugging Face and AWS partner to make AI more accessible</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/hugging-face-and-aws-partner-to-make-ai-more-accessible-66643.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/hugging-face-and-aws-partner-to-make-ai-more-accessible-66643.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Some considerations on learning to explore via meta-reinforcement learning</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/some-considerations-on-learning-to-explore-via-meta-reinforcement-68660.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/some-considerations-on-learning-to-explore-via-meta-reinforcement-68660.html</guid>
+                <description>In a recent development, we consider the problem of exploration in meta reinforcement learning. Two upcoming meta reinforcement learning algorithms are suggested: E-MAML and E-RL². Results are presented on a novel environment we call "Krazy World" and a set of maze environments. ...</description>
             </item>
             <item>
-                <title>Fetch Consolidates AI Tools and Saves 30% Development Time with Hugging Face on AWS</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/fetch-consolidates-ai-tools-and-saves-30-development-time-with-hu-66642.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/fetch-consolidates-ai-tools-and-saves-30-development-time-with-hu-66642.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: OpenAI Scholars</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-openai-scholars-68659.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-openai-scholars-68659.html</guid>
+                <description>We’re providing 6–10 stipends and mentorship to individuals from underrepresented groups to study deep learning full-time for 3 months and open-source a project. Update: Applications for the Summer 2018 Scholars cohort are now closed. We will be reaching out to applicants regardi...</description>
             </item>
             <item>
-                <title>Snorkel AI x Hugging Face: unlock foundation models for enterprises</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/snorkel-ai-x-hugging-face-unlock-foundation-models-for-enterprise-66625.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/snorkel-ai-x-hugging-face-unlock-foundation-models-for-enterprise-66625.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: Reptile: A scalable meta-learning algorithm</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-reptile-a-scalable-meta-learning-algorithm-68658.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-reptile-a-scalable-meta-learning-algorithm-68658.html</guid>
+                <description>We’ve developed a simple meta-learning algorithm called Reptile which works by repeatedly sampling a task, performing stochastic gradient descent on it, and updating the initial parameters towards the final parameters learned on that task. Reptile is the application of the Shorte...</description>
             </item>
 </channel>
 </rss>

@@ -4,100 +4,100 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 07:23:53 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:25:02 -0000</lastBuildDate>
     
             <item>
-                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-66673.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-66673.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-66587.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-66587.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-66546.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-66546.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-66085.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-66085.html</guid>
-                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. Sources indicate that in November, we debuted the Sora Android app to the world, giving anyone with an Android device the ability to turn a short prompt in...</description>
+                <title>Apple is getting this wrong</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-67896.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-67896.html</guid>
+                <description>Industry observers note that apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Apple had claimed that they contacted Op...</description>
             </item>
             <item>
                 <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-65797.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-65797.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-67638.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-67638.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
+                <title>What to wear to watch Pride and Prejudice?</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/what-to-wear-to-watch-pride-and-prejudice-67447.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/what-to-wear-to-watch-pride-and-prejudice-67447.html</guid>
+                <description>It is a truth universally acknowledged that you need a romantic nightdress. → Read original article...</description>
+            </item>
+            <item>
                 <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-65433.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-65433.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-67323.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-67323.html</guid>
                 <description>According to recent reports, last November, we introduced AnyLanguageModel on this blog:
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
 but w...</description>
             </item>
             <item>
-                <title>What to wear to watch Pride and Prejudice?</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/what-to-wear-to-watch-pride-and-prejudice-65414.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/what-to-wear-to-watch-pride-and-prejudice-65414.html</guid>
-                <description>It is a truth universally acknowledged that you need a romantic nightdress. → Read original article...</description>
+                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--67307.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--67307.html</guid>
+                <description>It has been revealed that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Sources indicate that say a customer calls your support line. First, you want to know what they said (speech re...</description>
             </item>
             <item>
-                <title>Breaking: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-anyspeechrecognizer-and-anydecisionmodel-ope-65403.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-anyspeechrecognizer-and-anydecisionmodel-ope-65403.html</guid>
-                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they noted (speech recognition). Then, you want to decide where to s...</description>
+                <title>Tech Report: 20% Off Samsung Promo Code | December 2026</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-20-off-samsung-promo-code-december-2026-67150.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-20-off-samsung-promo-code-december-2026-67150.html</guid>
+                <description>Samsung makes everything from smartphones and gaming monitors to smart TVs and kitchen appliances. I'm always looking for a sale (I’m assuming you are, too), and I've found the best Samsung promo codes and special offers to help you save big on your most important tech purchases....</description>
             </item>
             <item>
-                <title>Breaking: 20% Off Samsung Promo Code | December 2026</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-20-off-samsung-promo-code-december-2026-65201.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-20-off-samsung-promo-code-december-2026-65201.html</guid>
-                <description>Samsung makes everything from smartphones and gaming monitors to smart TVs and kitchen appliances. I'm always looking for a sale (I’m assuming you are, too), and I've found the best Samsung promo codes and special offers to help you save massive on your most key tech purchases. A...</description>
+                <title>Tech Report: Standard Intelligence: Training General Intelligence in Pixel Space</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-standard-intelligence-training-general-intelligence-i-67104.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-standard-intelligence-training-general-intelligence-i-67104.html</guid>
+                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? Recent findings suggest that the race to scale language models â and the agent ecosy...</description>
             </item>
             <item>
-                <title>Binance warns Chrome flaw could expose Android owners’ saved passwords</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/binance-warns-chrome-flaw-could-expose-android-owners-saved-passw-65140.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/binance-warns-chrome-flaw-could-expose-android-owners-saved-passw-65140.html</guid>
-                <description>Hardware wallet implants may share a source, Mark Karpelès says → Read original article...</description>
-            </item>
-            <item>
-                <title>Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-65123.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-65123.html</guid>
-                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? Industry observers note that the race to scale language models â and the agent ecosy...</description>
+                <title>Binance warns Chrome flaw could expose Android customers’ saved passwords</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/binance-warns-chrome-flaw-could-expose-android-customers-saved-pa-67071.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/binance-warns-chrome-flaw-could-expose-android-customers-saved-pa-67071.html</guid>
+                <description>Bronx man charged with $6M crypto theft in Coinbase impersonation fraud → Read original article...</description>
             </item>
             <item>
                 <title>The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-w-65112.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-w-65112.html</guid>
-                <description>It’s already starting, but the night of December 14 through the early morning of December 15 will be especially spectacular. Along with the Perseids in August and the Quadrantids next month, the Geminid meteor shower is one of the largest annual meteor events. During the peak vie...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-w-67053.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-w-67053.html</guid>
+                <description>Sources indicate that it’s already starting, but the night of December 14 through the early morning of December 15 will be especially spectacular. Along with the Perseids in August and the Quadrantids next month, the Geminid meteor shower is one of the largest annual meteor event...</description>
             </item>
             <item>
-                <title>Industry News: Binance warns Chrome flaw could expose Android customers’ saved passwords</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-binance-warns-chrome-flaw-could-expose-android-cust-65032.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-binance-warns-chrome-flaw-could-expose-android-cust-65032.html</guid>
-                <description>Hardware wallet implants may share a source, Mark Karpelès says → Read original article...</description>
+                <title>8 more iPhone Duo apps that put its foldable screen to good use</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use-66986.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use-66986.html</guid>
+                <description>There are now 400,000 apps optimized for the iPhone Duo, according to this week’s announcement by Apple’s senior vice president of Worldwide Marketing, Greg Joswiak — a number that’s roughly double that of mid-November. And with the latest updates and latest releases across the A...</description>
             </item>
             <item>
-                <title>Breaking: Apple latest (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-latest-red-lineup-includes-airpods-homepod-and-air-65016.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-latest-red-lineup-includes-airpods-homepod-and-air-65016.html</guid>
-                <description>Apple is marking World AIDS Day on Tuesday with the release of five upcoming RED-branded products — the HomePod mini 2, Apple Watch Series 12, AirTag with FineWoven Key Ring, AirPods Pro 3 with Wrist Strap, and AirPods Max 2. Apple’s most iconic product – the iPhone – misses out,...</description>
+                <title>Binance warns Chrome flaw could expose Android customers’ saved passwords</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/binance-warns-chrome-flaw-could-expose-android-customers-saved-pa-66979.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/binance-warns-chrome-flaw-could-expose-android-customers-saved-pa-66979.html</guid>
+                <description>Bronx man charged with $6M crypto theft in Coinbase impersonation fraud → Read original article...</description>
             </item>
             <item>
-                <title>Sonos adds iPhone home screen widgets to its iOS app</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/sonos-adds-iphone-home-screen-widgets-to-its-ios-app-64996.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/sonos-adds-iphone-home-screen-widgets-to-its-ios-app-64996.html</guid>
-                <description>You can now promptly access recently played tracks or your favorites without having to open the Sonos app.﻿. You can now swiftly access recently played tracks or your favorites without having to open the Sonos app.﻿. After adding support for iOS’ Live Activities in August, an rev...</description>
+                <title>Apple fresh (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-fresh-red-lineup-includes-airpods-homepod-and-airtag-but-th-66959.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-fresh-red-lineup-includes-airpods-homepod-and-airtag-but-th-66959.html</guid>
+                <description>Sources indicate that apple is marking World AIDS Day on Tuesday with the release of five fresh RED-branded products — the HomePod mini 2, Apple Watch Series 12, AirTag with FineWoven Key Ring, AirPods Pro 3 with Wrist Strap, and AirPods Max 2. Apple’s most iconic product – the i...</description>
+            </item>
+            <item>
+                <title>Latest Update: The iPhone Duo is outselling better foldables from Samsung – but why?</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-the-iphone-duo-is-outselling-better-foldables-from--66933.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-the-iphone-duo-is-outselling-better-foldables-from--66933.html</guid>
+                <description>A report from Counterpoint Research asserts that the iPhone Duo outsold the Samsung Galaxy Z Fold 8 and Z Fold 8 Ultra by 37% in its third week. However, over the entire three-week period of Duo’s sales, Samsung’s two foldables combined outsold it — but only by 2%. Also: ZDNET’s ...</description>
+            </item>
+            <item>
+                <title>Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/your-pixel-watch-can-unlock-itself-and-turn-prompts-into-widgets--66924.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/your-pixel-watch-can-unlock-itself-and-turn-prompts-into-widgets--66924.html</guid>
+                <description>Two new Pixel Watch features are arriving in the Wear OS 7.1 software patch: Customers can now unlock their Pixel Watches with their Pixel phones and create whatever widgets their hearts desire by describing them in plain text. Here’s how these two features work, which phone and ...</description>
+            </item>
+            <item>
+                <title>Your Android’s best security feature just got a massive revision – how to get it</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/your-androids-best-security-feature-just-got-a-massive-revision-h-66921.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/your-androids-best-security-feature-just-got-a-massive-revision-h-66921.html</guid>
+                <description>With all the spammers, scammers, and security threats plaguing us and our devices, securing your Android phone is critical. Toward that end, Google offers a built-in feature called Advanced Protection that aims to defend you against online attacks, malicious apps, and insecure co...</description>
             </item>
 </channel>
 </rss>
