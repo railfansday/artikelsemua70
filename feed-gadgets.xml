@@ -4,101 +4,100 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 20:48:45 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:23:53 -0000</lastBuildDate>
     
             <item>
-                <title>Breaking: Apple is getting this wrong</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-is-getting-this-wrong-64104.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-is-getting-this-wrong-64104.html</guid>
-                <description>Apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Apple had claimed that they contacted OpenAI in February and that we ...</description>
-            </item>
-            <item>
-                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-63666.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-63666.html</guid>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-66673.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-66673.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>FireAnt: Efficient on-device agentic phone control</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/fireant-efficient-on-device-agentic-phone-control-63326.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/fireant-efficient-on-device-agentic-phone-control-63326.html</guid>
-                <description>arXiv:2612.06285v1 Announce Type: fresh 
-Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through scr...</description>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-66587.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-66587.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-66546.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-66546.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-66085.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-66085.html</guid>
+                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. Sources indicate that in November, we debuted the Sora Android app to the world, giving anyone with an Android device the ability to turn a short prompt in...</description>
+            </item>
+            <item>
+                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-65797.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-65797.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
                 <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-63153.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-63153.html</guid>
-                <description>It has been revealed that last November, we introduced AnyLanguageModel on this blog:
+                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-65433.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-65433.html</guid>
+                <description>According to recent reports, last November, we introduced AnyLanguageModel on this blog:
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but were...</description>
+but w...</description>
             </item>
             <item>
-                <title>Industry News: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-anyspeechrecognizer-and-anydecisionmode-63110.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-anyspeechrecognizer-and-anydecisionmode-63110.html</guid>
-                <description>It has been revealed that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they remarked (speech recognition). Then, ...</description>
+                <title>What to wear to watch Pride and Prejudice?</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/what-to-wear-to-watch-pride-and-prejudice-65414.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/what-to-wear-to-watch-pride-and-prejudice-65414.html</guid>
+                <description>It is a truth universally acknowledged that you need a romantic nightdress. → Read original article...</description>
             </item>
             <item>
-                <title>20% Off Samsung Promo Code | December 2026</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/20-off-samsung-promo-code-december-2026-62896.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/20-off-samsung-promo-code-december-2026-62896.html</guid>
-                <description>It has been revealed that samsung makes everything from smartphones and gaming monitors to smart TVs and kitchen appliances. I'm always looking for a sale (I’m assuming you are, too), and I've found the best Samsung promo codes and special offers to help you save major on your mo...</description>
+                <title>Breaking: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-anyspeechrecognizer-and-anydecisionmodel-ope-65403.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-anyspeechrecognizer-and-anydecisionmodel-ope-65403.html</guid>
+                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they noted (speech recognition). Then, you want to decide where to s...</description>
             </item>
             <item>
-                <title>Tech Report: Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-standard-intelligence-training-general-intelligence-i-62846.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-standard-intelligence-training-general-intelligence-i-62846.html</guid>
-                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? Recent findings suggest that the race to scale language models â and the agent ecosy...</description>
+                <title>Breaking: 20% Off Samsung Promo Code | December 2026</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-20-off-samsung-promo-code-december-2026-65201.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-20-off-samsung-promo-code-december-2026-65201.html</guid>
+                <description>Samsung makes everything from smartphones and gaming monitors to smart TVs and kitchen appliances. I'm always looking for a sale (I’m assuming you are, too), and I've found the best Samsung promo codes and special offers to help you save massive on your most key tech purchases. A...</description>
+            </item>
+            <item>
+                <title>Binance warns Chrome flaw could expose Android owners’ saved passwords</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/binance-warns-chrome-flaw-could-expose-android-owners-saved-passw-65140.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/binance-warns-chrome-flaw-could-expose-android-owners-saved-passw-65140.html</guid>
+                <description>Hardware wallet implants may share a source, Mark Karpelès says → Read original article...</description>
+            </item>
+            <item>
+                <title>Standard Intelligence: Training General Intelligence in Pixel Space</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-65123.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-65123.html</guid>
+                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? Industry observers note that the race to scale language models â and the agent ecosy...</description>
             </item>
             <item>
                 <title>The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-w-62786.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-w-62786.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-w-65112.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-w-65112.html</guid>
                 <description>It’s already starting, but the night of December 14 through the early morning of December 15 will be especially spectacular. Along with the Perseids in August and the Quadrantids next month, the Geminid meteor shower is one of the largest annual meteor events. During the peak vie...</description>
             </item>
             <item>
-                <title>Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-new-red-lineup-includes-airpods-homepod-and-airtag-but-the--62710.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-new-red-lineup-includes-airpods-homepod-and-airtag-but-the--62710.html</guid>
-                <description>Apple is marking World AIDS Day on Tuesday with the release of five latest RED-branded products — the HomePod mini 2, Apple Watch Series 12, AirTag with FineWoven Key Ring, AirPods Pro 3 with Wrist Strap, and AirPods Max 2. Apple’s most iconic product – the iPhone – misses out, y...</description>
+                <title>Industry News: Binance warns Chrome flaw could expose Android customers’ saved passwords</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-binance-warns-chrome-flaw-could-expose-android-cust-65032.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-binance-warns-chrome-flaw-could-expose-android-cust-65032.html</guid>
+                <description>Hardware wallet implants may share a source, Mark Karpelès says → Read original article...</description>
             </item>
             <item>
-                <title>Latest Update: The iPhone Duo is outselling better foldables from Samsung – but why?</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-the-iphone-duo-is-outselling-better-foldables-from--62663.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-the-iphone-duo-is-outselling-better-foldables-from--62663.html</guid>
-                <description>A report from Counterpoint Research asserts that the iPhone Duo outsold the Samsung Galaxy Z Fold 8 and Z Fold 8 Ultra by 37% in its third week. However, over the entire three-week period of Duo’s sales, Samsung’s two foldables combined outsold it — but only by 2%. Also: ZDNET’s ...</description>
+                <title>Breaking: Apple latest (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-latest-red-lineup-includes-airpods-homepod-and-air-65016.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-latest-red-lineup-includes-airpods-homepod-and-air-65016.html</guid>
+                <description>Apple is marking World AIDS Day on Tuesday with the release of five upcoming RED-branded products — the HomePod mini 2, Apple Watch Series 12, AirTag with FineWoven Key Ring, AirPods Pro 3 with Wrist Strap, and AirPods Max 2. Apple’s most iconic product – the iPhone – misses out,...</description>
             </item>
             <item>
-                <title>Latest Update: Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-your-pixel-watch-can-unlock-itself-and-turn-prompts-62656.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-your-pixel-watch-can-unlock-itself-and-turn-prompts-62656.html</guid>
-                <description>Two new Pixel Watch features are arriving in the Wear OS 7.1 software upgrade: Owners can now unlock their Pixel Watches with their Pixel phones and create whatever widgets their hearts desire by describing them in plain text. Here’s how these two features work, which phone and w...</description>
-            </item>
-            <item>
-                <title>Industry News: Your Android’s best security feature just got a massive enhancement – how to get it</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-your-androids-best-security-feature-just-got-a-mass-62652.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-your-androids-best-security-feature-just-got-a-mass-62652.html</guid>
-                <description>With all the spammers, scammers, and security threats plaguing us and our devices, securing your Android phone is critical. Toward that end, Google offers a built-in feature called Advanced Protection that aims to defend you against online attacks, malicious apps, and insecure co...</description>
-            </item>
-            <item>
-                <title>Motorola Signature 27 review: The most ambitious Android I’ve tested – with a steep price</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/motorola-signature-27-review-the-most-ambitious-android-ive-teste-62643.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/motorola-signature-27-review-the-most-ambitious-android-ive-teste-62643.html</guid>
-                <description>Sources indicate that usually at this time of year, I transition from wrapping up months’ worth of phone reviews to wrapping holiday gifts. Apparently, Motorola had other looks for me, as it’s launching the $1,600 Motorola Signature 27 next week. Also: The iPhone Duo couldn’t rep...</description>
-            </item>
-            <item>
-                <title>Industry News: Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apples-iphone-app-of-the-year-turned-my-phone-into--62640.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apples-iphone-app-of-the-year-turned-my-phone-into--62640.html</guid>
-                <description>Apple has declared its 2026 App Store Award winners, with (Not Boring) Camera named iPhone App of the Year and Things 3 named Mac App of the Year – both of which I can’t stop using. Industry observers note that we’re into the first week of December, which means it is time for the...</description>
-            </item>
-            <item>
-                <title>Breaking: Sonos adds iPhone home screen widgets to its iOS app</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-sonos-adds-iphone-home-screen-widgets-to-its-ios-app-62634.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-sonos-adds-iphone-home-screen-widgets-to-its-ios-app-62634.html</guid>
-                <description>You can now rapidly access recently played tracks or your favorites without having to open the Sonos app.﻿. You can now quickly access recently played tracks or your favorites without having to open the Sonos app.﻿. After adding support for iOS’ Live Activities in August, an upda...</description>
+                <title>Sonos adds iPhone home screen widgets to its iOS app</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/sonos-adds-iphone-home-screen-widgets-to-its-ios-app-64996.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/sonos-adds-iphone-home-screen-widgets-to-its-ios-app-64996.html</guid>
+                <description>You can now promptly access recently played tracks or your favorites without having to open the Sonos app.﻿. You can now swiftly access recently played tracks or your favorites without having to open the Sonos app.﻿. After adding support for iOS’ Live Activities in August, an rev...</description>
             </item>
 </channel>
 </rss>

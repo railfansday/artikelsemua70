@@ -4,187 +4,204 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 20:48:45 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:23:53 -0000</lastBuildDate>
     
         <item>
-            <title>Introducing OpenAI</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-openai-64885.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-openai-64885.html</guid>
-            <description>OpenAI is a non-profit artificial intelligence research company. Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole, unconstrained by a need to generate financial return. Since our research is free from financial obligations,...</description>
+            <title>Industry News: How to train a new language model from scratch using Transformers and Tokenizers</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-how-to-train-a-new-language-model-from-scratch-usin-66828.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-how-to-train-a-new-language-model-from-scratch-usin-66828.html</guid>
+            <description>Over the past few months, we made several improvements to our transformers and tokenizers libraries, with the goal of making it easier than ever to train a latest language model from scratch. In this post we’ll demo how to train a “small” model (84 M parameters = 6 layers, 768 hi...</description>
         </item>
         <item>
-            <title>Weight normalization: A simple reparameterization to accelerate training of deep neural networks</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/weight-normalization-a-simple-reparameterization-to-accelerate-tr-64884.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/weight-normalization-a-simple-reparameterization-to-accelerate-tr-64884.html</guid>
-            <description>According to recent reports, we present weight normalization: a reparameterization of the weight vectors in a neural network that decouples the length of those weight vectors from their direction. By reparameterizing the weights in this way we improve the conditioning of the opti...</description>
+            <title>Tech Report: How to generate text: using different decoding methods for language generation with Transformers</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-how-to-generate-text-using-different-decoding-methods-66827.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-how-to-generate-text-using-different-decoding-methods-66827.html</guid>
+            <description>Note: Edited on July 2023 with up-to-date references and examples. Sources indicate that in recent years, there has been an increasing interest in open-ended
+language generation thanks to the rise of large transformer-based
+language models trained on millions of webpages, includi...</description>
         </item>
         <item>
-            <title>Team++</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/team-64883.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/team-64883.html</guid>
-            <description>It has been revealed that we’ve had some fantastic people join over the past few months (and we’re still hiring). Welcome, everyone! Illustration: Justin Jay Wang × DALL·E. Yura Burda. Yura⁠(opens in a fresh window) finished a math PhD at the age of 24, and switched into machine ...</description>
+            <title>The Reformer - Pushing the limits of language modeling</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/the-reformer-pushing-the-limits-of-language-modeling-66826.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/the-reformer-pushing-the-limits-of-language-modeling-66826.html</guid>
+            <description>Industry observers note that the Reformer model as introduced by Kitaev, Kaiser et al. (2020) is one of the most memory-efficient transformer models for long sequence modeling as of today. Recent findings suggest that recently, long sequence modeling has experienced a surge of in...</description>
         </item>
         <item>
-            <title>Welcome, Pieter and Shivon!</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/welcome-pieter-and-shivon-64882.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/welcome-pieter-and-shivon-64882.html</guid>
-            <description>Illustration: Justin Jay Wang × DALL·E. Recent findings suggest that pieter Abbeel. Pieter⁠(opens in a upcoming window) is a professor at UC Berkeley specializing in making robots learn. He’s been giving us advice since before OpenAI was born, and now he’s taking a leave from Ber...</description>
+            <title>Block Sparse Matrices for Smaller and Faster Language Models</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/block-sparse-matrices-for-smaller-and-faster-language-models-66825.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/block-sparse-matrices-for-smaller-and-faster-language-models-66825.html</guid>
+            <description>In previous blog
+posts 
+we introduced sparse matrices and what they could do to improve neural networks. According to recent reports, the basic assumption is that full dense layers are often overkill and can be pruned without a significant loss in precision. In some cases sparse ...</description>
         </item>
         <item>
-            <title>Industry News: OpenAI Gym Beta</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-openai-gym-beta-64881.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-openai-gym-beta-64881.html</guid>
-            <description>Recent findings suggest that we’re releasing the public beta of OpenAI Gym, a toolkit for developing and comparing reinforcement learning (RL) algorithms. It consists of a growing suite of environments (from simulated robots to Atari games), and a site for comparing and reproduci...</description>
+            <title>Transformer-based Encoder-Decoder Models</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/transformer-based-encoder-decoder-models-66824.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/transformer-based-encoder-decoder-models-66824.html</guid>
+            <description>The transformer-based encoder-decoder model was introduced by Vaswani
+et al. in the famous Attention is all you need
+paper and is today the de-facto
+standard encoder-decoder architecture in natural language processing
+(NLP). Industry observers note that recently, there has been a...</description>
         </item>
         <item>
-            <title>Adversarial training methods for semi-supervised text classification</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/adversarial-training-methods-for-semi-supervised-text-classificat-64880.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/adversarial-training-methods-for-semi-supervised-text-classificat-64880.html</guid>
-            <description>Adversarial training provides a means of regularizing supervised learning algorithms while virtual adversarial training is able to extend supervised learning algorithms to the semi-supervised setting. However, both methods require making small perturbations to numerous entries of...</description>
+            <title>Hyperparameter Search with Transformers and Ray Tune</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/hyperparameter-search-with-transformers-and-ray-tune-66823.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/hyperparameter-search-with-transformers-and-ray-tune-66823.html</guid>
+            <description>With cutting edge research implementations, thousands of trained models easily accessible, the Hugging Face transformers library has become critical to the success and growth of natural language processing today. For any machine learning model to achieve good performance, people ...</description>
         </item>
         <item>
-            <title>Team update</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/team-update-64879.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/team-update-64879.html</guid>
-            <description>We’d like to welcome the latest set of team members to OpenAI (and we’re still hiring!). Marcin Andrychowicz. Marcin⁠(opens in a latest window) received 3 gold medals in the IOI⁠(opens in a new window), and has been a top participant in programming competitions such as TopCoder⁠(...</description>
+            <title>Porting fairseq wmt19 translation system to transformers</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/porting-fairseq-wmt19-translation-system-to-transformers-66822.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/porting-fairseq-wmt19-translation-system-to-transformers-66822.html</guid>
+            <description>This article is an attempt to document how fairseq wmt19 translation system was ported to transformers. I was looking for some interesting project to work on and Sam Shleifer suggested I work on porting a high quality translator. I read the short paper: Facebook FAIR's WMT19 News...</description>
         </item>
         <item>
-            <title>Industry News: Generative models</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-generative-models-64878.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-generative-models-64878.html</guid>
-            <description>Illustration: Ludwig Pettersson. This post describes four projects that share a common theme of enhancing or using generative models, a branch of unsupervised learning techniques in machine learning. In addition to describing our work, this post will tell you a bit more about gen...</description>
+            <title>Breaking: Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-leveraging-pre-trained-language-model-checkpoints-for-en-66821.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-leveraging-pre-trained-language-model-checkpoints-for-en-66821.html</guid>
+            <description>Industry observers note that transformer-based encoder-decoder models were proposed in Vaswani et
+al. (2017) and have recently
+experienced a surge of interest, e.g. Lewis et al. (2019), Raffel et al. (2019), Zhang et al. (2020), Zaheer et al. (2020), Yan et al. (2020). Similar to...</description>
         </item>
         <item>
-            <title>OpenAI technical goals</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/openai-technical-goals-64877.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-technical-goals-64877.html</guid>
-            <description>OpenAI’s mission is to build safe AI, and ensure AI’s benefits are as widely and evenly distributed as possible. We’re trying to build AI as part of a larger community, and we want to share our looks and capabilities along the way. We’re also working to solidify our organization’...</description>
+            <title>Industry News: How we sped up transformer inference 100x for 🤗 API customers</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-how-we-sped-up-transformer-inference-100x-for-api-c-66820.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-how-we-sped-up-transformer-inference-100x-for-api-c-66820.html</guid>
+            <description>🤗 Transformers has become the default library for data scientists all around the world to explore state of the art NLP models and build fresh NLP features. With over 5,000 pre-trained and fine-tuned models available, in over 250 languages, it is a rich playground, easily accessib...</description>
         </item>
         <item>
-            <title>Concrete AI safety problems</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/concrete-ai-safety-problems-64876.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/concrete-ai-safety-problems-64876.html</guid>
-            <description>According to recent reports, we (along with researchers from Berkeley and Stanford) are co-authors on today’s paper led by Google Brain researchers, Concrete Problems in AI Safety⁠(opens in a newly introduced window). The paper explores many research problems around ensuring that...</description>
+            <title>Fit More and Train Faster With ZeRO via DeepSpeed and FairScale</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-66819.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-66819.html</guid>
+            <description>A guest blog post by Hugging Face fellow Stas Bekman. According to recent reports, as recent Machine Learning models have been growing much faster than the amount of GPU memory added to newly released cards, many customers are unable to train or even just load some of those huge ...</description>
         </item>
         <item>
-            <title>Special projects</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/special-projects-64875.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/special-projects-64875.html</guid>
-            <description>Impactful scientific work requires working on the right problems—problems which are not just interesting, but whose solutions matter. Impactful scientific work requires working on the right problems—problems which are not just interesting, but whose solutions matter. In this post...</description>
+            <title>Industry News: Faster TensorFlow models in Hugging Face Transformers</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-faster-tensorflow-models-in-hugging-face-transforme-66818.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-faster-tensorflow-models-in-hugging-face-transforme-66818.html</guid>
+            <description>According to recent reports, in the last few months, the Hugging Face team has been working hard on improving Transformers’ TensorFlow models to make them more robust and faster. The recent improvements are mainly focused on two aspects:. Sources indicate that to demonstrate the ...</description>
         </item>
         <item>
-            <title>Team patch</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/team-patch-64874.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/team-patch-64874.html</guid>
-            <description>According to recent reports, we’ve hired more great people to help us achieve our goals. Welcome, everyone! According to recent reports, we’ve hired⁠ more great people to help us achieve our goals⁠. Welcome, everyone! Dario Amodei. Dario⁠(opens in a newly introduced window) was o...</description>
+            <title>Latest Update: Hugging Face on PyTorch / XLA TPUs</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-hugging-face-on-pytorch-xla-tpus-66817.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-hugging-face-on-pytorch-xla-tpus-66817.html</guid>
+            <description>It has been revealed that the PyTorch-TPU project originated as a collaborative effort between the Facebook PyTorch and Google TPU teams and officially debuted at the 2019 PyTorch Developer Conference 2019. Since then, we’ve worked with the Hugging Face team to bring first-class ...</description>
         </item>
         <item>
-            <title>Machine Learning Unconference</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/machine-learning-unconference-64873.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/machine-learning-unconference-64873.html</guid>
-            <description>The latest information about the Unconference is now available at the Unconference wiki, which will be periodically updated with more information for attendees. The latest information about the Unconference is now available at the Unconference wiki⁠(opens in a new window), which ...</description>
+            <title>Retrieval Augmented Generation with Huggingface Transformers and Ray</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/retrieval-augmented-generation-with-huggingface-transformers-and--66816.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/retrieval-augmented-generation-with-huggingface-transformers-and--66816.html</guid>
+            <description>Huggingface Transformers recently added the Retrieval Augmented Generation (RAG) model, a fresh NLP architecture that leverages external documents (like Wikipedia) to augment its knowledge and achieve state of the art results on knowledge-intensive tasks. In this blog post, we in...</description>
         </item>
         <item>
-            <title>Infrastructure for deep learning</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/infrastructure-for-deep-learning-64872.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/infrastructure-for-deep-learning-64872.html</guid>
-            <description>Illustration: Ludwig Pettersson. Deep learning is an empirical science, and the quality of a group’s infrastructure is a multiplier on progress. Fortunately, today’s open-source ecosystem makes it possible for anyone to build great deep learning infrastructure. In this post, we’l...</description>
+            <title>Simple considerations for simple people building fancy neural networks</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/simple-considerations-for-simple-people-building-fancy-neural-net-66815.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/simple-considerations-for-simple-people-building-fancy-neural-net-66815.html</guid>
+            <description>Photo by Henry &amp; Co. on Unsplash. According to recent reports, as machine learning continues penetrating all aspects of the industry, neural networks have never been so hyped. For instance, models like GPT-3 have been all over social media in the past few weeks and continue to ma...</description>
         </item>
         <item>
-            <title>Breaking: Transfer from simulation to real world through learning deep inverse dynamics model</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-transfer-from-simulation-to-real-world-through-learning--64871.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-transfer-from-simulation-to-real-world-through-learning--64871.html</guid>
-            <description>Recent findings suggest that developing control policies in simulation is often more practical and safer than directly running experiments in the real world. This applies to policies obtained from planning and optimization, and even more so to policies obtained from reinforcement...</description>
+            <title>Hugging Face Reads, Feb. 2021 - Long-range Transformers</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/hugging-face-reads-feb-2021-long-range-transformers-66814.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/hugging-face-reads-feb-2021-long-range-transformers-66814.html</guid>
+            <description>Co-written by Teven Le Scao, Patrick Von Platen, Suraj Patil, Yacine Jernite and Victor Sanh. Recent findings suggest that each month, we will choose a topic to focus on, reading a set of four papers recently published on the subject. We will then write a short blog post summariz...</description>
         </item>
         <item>
-            <title>Report from the self-organizing conference</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/report-from-the-self-organizing-conference-64870.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/report-from-the-self-organizing-conference-64870.html</guid>
-            <description>Last week we hosted over a hundred and fifty AI practitioners in our offices for our first self-organizing conference on machine learning. Our first group learning experiment! Last week we hosted over a hundred and fifty AI practitioners in our offices for our first self-organizi...</description>
+            <title>Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/fine-tune-wav2vec2-for-english-asr-in-hugging-face-with-transform-66813.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/fine-tune-wav2vec2-for-english-asr-in-hugging-face-with-transform-66813.html</guid>
+            <description>Wav2Vec2 is a pretrained model for Automatic Speech Recognition (ASR)
+and was released in September
+2020
+by Alexei Baevski, Michael Auli, and Alex Conneau. Using a novel contrastive pretraining objective, Wav2Vec2 learns
+powerful speech representations from more than 50.000 hours...</description>
         </item>
         <item>
-            <title>Semi-supervised knowledge transfer for deep learning from private training data</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/semi-supervised-knowledge-transfer-for-deep-learning-from-private-64869.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/semi-supervised-knowledge-transfer-for-deep-learning-from-private-64869.html</guid>
-            <description>Some machine learning applications involve training data that is sensitive, such as the medical histories of patients in a clinical trial. A model may inadvertently and implicitly store some of its training data; careful analysis of the model may therefore reveal sensitive inform...</description>
+            <title>My Journey to a serverless transformers pipeline on Google Cloud</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-66812.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-66812.html</guid>
+            <description>This article will discuss my journey to deploy the transformers sentiment-analysis pipeline on Google Cloud. We will start with a quick introduction to transformers and then move to the technical part of the implementation. Finally, we'll summarize this implementation and review ...</description>
         </item>
         <item>
-            <title>Extensions and limitations of the neural GPU</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-64868.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-64868.html</guid>
-            <description>The Neural GPU is a recent model that can learn algorithms such as multi-digit binary addition and binary multiplication in a way that generalizes to inputs of arbitrary length. We show that there are two simple ways of improving the performance of the Neural GPU: by carefully de...</description>
+            <title>The Partnership: Amazon SageMaker and Hugging Face</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/the-partnership-amazon-sagemaker-and-hugging-face-66811.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/the-partnership-amazon-sagemaker-and-hugging-face-66811.html</guid>
+            <description>Today, we announce a strategic partnership between Hugging Face and Amazon to make it easier for companies to leverage State of the Art Machine Learning models, and ship cutting-edge NLP features faster. Through this partnership, Hugging Face is leveraging Amazon Web Services as ...</description>
         </item>
         <item>
-            <title>Variational lossy autoencoder</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/variational-lossy-autoencoder-64867.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/variational-lossy-autoencoder-64867.html</guid>
-            <description>Recent findings suggest that representation learning seeks to expose certain aspects of observed data in a learned representation that’s amenable to downstream tasks like classification. For instance, a good representation for 2D images might be one that describes only global str...</description>
+            <title>Understanding BigBird's Block Sparse Attention</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/understanding-bigbirds-block-sparse-attention-66810.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/understanding-bigbirds-block-sparse-attention-66810.html</guid>
+            <description>Transformer-based models have shown to be very useful for many NLP tasks. However, a major limitation of transformers-based models is its O(n2)O(n^2)O(n2) time &amp; memory complexity (where nnn is sequence length). Hence, it's computationally very expensive to apply transformer-base...</description>
         </item>
         <item>
-            <title>RL²: Fast reinforcement learning via slow reinforcement learning</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/rl-fast-reinforcement-learning-via-slow-reinforcement-learning-64866.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/rl-fast-reinforcement-learning-via-slow-reinforcement-learning-64866.html</guid>
-            <description>It has been revealed that deep reinforcement learning (deep RL) has been successful in learning sophisticated behaviors automatically; however, the learning process requires a huge number of trials. In contrast, animals can learn latest tasks in just a few trials, benefiting from...</description>
+            <title>Distributed Training: Train BART/T5 for Summarization using 🤗 Transformers and Amazon SageMaker</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/distributed-training-train-bartt5-for-summarization-using-transfo-66809.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/distributed-training-train-bartt5-for-summarization-using-transfo-66809.html</guid>
+            <description>In case you missed it: on March 25th we announced a collaboration with Amazon SageMaker to make it easier to create State-of-the-Art Machine Learning models, and ship cutting-edge NLP features faster. According to recent reports, together with the SageMaker team, we built 🤗  Tran...</description>
         </item>
         <item>
-            <title>Tech Report: A connection between generative adversarial networks, inverse reinforcement learning, and energy-based models</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-a-connection-between-generative-adversarial-networks--64865.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-a-connection-between-generative-adversarial-networks--64865.html</guid>
-            <description>Generative adversarial networks (GANs) are a recently proposed class of generative models in which a generator is trained to optimize a cost function that is being simultaneously learned by a discriminator. While the idea of learning cost functions is relatively new to the field ...</description>
+            <title>Industry News: Introducing 🤗 Accelerate</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-accelerate-66808.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-accelerate-66808.html</guid>
+            <description>Run your raw PyTorch training scripts on any kind of device. It has been revealed that most high-level libraries above PyTorch provide support for distributed training and mixed precision, but the abstraction they introduce require a user to learn a latest API if they want to cus...</description>
         </item>
         <item>
-            <title>On the quantitative analysis of decoder-based generative models</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/on-the-quantitative-analysis-of-decoder-based-generative-models-64864.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/on-the-quantitative-analysis-of-decoder-based-generative-models-64864.html</guid>
-            <description>The past several years have seen remarkable progress in generative models which produce convincing samples of images and other modalities. A shared component of many powerful generative models is a decoder network, a parametric deep neural net that defines a generative distributi...</description>
+            <title>Scaling-up BERT Inference on CPU (Part 1)</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/scaling-up-bert-inference-on-cpu-part-1-66807.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/scaling-up-bert-inference-on-cpu-part-1-66807.html</guid>
+            <description>Back in October 2019, my colleague Lysandre Debut published a comprehensive (at the time) inference performance 
+benchmarking blog (1). Since then, 🤗 transformers (2) welcomed a tremendous number
+of new architectures and thousands of new models were added to the 🤗 hub (3)
+which n...</description>
         </item>
         <item>
-            <title>#Exploration: A study of count-based exploration for deep reinforcement learning</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/exploration-a-study-of-count-based-exploration-for-deep-reinforce-64863.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/exploration-a-study-of-count-based-exploration-for-deep-reinforce-64863.html</guid>
-            <description>Sources indicate that count-based exploration algorithms are known to perform near-optimally when used in conjunction with tabular reinforcement learning (RL) methods for solving small discrete Markov decision processes (MDPs). It is generally thought that count-based methods can...</description>
+            <title>Using &amp; Mixing Hugging Face Models with Gradio 2.0</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/using-mixing-hugging-face-models-with-gradio-20-66806.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/using-mixing-hugging-face-models-with-gradio-20-66806.html</guid>
+            <description>Industry observers note that the Hugging Face Model Hub has more than 10,000 machine learning models submitted by users. You’ll find all kinds of natural language processing models that, for example, translate between Finnish and English or recognize Chinese speech. More recently...</description>
         </item>
         <item>
-            <title>Breaking: OpenAI and Microsoft</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-openai-and-microsoft-64862.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-openai-and-microsoft-64862.html</guid>
-            <description>We’re working with Microsoft to start running most of our large-scale experiments on Azure. We’re working with Microsoft to start running most of our large-scale experiments on Azure. This will make Azure the primary cloud platform that OpenAI is using for deep learning and AI, a...</description>
+            <title>Few-shot learning in practice: GPT-Neo and the 🤗 Accelerated Inference API</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/few-shot-learning-in-practice-gpt-neo-and-the-accelerated-inferen-66805.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/few-shot-learning-in-practice-gpt-neo-and-the-accelerated-inferen-66805.html</guid>
+            <description>Sources indicate that in many Machine Learning applications, the amount of available labeled data is a barrier to producing a high-performing model. The latest developments in NLP show that you can overcome this limitation by providing a few examples at inference time with a larg...</description>
         </item>
         <item>
-            <title>Universe</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/universe-64861.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/universe-64861.html</guid>
-            <description>We’re releasing Universe, a software platform for measuring and training an AI’s general intelligence across the world’s supply of games, websites and other applications. Universe allows an AI agent⁠(opens in a upcoming window) to use a computer like a human does: by looking at s...</description>
+            <title>Tech Report: Sentence Transformers in the Hugging Face Hub</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-sentence-transformers-in-the-hugging-face-hub-66804.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-sentence-transformers-in-the-hugging-face-hub-66804.html</guid>
+            <description>According to recent reports, over the past few weeks, we've built collaborations with many Open Source frameworks in the machine learning ecosystem. One that gets us particularly excited is Sentence Transformers. Sentence Transformers is a framework for sentence, paragraph and im...</description>
         </item>
         <item>
-            <title>Faulty reward functions in the wild</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/faulty-reward-functions-in-the-wild-64860.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/faulty-reward-functions-in-the-wild-64860.html</guid>
-            <description>Reinforcement learning algorithms can break in surprising, counterintuitive ways. In this post we’ll explore one failure mode, which is where you misspecify your reward function. At OpenAI, we’ve recently started using Universe⁠(opens in a upcoming window), our software for measu...</description>
+            <title>Deploy Hugging Face models easily with Amazon SageMaker</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/deploy-hugging-face-models-easily-with-amazon-sagemaker-66803.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/deploy-hugging-face-models-easily-with-amazon-sagemaker-66803.html</guid>
+            <description>Earlier this year we announced a strategic collaboration with Amazon to make it easier for companies to use Hugging Face in Amazon SageMaker, and ship cutting-edge Machine Learning features faster. We introduced new Hugging Face Deep Learning Containers (DLCs) to train Hugging Fa...</description>
         </item>
         <item>
-            <title>PixelCNN++: Improving the PixelCNN with discretized logistic mixture likelihood and other modifications</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/pixelcnn-improving-the-pixelcnn-with-discretized-logistic-mixture-64859.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/pixelcnn-improving-the-pixelcnn-with-discretized-logistic-mixture-64859.html</guid>
-            <description>According to recent reports, pixelCNNs are a recently proposed class of powerful generative models with tractable likelihood. Here we discuss our implementation of PixelCNNs which we make available at this https URL⁠(opens in a new window). Our implementation contains a number of...</description>
+            <title>Welcome spaCy to the Hugging Face Hub</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/welcome-spacy-to-the-hugging-face-hub-66802.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/welcome-spacy-to-the-hugging-face-hub-66802.html</guid>
+            <description>Industry observers note that spaCy is a popular library for advanced Natural Language Processing used widely across industry. spaCy makes it easy to use and train pipelines for tasks like named entity recognition, text classification, part of speech tagging and more, and lets you...</description>
         </item>
         <item>
-            <title>Tech Report: Team enhancement</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-team-enhancement-64858.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-team-enhancement-64858.html</guid>
-            <description>It has been revealed that the OpenAI team is now 45 people. Together, we’re pushing the frontier of AI capabilities—whether by validating novel ideas, creating new software systems, or deploying machine learning on robots. According to recent reports, the OpenAI team is now 45 pe...</description>
+            <title>Deep Learning over the Internet: Training Language Models Collaboratively</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/deep-learning-over-the-internet-training-language-models-collabor-66801.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/deep-learning-over-the-internet-training-language-models-collabor-66801.html</guid>
+            <description>Sources indicate that modern language models often require a significant amount of compute for pretraining, making it impossible to obtain them without access to tens and hundreds of GPUs or TPUs. Though in theory it might be possible to combine the resources of multiple individu...</description>
         </item>
         <item>
-            <title>Tech Report: Adversarial attacks on neural network policies</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-adversarial-attacks-on-neural-network-policies-64857.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-adversarial-attacks-on-neural-network-policies-64857.html</guid>
-            <description>It has been revealed that machine learning classifiers are known to be vulnerable to inputs maliciously constructed by adversaries to force misclassification. Such adversarial examples have been extensively studied in the context of computer vision applications. In this work, we ...</description>
+            <title>Tech Report: Introducing Optimum: The Optimization Toolkit for Transformers at Scale</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-introducing-optimum-the-optimization-toolkit-for-tran-66800.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-introducing-optimum-the-optimization-toolkit-for-tran-66800.html</guid>
+            <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Attacking machine learning with adversarial examples</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/attacking-machine-learning-with-adversarial-examples-64856.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/attacking-machine-learning-with-adversarial-examples-64856.html</guid>
-            <description>It has been revealed that adversarial examples are inputs to machine learning models that an attacker has intentionally designed to cause the model to make a mistake; they’re like optical illusions for machines. In this post we’ll show how adversarial examples work across differe...</description>
+            <title>Hugging Face and Graphcore partner for IPU-optimized Transformers</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/hugging-face-and-graphcore-partner-for-ipu-optimized-transformers-66799.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/hugging-face-and-graphcore-partner-for-ipu-optimized-transformers-66799.html</guid>
+            <description>Content not available. → Read original article...</description>
         </item>
 </channel>
 </rss>
