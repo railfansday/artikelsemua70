@@ -4,187 +4,187 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:15:17 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:03:11 -0000</lastBuildDate>
     
         <item>
-            <title>No-code personal agents, powered by GPT-4.1 and Realtime API</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/no-code-personal-agents-powered-by-gpt-41-and-realtime-api-77417.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/no-code-personal-agents-powered-by-gpt-41-and-realtime-api-77417.html</guid>
-            <description>And hit $36M ARR in just 45 days with a 20-person team. Genspark⁠(opens in a new window) is the organization behind Super Agent, a no-code, customizable AI agent that helps customers automate real-world tasks like making a phone call, generating a presentation, or turning a recip...</description>
+            <title>Efficient training of language models to fill in the middle</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/efficient-training-of-language-models-to-fill-in-the-middle-79622.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/efficient-training-of-language-models-to-fill-in-the-middle-79622.html</guid>
+            <description>According to recent reports, we show that autoregressive language models can learn to infill text after we apply a straightforward transformation to the dataset, which simply moves a span of text from the middle of a document to its end. While this data augmentation has garnered ...</description>
         </item>
         <item>
-            <title>Latest Update: Working with 400,000 teachers to shape the future of AI in schools</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-working-with-400000-teachers-to-shape-the-future-of-77416.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-working-with-400000-teachers-to-shape-the-future-of-77416.html</guid>
-            <description>OpenAI joins the American Federation of Teachers to launch the National Academy for AI Instruction. Sources indicate that for educators, AI can be a powerful ally, helping free up more time for the truly human work of teaching. Recent Gallup study⁠(opens in a upcoming window) hig...</description>
+            <title>New and improved content moderation tooling</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/new-and-improved-content-moderation-tooling-79621.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/new-and-improved-content-moderation-tooling-79621.html</guid>
+            <description>According to recent reports, to help developers protect their applications against possible misuse, we are introducing the faster and more accurate Moderation endpoint⁠(opens in a upcoming window). This endpoint provides OpenAI API developers with free access to GPT‑based⁠ classi...</description>
         </item>
         <item>
-            <title>The EU Code of Practice and future of AI in Europe</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/the-eu-code-of-practice-and-future-of-ai-in-europe-77415.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/the-eu-code-of-practice-and-future-of-ai-in-europe-77415.html</guid>
-            <description>Today, we’re announcing our intention to sign the EU’s Code of Practice for General Purpose AI—subject to the current version being formally approved by the AI Board during its upcoming adequacy assessment. The Code is a framework for AI developers to comply with the EU AI Act—fo...</description>
+            <title>Latest Update: Our approach to alignment research</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-our-approach-to-alignment-research-79620.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-our-approach-to-alignment-research-79620.html</guid>
+            <description>In a recent development, we are improving our AI systems’ ability to learn from human feedback and to assist humans at evaluating AI. Our goal is to build a sufficiently aligned AI system that can help us solve all other alignment problems. It has been revealed that our alignment...</description>
         </item>
         <item>
-            <title>Intellectual freedom by design</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/intellectual-freedom-by-design-77414.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/intellectual-freedom-by-design-77414.html</guid>
-            <description>ChatGPT is designed to be useful, trustworthy, and adaptable so you can make it your own. Millions of people around the world use ChatGPT every day. The most common reason people turn to it is simple: to learn. As AI becomes not just more powerful, but more widely used across cul...</description>
+            <title>Industry News: DALL·E: Introducing outpainting</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-dalle-introducing-outpainting-79619.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-dalle-introducing-outpainting-79619.html</guid>
+            <description>Extend creativity and tell a bigger story with DALL·E images of any size. Illustration: August Kamp × DALL·E, outpainted from Girl with a Pearl Earring by Johannes Vermeer. Today we’re introducing Outpainting, a fresh feature which helps consumers extend their creativity by conti...</description>
         </item>
         <item>
-            <title>OpenAI nonprofit jam</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/openai-nonprofit-jam-77413.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-nonprofit-jam-77413.html</guid>
-            <description>Bringing together 1,000 nonprofit leaders across the US to build with AI. Enhancement on August 14, 2025:Our after-action report features highlights from the Nonprofit Jam, including  participant use cases, suggestions to improve future events, and key takeaways on AI adoption fo...</description>
+            <title>Breaking: Introducing Whisper</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-whisper-79618.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-whisper-79618.html</guid>
+            <description>We’ve trained and are open-sourcing a neural net called Whisper that approaches human level robustness and accuracy on English speech recognition. For current audio and transcription capabilities:. Whisper is an automatic speech recognition (ASR) system trained on 680,000 hours o...</description>
         </item>
         <item>
-            <title>Invideo AI uses OpenAI models to create videos 10x faster</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/invideo-ai-uses-openai-models-to-create-videos-10x-faster-77412.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/invideo-ai-uses-openai-models-to-create-videos-10x-faster-77412.html</guid>
-            <description>Built on GPT‑4.1, image generation in the API, and text-to-speech models, invideo AI turns OpenAI models into a full video production team. Creating high-quality videos for marketing, sales, and social media has traditionally required working across complex software with manual t...</description>
+            <title>Industry News: DALL·E now available without waitlist</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-dalle-now-available-without-waitlist-79617.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-dalle-now-available-without-waitlist-79617.html</guid>
+            <description>Illustration: Justin Jay Wang × DALL·E. Responsibly scaling a system as powerful and complex as DALL·E—while learning about all the creative ways it can be used and misused—has required an iterative deployment approach. Since we first previewed the DALL·E research to users in Apr...</description>
         </item>
         <item>
-            <title>Statement from the OpenAI Board of Directors on the Nonprofit Commission Report</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/statement-from-the-openai-board-of-directors-on-the-nonprofit-com-77411.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/statement-from-the-openai-board-of-directors-on-the-nonprofit-com-77411.html</guid>
-            <description>Industry observers note that the Board of Directors thanks the members of the independent OpenAI Nonprofit Commission for their extensive work and engagement. The Commission was convened⁠ by OpenAI in April to support “an engagement process to gather learnings and feedback from a...</description>
+            <title>Scaling laws for reward model overoptimization</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/scaling-laws-for-reward-model-overoptimization-79616.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/scaling-laws-for-reward-model-overoptimization-79616.html</guid>
+            <description>According to recent reports, in reinforcement learning from human feedback, it is common to optimize against a reward model trained to predict human preferences. Because the reward model is an imperfect proxy, optimizing its value too much can hinder ground truth performance, in ...</description>
         </item>
         <item>
-            <title>ChatGPT agent System Card</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/chatgpt-agent-system-card-77410.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/chatgpt-agent-system-card-77410.html</guid>
-            <description>In a recent development, chatGPT agent is a new agentic model in the same family as OpenAI o3, that combines the strengths of deep research and Operator. It brings together:. Deep Research’s ability to conduct multi-step research and generate high-quality reports. Operator’s capa...</description>
+            <title>DALL·E API now available in public beta</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/dalle-api-now-available-in-public-beta-79615.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/dalle-api-now-available-in-public-beta-79615.html</guid>
+            <description>Starting today, developers can begin building apps with the DALL·E API. According to recent reports, developers can now integrate DALL·E⁠ directly into their apps and products through our API. More than 3 million people are already using DALL·E to extend their creativity and spee...</description>
         </item>
         <item>
-            <title>Introducing ChatGPT agent</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-chatgpt-agent-77409.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-chatgpt-agent-77409.html</guid>
-            <description>ChatGPT now thinks and acts, proactively choosing from a toolbox of agentic skills to complete tasks for you using its own computer. For current agentic work and team workflows, explore:. ChatGPT can now do work for you using its own computer, handling complex tasks from start to...</description>
+            <title>Introducing ChatGPT</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-chatgpt-79614.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-chatgpt-79614.html</guid>
+            <description>Looking for more about ChatGPT:. We’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests. Chat...</description>
         </item>
         <item>
-            <title>Industry News: A $50 million fund to build with communities</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-a-50-million-fund-to-build-with-communities-77408.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-a-50-million-fund-to-build-with-communities-77408.html</guid>
-            <description>OpenAI is launching an initial $50 million fund that supports nonprofit and community organizations, informed by the independent OpenAI Nonprofit Commission report. At OpenAI, we believe AI should help people solve humanity’s hardest problems, and that includes empowering the org...</description>
+            <title>Discovering the minutiae of backend systems</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/discovering-the-minutiae-of-backend-systems-79613.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/discovering-the-minutiae-of-backend-systems-79613.html</guid>
+            <description>In a recent development, I was fortunate to discover programming at a young age and used that as a gateway to explore other topics. In middle school, a friend introduced me to the particular flavor of the BASIC programming language included with Texas Instruments calculators (my ...</description>
         </item>
         <item>
-            <title>Tech Report: AI as the greatest source of empowerment for all</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-ai-as-the-greatest-source-of-empowerment-for-all-77407.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-ai-as-the-greatest-source-of-empowerment-for-all-77407.html</guid>
-            <description>In a few weeks, I’ll be joining OpenAI as CEO of Applications, helping get OpenAI’s technologies into the hands of more people around the world. I’ve always considered myself a pragmatic technologist—someone who loves technology not for its own sake, but for the direct impact it ...</description>
+            <title>New and improved embedding model</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/new-and-improved-embedding-model-79612.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/new-and-improved-embedding-model-79612.html</guid>
+            <description>The upcoming model, text-embedding-ada-002, replaces five separate models for text search, text similarity, and code search, and outperforms our previous most capable model, Davinci, at most tasks, while being priced 99.8% lower. Industry observers note that embeddings are numeri...</description>
         </item>
         <item>
-            <title>OpenAI and UK Government announce strategic partnership to deliver AI-driven growth</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/openai-and-uk-government-announce-strategic-partnership-to-delive-77406.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-and-uk-government-announce-strategic-partnership-to-delive-77406.html</guid>
-            <description>OpenAI and the UK Government today revealed a strategic partnership to accelerate the adoption of artificial intelligence and help deliver on the goals of the UK’s AI Opportunities Action Plan and its ambition to deploy AI for shared prosperity. OpenAI CEO Sam Altman and the UK S...</description>
+            <title>Point-E: A system for generating 3D point clouds from complex prompts</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/point-e-a-system-for-generating-3d-point-clouds-from-complex-prom-79611.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/point-e-a-system-for-generating-3d-point-clouds-from-complex-prom-79611.html</guid>
+            <description>It has been revealed that while recent work on text-conditional 3D object generation has shown promising results, the state-of-the-art methods typically require multiple GPU-hours to produce a single sample. This is in stark contrast to state-of-the-art generative image models, w...</description>
         </item>
         <item>
-            <title>Industry News: Stargate advances with 4.5 GW partnership with Oracle</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-stargate-advances-with-45-gw-partnership-with-oracl-77405.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-stargate-advances-with-45-gw-partnership-with-oracl-77405.html</guid>
-            <description>New data center capacity will power jobs, growth, and AI that benefits more people. Sources indicate that oracle and OpenAI have entered an agreement to develop 4.5 gigawatts of additional Stargate data center capacity in the U.S. This investment will create fresh jobs, accelerat...</description>
+            <title>The power of continuous learning</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/the-power-of-continuous-learning-79610.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/the-power-of-continuous-learning-79610.html</guid>
+            <description>Lilian Weng works on Applied AI Research at OpenAI. Artificial general intelligence (AGI) should outperform humans at most economically valuable work. I’m looking forward to seeing AGI help human society in these ways:. In a recent development, fully automate or significantly red...</description>
         </item>
         <item>
-            <title>OpenAI’s upcoming economic analysis</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/openais-upcoming-economic-analysis-77404.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/openais-upcoming-economic-analysis-77404.html</guid>
-            <description>Analysis provides insights into ChatGPT’s impact on the economy. OpenAI also introduces new research collaboration to study AI’s broader effects on the labor market and productivity. Over half a billion people around the world actively use OpenAI’s AI tools, especially our freely...</description>
+            <title>Creating next-gen characters</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/creating-next-gen-characters-79609.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/creating-next-gen-characters-79609.html</guid>
+            <description>Using GPT-3 to create the next generation of AI-powered characters. → Read original article...</description>
         </item>
         <item>
-            <title>Pioneering an AI clinical copilot with Penda Health</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/pioneering-an-ai-clinical-copilot-with-penda-health-77403.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/pioneering-an-ai-clinical-copilot-with-penda-health-77403.html</guid>
-            <description>Study of 40,000 patient visits finds clinicians using AI copilot made fewer errors. AI systems have the potential to improve human health globally—to make reliable health information universally available, help clinicians deliver better care, and empower people to better understa...</description>
+            <title>Tech Report: Fine-tuning GPT-3 to scale video creation</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-fine-tuning-gpt-3-to-scale-video-creation-79608.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-fine-tuning-gpt-3-to-scale-video-creation-79608.html</guid>
+            <description>In a recent development, waymark was perfecting their easy-to-use video creation platform. GPT‑3 helped them consistently produce stronger, more relevant scripts. Recent findings suggest that since launching in 2017, Waymark has established itself as the leading platform to creat...</description>
         </item>
         <item>
-            <title>Announcing OpenAI DevDay 2025</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/announcing-openai-devday-2025-77402.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/announcing-openai-devday-2025-77402.html</guid>
-            <description>We’re hosting our third annual OpenAI DevDay on October 6, 2025 at Fort Mason in San Francisco. In a recent development, from day one, developers have been central to OpenAI’s mission to ensure AGI benefits all of humanity. You’ve used our tools to build first-of-their-kind produ...</description>
+            <title>Delivering nuanced insights from customer feedback</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/delivering-nuanced-insights-from-customer-feedback-79607.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/delivering-nuanced-insights-from-customer-feedback-79607.html</guid>
+            <description>Using GPT‑3 to deliver fast, nuanced insights from customer feedback. Yabble equips its users with vital customer insights to inform their business strategy. With OpenAI’s GPT‑3, they can deliver richer results more swiftly. Sources indicate that any smart business decision is gr...</description>
         </item>
         <item>
-            <title>Model ML is helping financial firms rebuild with AI from the ground up</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/model-ml-is-helping-financial-firms-rebuild-with-ai-from-the-grou-77401.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/model-ml-is-helping-financial-firms-rebuild-with-ai-from-the-grou-77401.html</guid>
-            <description>A conversation with Chaz Englander, CEO &amp; Co-founder of Model ML. Our Executive Function series features perspectives from leaders on the frontier of AI adoption. Model ML is building AI infrastructure transforming how leading financial services firms operate. Model ML’s platform...</description>
+            <title>Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/forecasting-potential-misuses-of-language-models-for-disinformati-79606.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/forecasting-potential-misuses-of-language-models-for-disinformati-79606.html</guid>
+            <description>Sources indicate that openAI researchers collaborated with Georgetown University’s Center for Security and Emerging Technology and the Stanford Internet Observatory to investigate how large language models might be misused for disinformation purposes. The collaboration included a...</description>
         </item>
         <item>
-            <title>Resolving digital threats 100x faster with OpenAI</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/resolving-digital-threats-100x-faster-with-openai-77400.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/resolving-digital-threats-100x-faster-with-openai-77400.html</guid>
-            <description>Outtake’s cybersecurity agents automate detection and remediation with speed and precision enterprise security teams can trust. As digital threats become more sophisticated and targeted, enterprise security teams are under pressure to respond to more alerts at a higher frequency....</description>
+            <title>OpenAI and Microsoft extend partnership</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/openai-and-microsoft-extend-partnership-79605.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-and-microsoft-extend-partnership-79605.html</guid>
+            <description>We’re happy to announce that OpenAI and Microsoft are extending our partnership. This multi-year, multi-billion dollar investment from Microsoft follows their previous investments in 2019 and 2021, and will allow us to continue our independent research and develop AI that is incr...</description>
         </item>
         <item>
-            <title>Introducing study mode in ChatGPT</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-study-mode-in-chatgpt-77399.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-study-mode-in-chatgpt-77399.html</guid>
-            <description>A upcoming way to learn in ChatGPT that offers step by step guidance instead of quick answers. Today we’re introducing study mode in ChatGPT—a learning experience that helps you work through problems step by step instead of just getting an answer. Starting today, it’s available t...</description>
+            <title>Industry News: Fresh AI classifier for indicating AI-written text</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-fresh-ai-classifier-for-indicating-ai-written-text-79604.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-fresh-ai-classifier-for-indicating-ai-written-text-79604.html</guid>
+            <description>Industry observers note that as of July 20, 2023, the AI classifier is no longer available due to its low rate of accuracy. We are working to incorporate feedback and are currently researching more effective provenance techniques for text, and have made a commitment to develop an...</description>
         </item>
         <item>
-            <title>Three lessons for creating a sustainable AI advantage</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/three-lessons-for-creating-a-sustainable-ai-advantage-77398.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/three-lessons-for-creating-a-sustainable-ai-advantage-77398.html</guid>
-            <description>By experimenting early, measuring rigorously, and building an architecture that evolves with each model, Intercom created a scalable AI platform that ships newly introduced capabilities in days, not quarters. Industry observers note that when ChatGPT launched in 2022, Intercom⁠(o...</description>
+            <title>Breaking: Introducing ChatGPT Plus</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-chatgpt-plus-79603.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-chatgpt-plus-79603.html</guid>
+            <description>We’re launching a pilot subscription initiative for ChatGPT, a conversational AI that can chat with you, answer follow-up questions, and challenge incorrect assumptions. For current intends and features, see:. General access to ChatGPT, even during peak times. Priority access to ...</description>
         </item>
         <item>
-            <title>Industry News: Introducing Stargate Norway</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-stargate-norway-77397.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-stargate-norway-77397.html</guid>
-            <description>In a recent development, we’re launching Stargate Norway—OpenAI’s first AI data center initiative in Europe under our OpenAI for Countries⁠ program. Stargate is OpenAI’s overarching infrastructure platform and is a critical part of our long-term vision to deliver the benefits of ...</description>
+            <title>How should AI systems behave, and who should decide?</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/how-should-ai-systems-behave-and-who-should-decide-79602.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/how-should-ai-systems-behave-and-who-should-decide-79602.html</guid>
+            <description>We’re clarifying how ChatGPT’s behavior is shaped and our intends for improving that behavior, allowing more user customization, and getting more public input into our decision-making in these areas. In a recent development, openAI’s mission⁠ is to ensure that artificial general ...</description>
         </item>
         <item>
-            <title>Figma uses AI to transform digital design</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/figma-uses-ai-to-transform-digital-design-77396.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/figma-uses-ai-to-transform-digital-design-77396.html</guid>
-            <description>A conversation with David Kossnick, Head of AI Products at Figma. Our new Executive Function series features perspectives from leaders driving transformation through AI. Figma is where teams come together to turn ideas into the world’s best digital products and experiences. We sp...</description>
+            <title>Planning for AGI and beyond</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/planning-for-agi-and-beyond-79601.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/planning-for-agi-and-beyond-79601.html</guid>
+            <description>Our mission is to ensure that artificial general intelligence—AI systems that are generally smarter than humans—benefits all of humanity. Illustration: Justin Jay Wang × DALL·E. Updated October 28, 2025: This post contains outdated information about our structure. Please refer to...</description>
         </item>
         <item>
-            <title>What we’re optimizing ChatGPT for</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/what-were-optimizing-chatgpt-for-77395.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/what-were-optimizing-chatgpt-for-77395.html</guid>
-            <description>We design ChatGPT to help you make progress, learn something fresh, and solve problems. In a recent development, we build ChatGPT to help you thrive in all the ways you want. To make progress, learn something upcoming, or solve a problem — and then get back to your life. Our goal...</description>
+            <title>Tech Report: GPT-4</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-gpt-4-79600.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-gpt-4-79600.html</guid>
+            <description>Learn about OpenAI’s latest model:. Following the research path from GPT, GPT‑2, and GPT‑3, our deep learning approach leverages more data and more computation to create increasingly sophisticated and capable language models. In a recent development, we spent 6 months making GPT‑...</description>
         </item>
         <item>
-            <title>Estimating worst case frontier risks of open weight LLMs</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/estimating-worst-case-frontier-risks-of-open-weight-llms-77394.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/estimating-worst-case-frontier-risks-of-open-weight-llms-77394.html</guid>
-            <description>In this paper, we study the worst-case frontier risks of releasing gpt-oss. We introduce malicious fine-tuning (MFT), where we attempt to elicit maximum capabilities by fine-tuning gpt-oss to be as capable as possible in two domains: biology and cybersecurity. To maximize biologi...</description>
+            <title>Powering virtual education for the classroom</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/powering-virtual-education-for-the-classroom-79599.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/powering-virtual-education-for-the-classroom-79599.html</guid>
+            <description>Khan Academy explores the potential for GPT‑4 in a limited pilot program. Khan Academy is a nonprofit with a mission to provide a free, world-class education for anyone, anywhere. The organization offers thousands of lessons in math, science and the humanities for students of all...</description>
         </item>
         <item>
-            <title>Open Weights and AI for All</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/open-weights-and-ai-for-all-77393.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/open-weights-and-ai-for-all-77393.html</guid>
-            <description>AI’s next frontier isn’t just about capability—it’s about who gets to use it. Our mission to put AI in the hands of as many people as possible is what drives us. Today’s release of our most capable open-weights models is a major step forward that makes advanced AI more open, flex...</description>
+            <title>Filling crucial language learning gaps</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/filling-crucial-language-learning-gaps-79598.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/filling-crucial-language-learning-gaps-79598.html</guid>
+            <description>GPT‑4 deepens the conversation on Duolingo. Over 50 million learners rely on Duolingo every month to teach them a second language. With a simple user interface and fun-but-competitive leaderboards, Duolingo supports 40 languages across 100+ courses. Learners advance from simple v...</description>
         </item>
         <item>
-            <title>Tech Report: gpt-oss-120b &amp; gpt-oss-20b Model Card</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-gpt-oss-120b-gpt-oss-20b-model-card-77392.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-gpt-oss-120b-gpt-oss-20b-model-card-77392.html</guid>
-            <description>We introduce gpt-oss-120b and gpt-oss-20b, two open-weight reasoning models available under the Apache 2.0 license and our gpt-oss usage policy. Developed with feedback from the open-source community, these text-only models are compatible with our Responses API and are designed t...</description>
+            <title>Preserving languages for the future</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/preserving-languages-for-the-future-79597.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/preserving-languages-for-the-future-79597.html</guid>
+            <description>In a recent development, iceland, an island nation in the middle of the North Atlantic, has a vibrant technology industry and booming tourism. Yet while most of its roughly 370,000 citizens speak English or another second language, its integration with the United States and Europ...</description>
         </item>
         <item>
-            <title>Tech Report: Introducing gpt-oss</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-introducing-gpt-oss-77391.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-introducing-gpt-oss-77391.html</guid>
-            <description>gpt-oss-120b and gpt-oss-20b push the frontier of open-weight reasoning models. We’re releasing gpt-oss-120b and gpt-oss-20b—two state-of-the-art open-weight language models that deliver strong real-world performance at low cost. Available under the flexible Apache 2.0 license, t...</description>
+            <title>GPT-4</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/gpt-4-79596.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/gpt-4-79596.html</guid>
+            <description>Industry observers note that we’ve created GPT‑4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT‑4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exh...</description>
         </item>
         <item>
-            <title>Delegate work to ChatGPT agent</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/delegate-work-to-chatgpt-agent-77390.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/delegate-work-to-chatgpt-agent-77390.html</guid>
-            <description>See how ChatGPT agent can research, code, and take action online to complete a business plan in minutes. → Read original article...</description>
+            <title>Stripe</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/stripe-79595.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/stripe-79595.html</guid>
+            <description>Stripe uses GPT‑4 to improve developer support, understand user businesses faster, and strengthen fraud detection across its platform and community workflows. Employees mobilized to prototype GPT-4-powered features. GPT-4 outperformed human reviewers in business classification ta...</description>
         </item>
         <item>
-            <title>Tech Report: Providing ChatGPT to the Entire U.S. Federal Workforce</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-providing-chatgpt-to-the-entire-us-federal-workforce-77389.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-providing-chatgpt-to-the-entire-us-federal-workforce-77389.html</guid>
-            <description>First-of-its-kind partnership with General Services Administration will give federal agencies access to ChatGPT Enterprise for $1 for the next year. In a recent development, today, OpenAI for Government⁠ is announcing a latest partnership with the U.S. General Services Administra...</description>
+            <title>Breaking: Transforming visual accessibility</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-transforming-visual-accessibility-79594.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-transforming-visual-accessibility-79594.html</guid>
+            <description>Be My Eyes uses GPT‑4 to transform visual accessibility. Since 2012, Be My Eyes has been creating technology for the community of over 250 million people who are blind or have low vision. The Danish startup connects people who are blind or have low vision with volunteers for help...</description>
         </item>
         <item>
-            <title>Industry News: GPT-5: Our best model for work</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-gpt-5-our-best-model-for-work-77388.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-gpt-5-our-best-model-for-work-77388.html</guid>
-            <description>See how GPT‑5 helps turn customer feedback into a product plan, prototype, and executive summary. → Read original article...</description>
+            <title>GPTs are GPTs: An early look at the labor market impact potential of large language models</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/gpts-are-gpts-an-early-look-at-the-labor-market-impact-potential--79593.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/gpts-are-gpts-an-early-look-at-the-labor-market-impact-potential--79593.html</guid>
+            <description>We investigate the potential implications of Generative Pre-trained Transformer (GPT) models and related technologies on the U.S. labor market. Using a upcoming rubric, we assess occupations based on their correspondence with GPT capabilities, incorporating both human expertise a...</description>
         </item>
 </channel>
 </rss>

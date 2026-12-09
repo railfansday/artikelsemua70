@@ -4,8 +4,79 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:15:17 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:03:11 -0000</lastBuildDate>
     
+            <item>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-78939.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-78939.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-78828.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-78828.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Breaking: Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-releasing-swift-transformers-run-on-device-llms-in-apple-78792.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-releasing-swift-transformers-run-on-device-llms-in-apple-78792.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Apple is getting this wrong</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-78530.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-78530.html</guid>
+                <description>It has been revealed that apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Apple had claimed that they contacted OpenA...</description>
+            </item>
+            <item>
+                <title>Tech Report: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-introducing-anylanguagemodel-one-api-for-local-and-re-78210.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-introducing-anylanguagemodel-one-api-for-local-and-re-78210.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Revisiting JiT: Denoising Correction and Late-Stage Pixel Refinement</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/revisiting-jit-denoising-correction-and-late-stage-pixel-refineme-78063.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/revisiting-jit-denoising-correction-and-late-stage-pixel-refineme-78063.html</guid>
+                <description>Industry observers note that arXiv:2611.13120v2 Announce Type: replace-cross 
+Abstract: Recent work on latent-free diffusion transformers has demonstrated the feasibility of training high-resolution image generators without a latent VAE. This avoids compression artifacts from the...</description>
+            </item>
+            <item>
+                <title>FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/fireant-frugal-inference-and-resource-efficient-agent-for-on-devi-77871.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/fireant-frugal-inference-and-resource-efficient-agent-for-on-devi-77871.html</guid>
+                <description>According to recent reports, arXiv:2612.06285v2 Announce Type: replace 
+Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first ...</description>
+            </item>
+            <item>
+                <title>Latest Update: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-77759.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-77759.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but weren't always sure how to get...</description>
+            </item>
+            <item>
+                <title>Breaking: RegTech100 reveals 100 companies to watch in 2027</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-regtech100-reveals-100-companies-to-watch-in-2027-77725.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-regtech100-reveals-100-companies-to-watch-in-2027-77725.html</guid>
+                <description>RegTech Analyst has released the tenth edition of its RegTech100, recognising 100 companies that financial institutions should monitor as they prepare to tackle increasing regulatory and compliance challenges in 2027. The latest RegTech100 identifies businesses developing technol...</description>
+            </item>
+            <item>
+                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--77723.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--77723.html</guid>
+                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they said (speech recognition). Then, you want to decide where to se...</description>
+            </item>
+            <item>
+                <title>This free Android launcher brings back everything I loved about Nova – like no ads</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/this-free-android-launcher-brings-back-everything-i-loved-about-n-77423.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/this-free-android-launcher-brings-back-everything-i-loved-about-n-77423.html</guid>
+                <description>Industry observers note that supernova Launcher is a free, open-source Android home screen launcher that picks up where Nova Launcher left off. It’s highly customizable, has no ads or tracking, and is available to download from F-Droid. Nova Launcher was one of the most widely us...</description>
+            </item>
             <item>
                 <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
                 <link>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-77218.html</link>
@@ -29,72 +100,6 @@
                 <link>https://railfansday.github.io/artikelsemua70/artikel/the-commodore-callback-is-the-coolest-and-most-functional-flip-ph-76770.html</link>
                 <guid>https://railfansday.github.io/artikelsemua70/artikel/the-commodore-callback-is-the-coolest-and-most-functional-flip-ph-76770.html</guid>
                 <description>Commodore brought the internet into our homes with its bulky, beige Commodore 64, an 8-bit behemoth of ’80s technology that became one of the best-selling desktop computers of all time. More than 40 years later, the resurrected company is no longer building for a world where the ...</description>
-            </item>
-            <item>
-                <title>The iPhone Duo is outselling better foldables from Samsung – but why?</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/the-iphone-duo-is-outselling-better-foldables-from-samsung-but-wh-76705.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-iphone-duo-is-outselling-better-foldables-from-samsung-but-wh-76705.html</guid>
-                <description>A report from Counterpoint Research asserts that the iPhone Duo outsold the Samsung Galaxy Z Fold 8 and Z Fold 8 Ultra by 37% in its third week. However, over the entire three-week period of Duo’s sales, Samsung’s two foldables combined outsold it — but only by 2%. Also: ZDNET’s ...</description>
-            </item>
-            <item>
-                <title>Industry News: Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-your-pixel-watch-can-unlock-itself-and-turn-prompts-76704.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-your-pixel-watch-can-unlock-itself-and-turn-prompts-76704.html</guid>
-                <description>Two new Pixel Watch features are arriving in the Wear OS 7.1 software revision: Users can now unlock their Pixel Watches with their Pixel phones and create whatever widgets their hearts desire by describing them in plain text. Here’s how these two features work, which phone and w...</description>
-            </item>
-            <item>
-                <title>Tech Report: Your Android’s best security feature just got a big update – how to get it</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-your-androids-best-security-feature-just-got-a-big-up-76703.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-your-androids-best-security-feature-just-got-a-big-up-76703.html</guid>
-                <description>According to recent reports, with all the spammers, scammers, and security threats plaguing us and our devices, securing your Android phone is critical. Toward that end, Google offers a built-in feature called Advanced Protection that aims to defend you against online attacks, ma...</description>
-            </item>
-            <item>
-                <title>Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apples-iphone-app-of-the-year-turned-my-phone-into-a-retro-camera-76701.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apples-iphone-app-of-the-year-turned-my-phone-into-a-retro-camera-76701.html</guid>
-                <description>Apple has announced its 2026 App Store Award winners, with (Not Boring) Camera named iPhone App of the Year and Things 3 named Mac App of the Year – both of which I can’t stop using. We’re into the first week of December, which means it is time for the year in review. Apple’s awa...</description>
-            </item>
-            <item>
-                <title>Tech Report: This fresh iPhone Photos feature will fix your biggest problem with Favorites</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-this-fresh-iphone-photos-feature-will-fix-your-bigges-76698.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-this-fresh-iphone-photos-feature-will-fix-your-bigges-76698.html</guid>
-                <description>My iPhone’s Photos app is a hot mess. I’m bad at adding photos to the few albums I’ve made, so searching for a photo is like looking for a needle in a haystack. However, a newly introduced feature in iOS 27 allows deeper organization in the Photos app with star ratings from 1 to ...</description>
-            </item>
-            <item>
-                <title>Breaking: Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-watch-out-whoop-screenless-fitbit-air-and-garmin-cirqa-s-76697.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-watch-out-whoop-screenless-fitbit-air-and-garmin-cirqa-s-76697.html</guid>
-                <description>Demand for screenless fitness bands saw a record high in the third quarter of 2026, several months after Google and Garmin unveiled their own versions of the health trackers. Shipments of fitness bands rose 2.9% year-on-year, following a 2% decline in the second quarter of 2026, ...</description>
-            </item>
-            <item>
-                <title>Life360&amp;#8217;s upcoming Apple Watch app tracks kids who don’t have a smartphone</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/life3608217s-upcoming-apple-watch-app-tracks-kids-who-dont-have-a-76690.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/life3608217s-upcoming-apple-watch-app-tracks-kids-who-dont-have-a-76690.html</guid>
-                <description>Parents can view the location of their child’s Apple Watch alongside the other members of their Circle. Parents can view the location of their child’s Apple Watch alongside the other members of their Circle. Life360 is launching an Apple Watch app in the US, allowing parents to t...</description>
-            </item>
-            <item>
-                <title>The Apple Watch Series 12 has returned to its lowest price to date</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/the-apple-watch-series-12-has-returned-to-its-lowest-price-to-dat-76686.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-apple-watch-series-12-has-returned-to-its-lowest-price-to-dat-76686.html</guid>
-                <description>You can also save on Apple’s latest Magic Mouse, a Headspace sub, and a gadget that makes it easier to mask your grays. You can also save on Apple’s latest Magic Mouse, a Headspace sub, and a gadget that makes it easier to mask your grays. If you buy something from a link, The Ve...</description>
-            </item>
-            <item>
-                <title>Light Phone 3 finally has an app store – how to try the ‘Tool Library’ today</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/light-phone-3-finally-has-an-app-store-how-to-try-the-tool-librar-76682.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/light-phone-3-finally-has-an-app-store-how-to-try-the-tool-librar-76682.html</guid>
-                <description>The Light Phone 3, a premium $899 “dumbphone” with a minimalist UI, finally has its own app store: the “Tool Library,” offering dozens of free apps developed by its community. Light calls them “tools” to differentiate them from typical apps you’d download on a smartphone, as they...</description>
-            </item>
-            <item>
-                <title>Breaking: Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-android-autos-massive-overhaul-is-coming-soon-3-long-awa-76677.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-android-autos-massive-overhaul-is-coming-soon-3-long-awa-76677.html</guid>
-                <description>According to recent reports, google’s upcoming Android Auto redesign, known as Cielo, will introduce several changes. Multiple reports have offered a first look at the revamped platform, which delivers on several promises Google made at I/O 2026. All signs point to an early 2027 ...</description>
-            </item>
-            <item>
-                <title>The Apple Magic Mouse just dropped to its lowest price ever on Amazon</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/the-apple-magic-mouse-just-dropped-to-its-lowest-price-ever-on-am-76675.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-apple-magic-mouse-just-dropped-to-its-lowest-price-ever-on-am-76675.html</guid>
-                <description>In a recent development, the Apple Magic Mouse can help you unlock the full potential of your MacBook, iPad, and other Apple devices, and right now you can pick it up on sale at Amazon. The white variant is currently down to just $50, which is a 37% discount and saves you $29 com...</description>
             </item>
 </channel>
 </rss>
