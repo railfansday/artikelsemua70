@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to choose the right architecture for your AI agents</title>
+    <meta name="description" content="The front door to AI in the workplace. In a recent development, for almost every team, moving AI agents from prototypes to production workloads exposes the">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua70/artikel/how-to-choose-the-right-architecture-for-your-ai-agents-82351.html">
+    <meta property="og:title" content="How to choose the right architecture for your AI agents">
+    <meta property="og:description" content="The front door to AI in the workplace. In a recent development, for almost every team, moving AI agents from prototypes to production workloads exposes the">
+    <meta property="og:image" content="https://storage.googleapis.com/gweb-cloudblog-publish/images/Ai_infrastructure.max-2500x2500.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua70/artikel/how-to-choose-the-right-architecture-for-your-ai-agents-82351.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to choose the right architecture for your AI agents", "image": ["https://storage.googleapis.com/gweb-cloudblog-publish/images/Ai_infrastructure.max-2500x2500.jpg"], "datePublished": "2026-12-10T17:00:00", "dateModified": "2026-12-10T22:23:26.263494", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua70/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua70/artikel/how-to-choose-the-right-architecture-for-your-ai-agents-82351.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to choose the right architecture for your AI agents</h1>
+        <div class="meta-line">🌐 Source: <strong>Google</strong> &bull; 📅 10 Dec 2026 &bull; ⏱️ 8 min read (1525 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, for almost every team, moving AI agents from prototypes to production workloads exposes the same operational headaches: You need repeatable environments with the right repos and tools ready to go.</li><li style='margin-bottom:6px;'>Solving those problems starts with how you place an agent's reasoning loop relative to the sandbox executing its tools, and how multiple agents hand off work across trust boundaries.</li><li style='margin-bottom:6px;'>In a recent development, teams leveraging Google’s open infrastructure for autonomous agents, such as Agent Substrate and Agent Executor (AX), can build a single secure and performant Kubernetes platform that supports all their different agentic use cases.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-82351"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-82351"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-82351"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How to choose the right architecture for your AI agents" loading="lazy" src="https://storage.googleapis.com/gweb-cloudblog-publish/images/Ai_infrastructure.max-2500x2500.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-82351">The front door to AI in the workplace.</p>
+<p>In a recent development, for almost every team, moving AI agents from prototypes to production workloads exposes the same operational headaches: You need repeatable environments with the right repos and tools ready to go. You need a way to run untrusted code without putting sensitive API keys inside the sandbox, as well as guardrails so unattended loops cannot burn through tokens or spend budgets. Finally, you need an independent way to verify that an agent actually finished the job.</p>
+<p>Solving those problems starts with how you place an agent's reasoning loop relative to the sandbox executing its tools, and how multiple agents hand off work across trust boundaries.</p>
+<p>In a recent development, teams leveraging Google’s open infrastructure for autonomous agents, such as Agent Substrate and Agent Executor (AX), can build a single secure and performant Kubernetes platform that supports all their different agentic use cases. In this blog post, we look at the various patterns you can use, and the pros and cons of each for various workloads, and how to begin implementing them using Agent Substrate and AX.</p>
+<p>In a recent development, every agent has two parts. The brain is the reasoning loop and planner that calls a model and picks the next step. The hands are the sandboxes — such as gVisor or microVM-backed containers — holding the shell, repository files, compilers, and tools needed to execute work and return results.</p>
+<p>According to recent reports, where you run the brain relative to the hands shapes how you protect credentials and the reasoning loop, how many sandboxes a single agent can drive, and how you pause idle work to save compute. In practice, production workloads on Google Kubernetes Engine (GKE) use one of three topologies:.</p>
+<p>Co-located. The brain and hands run together inside one sandbox.</p>
+<p>Decoupled. The brain runs outside the sandbox and drives one or more isolated sandboxes for tool execution.</p>
+<p>Multi-agent. Separate brains with distinct permissions pass work and workspace state across trust boundaries.</p>
+<p>In a recent development, the first two topologies cover single-agent execution. The third covers multi-agent workflows where one agent should not hold every permission, such as a coding agent handing off its changes to an independent verifier. Let’s take a look at each of these topologies.</p>
+<p>In the co-located topology, the reasoning loop and tools run together inside one stateful sandbox, attached to a prepared workspace that holds the necessary context and dependencies. One sandbox maps to one agent.</p>
+<p>It has been revealed that this approach brings three clear benefits. First, it keeps latency low for tool-heavy workloads. A coding agent that runs thousands of file reads, searches, and builds per turn talks to the local filesystem rather than paying a network round-trip on every step. Second, it simplifies packaging and onboarding. Teams can run an existing CLI agent harness as a single container image without splitting its loop from its tools, and start from a pre-warmed workspace snapshot so every run gets the same repo and dependencies in seconds. Third, it fits private VPC or air-gapped clusters cleanly because both reasoning and execution stay inside one network perimeter.</p>
+<p>Choosing the co-located topology doesn't necessarily mean compromising on security or wasting compute. Many teams keep sensitive credentials outside the sandbox by injecting model API keys and tokens at the egress gateway on approved outbound HTTPS calls. Agent Substrate and AX support this natively by verifying each sandbox's cryptographic workload identity outside the container, keeping raw secrets out of container environment variables and filesystems. Using Agent Substrate's checkpoint and suspend primitives, you can persist an idle sandbox's workspace state to storage, release its compute, and restore it when work resumes.</p>
+<p>According to recent reports, in the decoupled topology, the reasoning loop runs outside the tool sandbox in a separate trusted boundary, and one brain can drive one or more isolated sandboxes from the same prepared workspace snapshot. While many cases run the brain and hands within the same cluster, this topology also supports an external brain running outside your cluster, such as a managed agent service driving sandboxes on your GKE cluster.</p>
+<p>Teams choose the decoupled topology whenever untrusted tool execution must stay separate from the planner loop, runtime guardrails, and model keys, or when pairing a managed agent service with self-hosted sandboxes in their own VPC.</p>
+<p>Depending on where the brain runs and what your network allows, the brain and sandbox can connect in two ways:.</p>
+<p>Brain connects into the sandbox. The sandbox blocks all outbound network access to help prevent untrusted code from exfiltrating data, and the brain initiates connections into the sandbox to wake it and run tools. This works well when both live inside the same GKE cluster or private VPC.</p>
+<p>Sandbox connects out to the brain. The sandbox exposes no inbound ports. Instead, it opens an outbound connection strictly to the brain while egress policy blocks all other destinations. This works well when an external brain, such as a managed agent service, cannot reach private sandboxes through your cluster firewall.</p>
+<p>In both setups, the brain controls when to suspend an idle sandbox and when to resume it for the next step.</p>
+<p>Figure 1: Single-agent execution topologies. The co-located topology runs brain and hands inside one sandbox behind a host-enforced egress gateway. The decoupled topology keeps the brain and model keys outside the sandbox while driving isolated hands in Kubernetes.</p>
+<p>The multi-agent topology covers distinct agent brains collaborating across separate trust boundaries, each with its own identity, permissions, budget, and audit trail.</p>
+<p>According to recent reports, teams use multi-agent topologies for two types of boundaries. Least-privilege separation of duties prevents a prompt-injected coder agent from approving its own pull request by handing off its work to an independent verifier running with separate credentials in a different sandbox. Similarly, a user-facing agent holding non-exportable personal credentials (such as a user OAuth token) can stay inside a trusted boundary while delegating code execution to a shared cluster that never receives those credentials.</p>
+<p id="sec-mid-82351">It has been revealed that multi-agent handoff never shares live TCP sockets or process memory across boundaries. Co-located sandboxes hand off across a clean disk boundary after the first sandbox suspends or exits. Decoupled brains hand off over a brokered control-plane protocol, such as Model Context Protocol (MCP), Agent2Agent (A2A) protocol, or a Task API, paired with immutable copy-on-write workspace snapshots so the verifier inspects frozen state.</p>
+<p>Sources indicate that figure 2: Multi-agent handoff topology. Distinct Coder and Verifier agents keep separate credentials and hand off work through a control-plane broker paired with a clean disk boundary or immutable copy-on-write workspace snapshot, without sharing live sockets or memory.</p>
+<p>Match the topology to local data gravity, control-loop isolation, and separation-of-duties needs.</p>
+<p>High local file gravity, monolithic harnesses, air-gapped clusters.</p>
+<p>High-risk untrusted code, 1:N parallel sandboxes, or external managed brains driving VPC sandboxes.</p>
+<p>Multi-stage workflows needing separation of duties.</p>
+<p>Outside the sandbox in the same cluster or an external service.</p>
+<p>Separate loops across trust boundaries.</p>
+<p>1:1 workload identity; host egress injects keys.</p>
+<p>1:N sandboxes; brain holds model keys, host gates egress and injects tool credentials.</p>
+<p>N distinct agents; per-role credentials and audit trails.</p>
+<p>Caller- or agent-initiated suspend.</p>
+<p>Brain initiates suspend and resume.</p>
+<p>Clean disk handoff or brokered A2A/Task API plus snapshot.</p>
+<p>Supporting all three topologies on GKE does not require three separate platforms. Agent Substrate and AX split the problem into two layers that work together on any Kubernetes cluster. Agent Substrate is the sandbox runtime that handles where and how an agent runs safely and performantly, while AX defines what the agent works on and what files and context it needs.</p>
+<p>AX’s developer preview turns your agents and their context into a portable, declarative environment for any agent harness or container. You declare a Task as the unit of work and a Workspace that packages the context the agent needs such as repos and tools into a reusable warm snapshot. Because those specs stay independent of the underlying cluster, you can test an agent on your laptop and promote the same manifest to GKE. With this foundation, AX’s roadmap now tackles the core agentic capabilities teams otherwise build from scratch such as platform-enforced budgets, verification as a first-class input, and higher level abstractions and tools to handle goal-or swarm-oriented workloads.</p>
+<p>Figure 3: One Kubernetes stack across local development and GKE, with ax promote moving manifests from a laptop to GKE without exporting cluster Secrets.</p>
+<p>Go deeper: Read the Google for Developers blog posts “Agents are sessions, not requests: size GKE node pools for AI agent sessions” and “Declare AI agent workloads once and run them from your laptop to Kubernetes with AX” or explore the always-on-agent reference implementation for a live example of suspendable agents on Agent Substrate.</p>
+<p>Sources indicate that try it: Run the open-source AX developer preview and read the Agent Substrate documentation. Deploy on GKE when you’re ready by following the Agent Substrate on GKE installation guide and the GKE agent workload architecture guide to match each workload to the right runtime.</p>
+<p>By Elan Markowitz • 6-minute read.</p>
+<p>By Gopinath Balakrishnan • 8-minute read.</p>
+<p id="sec-end-82351">By Pablo Rodriguez Rodriguez • 6-minute read.</p>
+<p style="margin-top: 25px;">
+<a href="https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="getting-the-source-right-not-just-the-fact-source-aware-verificat-82515.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #82515. Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents
+        </a>
+        
+        <a href="tech-report-klarnas-ai-assistant-does-the-work-of-700-full-time-a-83955.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #83955. Tech Report: Klarna's AI assistant does the work of 700 full-time agents
+        </a>
+        
+        <a href="automating-customer-support-agents-83923.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #83923. Automating customer support agents
+        </a>
+        
+        <a href="mle-bench-evaluating-machine-learning-agents-on-machine-learning--83845.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #83845. MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

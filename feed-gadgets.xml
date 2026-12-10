@@ -4,102 +4,101 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 03:02:40 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:30:10 -0000</lastBuildDate>
     
             <item>
-                <title>Latest Update: How We Used Codex to Ship Sora for Android in 28 Days</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-how-we-used-codex-to-ship-sora-for-android-in-28-da-81339.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-how-we-used-codex-to-ship-sora-for-android-in-28-da-81339.html</guid>
-                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. In November, we launched the Sora Android app to the world, giving anyone with an Android device the ability to turn a short prompt into a vivid video. On ...</description>
-            </item>
-            <item>
-                <title>Apple is getting this wrong</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-81216.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-81216.html</guid>
-                <description>Apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Apple had claimed that they contacted OpenAI in February and that we ...</description>
-            </item>
-            <item>
-                <title>Latest Update: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-anylanguagemodel-one-api-for-local-and--80660.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-anylanguagemodel-one-api-for-local-and--80660.html</guid>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-83502.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-83502.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Revisiting JiT: Denoising Correction and Late-Stage Pixel Refinement</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/revisiting-jit-denoising-correction-and-late-stage-pixel-refineme-80508.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/revisiting-jit-denoising-correction-and-late-stage-pixel-refineme-80508.html</guid>
-                <description>It has been revealed that arXiv:2611.13120v2 Announce Type: replace-cross 
-Abstract: Recent work on latent-free diffusion transformers has demonstrated the feasibility of training high-resolution image generators without a latent VAE. This avoids compression artifacts from the VA...</description>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-83377.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-83377.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/fireant-frugal-inference-and-resource-efficient-agent-for-on-devi-80350.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/fireant-frugal-inference-and-resource-efficient-agent-for-on-devi-80350.html</guid>
-                <description>Industry observers note that arXiv:2612.06285v2 Announce Type: replace 
-Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first ...</description>
+                <title>Tech Report: Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-releasing-swift-transformers-run-on-device-llms-in-ap-83336.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-releasing-swift-transformers-run-on-device-llms-in-ap-83336.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Latest Update: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-80226.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-80226.html</guid>
-                <description>In a recent development, last November, we introduced AnyLanguageModel on this blog:
+                <title>Breaking: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-anylanguagemodel-one-api-for-local-and-remot-83039.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-anylanguagemodel-one-api-for-local-and-remot-83039.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/motionmontage-towards-controllable-cinematic-human-camera-motion--82948.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/motionmontage-towards-controllable-cinematic-human-camera-motion--82948.html</guid>
+                <description>arXiv:2612.13372v2 Announce Type: replace-cross 
+Abstract: Cinematic 3D performances require tightly coupling human motion with camera movement, part-level close-ups, and mid-action shot cuts. However, existing text-driven methods mostly generate human motion or camera trajectori...</description>
+            </item>
+            <item>
+                <title>Breaking: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-anylanguagemodel-10-one-year-of-local-models-on-apple-pl-82439.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-anylanguagemodel-10-one-year-of-local-models-on-apple-pl-82439.html</guid>
+                <description>Sources indicate that last November, we introduced AnyLanguageModel on this blog:
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but weren...</description>
+but weren't ...</description>
             </item>
             <item>
-                <title>Industry News: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-anyspeechrecognizer-and-anydecisionmode-80188.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-anyspeechrecognizer-and-anydecisionmode-80188.html</guid>
-                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they mentioned (speech recognition). Then, you want to decide where ...</description>
+                <title>Six films to watch this week</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/six-films-to-watch-this-week-82403.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/six-films-to-watch-this-week-82403.html</guid>
+                <description>Black luminaries convene for a 1972 party in ‘Once Upon a Time in Harlem’; Gael García Bernal portrays the titular Portuguese explorer in ‘Magellan’; ‘Tutu’ is a moving documentary about the South African archbishop; a visit to a Yorkshire mansion unleashes anticolonial revenge i...</description>
+            </item>
+            <item>
+                <title>Latest Update: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-anyspeechrecognizer-and-anydecisionmode-82393.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-anyspeechrecognizer-and-anydecisionmode-82393.html</guid>
+                <description>Sources indicate that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they remarked (speech recognition). Then, you ...</description>
+            </item>
+            <item>
+                <title>Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/your-hisense-tv-is-spying-on-what-you-watchand-the-privacy-settin-82334.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/your-hisense-tv-is-spying-on-what-you-watchand-the-privacy-settin-82334.html</guid>
+                <description>Recent findings suggest that markets via Jupiter. Odds are not certainty. → Read original article...</description>
             </item>
             <item>
                 <title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-nam-79951.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-nam-79951.html</guid>
-                <description>Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. It has been revealed that last month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files,...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-nam-82114.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-nam-82114.html</guid>
+                <description>Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedI...</description>
             </item>
             <item>
                 <title>Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-79911.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-79911.html</guid>
-                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? The race to scale language models â and the agent ecosystem around them â is white...</description>
-            </item>
-            <item>
-                <title>You might be able to get an iPhone Duo for the holidays after all</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all-79773.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all-79773.html</guid>
-                <description>Sources indicate that apple’s iPhone Duo may no longer be quite so hard to come by. Last month, Apple told investors that it’s “hard to predict” when the constraints on iPhone Duo inventory would improve, after shipping delays plagued its latest foldable smartphone. Now, things s...</description>
-            </item>
-            <item>
-                <title>This latest iPhone Photos feature will fix your biggest problem with Favorites</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/this-latest-iphone-photos-feature-will-fix-your-biggest-problem-w-79756.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/this-latest-iphone-photos-feature-will-fix-your-biggest-problem-w-79756.html</guid>
-                <description>Sources indicate that my iPhone’s Photos app is a hot mess. I’m bad at adding photos to the few albums I’ve made, so searching for a photo is like looking for a needle in a haystack. However, a new feature in iOS 27 allows deeper organization in the Photos app with star ratings f...</description>
-            </item>
-            <item>
-                <title>Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/watch-out-whoop-screenless-fitbit-air-and-garmin-cirqa-sales-are--79754.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/watch-out-whoop-screenless-fitbit-air-and-garmin-cirqa-sales-are--79754.html</guid>
-                <description>Demand for screenless fitness bands saw a record high in the third quarter of 2026, several months after Google and Garmin unveiled their own versions of the health trackers. Shipments of fitness bands rose 2.9% year-on-year, following a 2% decline in the second quarter of 2026, ...</description>
-            </item>
-            <item>
-                <title>Tech Report: Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-your-hisense-tv-is-spying-on-what-you-watchand-the-pr-79729.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-your-hisense-tv-is-spying-on-what-you-watchand-the-pr-79729.html</guid>
-                <description>According to recent reports, markets via Jupiter. Odds are not certainty. → Read original article...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-81984.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-81984.html</guid>
+                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? Sources indicate that the race to scale language models â and the agent ecosystem ar...</description>
             </item>
             <item>
                 <title>Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/android-autos-massive-overhaul-is-coming-soon-3-long-awaited-upgr-79728.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/android-autos-massive-overhaul-is-coming-soon-3-long-awaited-upgr-79728.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/android-autos-massive-overhaul-is-coming-soon-3-long-awaited-upgr-81884.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/android-autos-massive-overhaul-is-coming-soon-3-long-awaited-upgr-81884.html</guid>
                 <description>Google’s upcoming Android Auto redesign, known as Cielo, will introduce several changes. Multiple reports have offered a first look at the revamped platform, which delivers on several promises Google made at I/O 2026. All signs point to an early 2027 release, although Google hasn...</description>
             </item>
             <item>
-                <title>Tech Report: This free Android launcher brings back everything I loved about Nova – like no ads</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-this-free-android-launcher-brings-back-everything-i-l-79704.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-this-free-android-launcher-brings-back-everything-i-l-79704.html</guid>
-                <description>It has been revealed that supernova Launcher is a free, open-source Android home screen launcher that picks up where Nova Launcher left off. It’s highly customizable, has no ads or tracking, and is available to download from F-Droid. In a recent development, nova Launcher was one...</description>
+                <title>How to use Firefox’s upcoming free VPN on your iPhone – and when to upgrade</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-to-use-firefoxs-upcoming-free-vpn-on-your-iphone-and-when-to--81849.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-to-use-firefoxs-upcoming-free-vpn-on-your-iphone-and-when-to--81849.html</guid>
+                <description>Firefox’s free built-in browser VPN is now available to iOS owners. In March, Mozilla declared plans to include a built-in VPN for its browser, and the feature first rolled out to Android users in May. The feature is available in 29 countries, including the US. Once you’ve instal...</description>
+            </item>
+            <item>
+                <title>YouTube is finally coming to Android Auto – with a catch</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/youtube-is-finally-coming-to-android-auto-with-a-catch-81846.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/youtube-is-finally-coming-to-android-auto-with-a-catch-81846.html</guid>
+                <description>Android Auto has lagged behind Apple CarPlay in supporting YouTube video playback, but that’s all about to change. It has been revealed that before now, Android users had to rely on third-party apps and annoying workarounds or purchase a “Google built-in” vehicle running Android ...</description>
+            </item>
+            <item>
+                <title>Sharing files between Android and iOS just got easier – see if your phone can do it</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/sharing-files-between-android-and-ios-just-got-easier-see-if-your-81829.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/sharing-files-between-android-and-ios-just-got-easier-see-if-your-81829.html</guid>
+                <description>Recent findings suggest that have you ever wanted to easily share files from an Android to an iPhone (or vice versa), only to find third-party apps and annoying multi-step processes getting in the way? Consider that conundrum no more, as Android confirmed that Android Quick Share...</description>
             </item>
 </channel>
 </rss>
