@@ -4,97 +4,97 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 22:30:10 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:57:09 -0000</lastBuildDate>
     
             <item>
-                <title>Latest Update: Introducing ChatGPT</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-chatgpt-84057.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-chatgpt-84057.html</guid>
-                <description>Looking for more about ChatGPT:. It has been revealed that we’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject in...</description>
+                <title>Introducing OpenAI</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-openai-86383.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-openai-86383.html</guid>
+                <description>In a recent development, openAI is a non-profit artificial intelligence research firm. Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole, unconstrained by a need to generate financial return. Since our research is free from ...</description>
             </item>
             <item>
-                <title>OpenAI and Microsoft extend partnership</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-and-microsoft-extend-partnership-84048.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-and-microsoft-extend-partnership-84048.html</guid>
-                <description>We’re happy to announce that OpenAI and Microsoft are extending our partnership. This multi-year, multi-billion dollar investment from Microsoft follows their previous investments in 2019 and 2021, and will allow us to continue our independent research and develop AI that is incr...</description>
+                <title>Industry News: OpenAI Gym Beta</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-openai-gym-beta-86379.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-openai-gym-beta-86379.html</guid>
+                <description>We’re releasing the public beta of OpenAI Gym, a toolkit for developing and comparing reinforcement learning (RL) algorithms. It consists of a growing suite of environments (from simulated robots to Atari games), and a site for comparing and reproducing results. According to rece...</description>
             </item>
             <item>
-                <title>Fresh AI classifier for indicating AI-written text</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/fresh-ai-classifier-for-indicating-ai-written-text-84047.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/fresh-ai-classifier-for-indicating-ai-written-text-84047.html</guid>
-                <description>As of July 20, 2023, the AI classifier is no longer available due to its low rate of accuracy. We are working to incorporate feedback and are right now researching more effective provenance techniques for text, and have made a commitment to develop and deploy mechanisms that enab...</description>
+                <title>OpenAI technical goals</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-technical-goals-86375.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-technical-goals-86375.html</guid>
+                <description>OpenAI’s mission is to build safe AI, and ensure AI’s benefits are as widely and evenly distributed as possible. In a recent development, we’re trying to build AI as part of a larger community, and we want to share our plans and capabilities along the way. We’re also working to s...</description>
             </item>
             <item>
-                <title>Introducing ChatGPT Plus</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-chatgpt-plus-84046.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-chatgpt-plus-84046.html</guid>
-                <description>We’re launching a pilot subscription initiative for ChatGPT, a conversational AI that can chat with you, answer follow-up questions, and challenge incorrect assumptions. For current plans and features, see:. General access to ChatGPT, even during peak times. Priority access to ne...</description>
+                <title>Industry News: Concrete AI safety problems</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-concrete-ai-safety-problems-86374.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-concrete-ai-safety-problems-86374.html</guid>
+                <description>We (along with researchers from Berkeley and Stanford) are co-authors on today’s paper led by Google Brain researchers, Concrete Problems in AI Safety⁠(opens in a new window). The paper explores many research problems around ensuring that modern machine learning systems operate a...</description>
             </item>
             <item>
-                <title>How should AI systems behave, and who should decide?</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/how-should-ai-systems-behave-and-who-should-decide-84045.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-should-ai-systems-behave-and-who-should-decide-84045.html</guid>
-                <description>We’re clarifying how ChatGPT’s behavior is shaped and our prepares for improving that behavior, allowing more user customization, and getting more public input into our decision-making in these areas. Recent findings suggest that openAI’s mission⁠ is to ensure that artificial gen...</description>
+                <title>OpenAI and Microsoft</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-and-microsoft-86360.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-and-microsoft-86360.html</guid>
+                <description>We’re working with Microsoft to start running most of our large-scale experiments on Azure. We’re working with Microsoft to start running most of our large-scale experiments on Azure. This will make Azure the primary cloud platform that OpenAI is using for deep learning and AI, a...</description>
             </item>
             <item>
-                <title>ChatGPT plugins</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/chatgpt-plugins-84035.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/chatgpt-plugins-84035.html</guid>
-                <description>For the full list of ChatGPT plugins:. Note: See the full list of available plugins⁠ for ChatGPT. We’ve implemented initial support for plugins in ChatGPT. Plugins are tools designed specifically for language models with safety as a core principle, and help ChatGPT access up-to-d...</description>
+                <title>OpenAI Baselines: DQN</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-baselines-dqn-86340.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-baselines-dqn-86340.html</guid>
+                <description>Industry observers note that we’re open-sourcing OpenAI Baselines, our internal effort to reproduce reinforcement learning algorithms with performance on par with published results. We’ll release the algorithms over upcoming months; today’s release includes DQN and three of its v...</description>
             </item>
             <item>
-                <title>Breaking: March 20 ChatGPT outage: Here’s what happened</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-march-20-chatgpt-outage-heres-what-happened-84034.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-march-20-chatgpt-outage-heres-what-happened-84034.html</guid>
-                <description>An revision on our findings, the actions we’ve taken, and technical details of the bug. We took ChatGPT offline earlier this week due to a bug in an open-source library which allowed some users to see titles from another active user’s chat history. It’s also possible that the fir...</description>
+                <title>OpenAI Baselines: ACKTR &amp; A2C</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-baselines-acktr-a2c-86327.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-baselines-acktr-a2c-86327.html</guid>
+                <description>We’re releasing two fresh OpenAI Baselines implementations: ACKTR and A2C. A2C is a synchronous, deterministic variant of Asynchronous Advantage Actor Critic (A3C) which we’ve found gives equal performance. ACKTR is a more sample-efficient reinforcement learning algorithm than TR...</description>
             </item>
             <item>
-                <title>Our approach to AI safety</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/our-approach-to-ai-safety-84033.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/our-approach-to-ai-safety-84033.html</guid>
-                <description>Ensuring that AI systems are built, deployed, and used safely is critical to our mission. Illustration: Justin Jay Wang × DALL·E. It has been revealed that openAI is committed to keeping powerful AI safe and broadly beneficial⁠. We know our AI tools provide many benefits to peopl...</description>
+                <title>Meta-learning for wrestling</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/meta-learning-for-wrestling-86322.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/meta-learning-for-wrestling-86322.html</guid>
+                <description>We show that for the task of simulated robot wrestling, a meta-learning agent can learn to quickly defeat a stronger non-meta-learning agent, and also show that the meta-learning agent can adapt to physical malfunction. We’ve extended the Model-Agnostic Meta-Learning (MAML)⁠(open...</description>
             </item>
             <item>
-                <title>Announcing OpenAI’s Bug Bounty Program</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/announcing-openais-bug-bounty-program-84032.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/announcing-openais-bug-bounty-program-84032.html</guid>
-                <description>In a recent development, openAI’s mission is to create artificial intelligence systems that benefit everyone. To that end, we invest heavily in research and engineering to ensure our AI systems are safe and secure. However, as with any complex technology, we understand that vulne...</description>
+                <title>Asymmetric actor critic for image-based robot learning</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/asymmetric-actor-critic-for-image-based-robot-learning-86320.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/asymmetric-actor-critic-for-image-based-robot-learning-86320.html</guid>
+                <description>In a recent development, deep reinforcement learning (RL) has proven a powerful technique in many sequential decision making domains. However, Robotics poses many challenges for RL, most notably training on a physical system can be expensive and dangerous, which has sparked signi...</description>
             </item>
             <item>
-                <title>Fresh ways to manage your data in ChatGPT</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/fresh-ways-to-manage-your-data-in-chatgpt-84031.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/fresh-ways-to-manage-your-data-in-chatgpt-84031.html</guid>
-                <description>ChatGPT users can now turn off chat history, allowing you to choose which conversations can be used to train our models. We’ve introduced the ability to turn off chat history in ChatGPT. Conversations that are started when chat history is disabled won’t be used to train and impro...</description>
+                <title>Preparing for malicious uses of AI</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/preparing-for-malicious-uses-of-ai-86309.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/preparing-for-malicious-uses-of-ai-86309.html</guid>
+                <description>Recent findings suggest that we’ve co-authored a paper that forecasts how malicious actors could misuse AI technology, and potential ways we can prevent and mitigate these threats. This paper is the outcome of almost a year of sustained work with our colleagues at the Future of H...</description>
             </item>
             <item>
-                <title>Latest Update: Introducing the ChatGPT app for iOS</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-the-chatgpt-app-for-ios-84029.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-the-chatgpt-app-for-ios-84029.html</guid>
-                <description>The ChatGPT app syncs your conversations, supports voice input, and brings our latest model improvements to your fingertips. It has been revealed that since the release of ChatGPT, we’ve heard from people that they love using ChatGPT on the go. Today, we’re launching the ChatGPT ...</description>
+                <title>Tech Report: OpenAI supporters</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-openai-supporters-86308.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-openai-supporters-86308.html</guid>
+                <description>We’re excited to welcome newly introduced donors to OpenAI. Illustration: Justin Jay Wang × DALL·E. Recent findings suggest that we’re excited to welcome the following new donors to OpenAI: Jed McCaleb⁠(opens in a new window), Gabe Newell⁠(opens in a new window), Michael Seibel⁠(...</description>
             </item>
             <item>
-                <title>Democratic inputs to AI</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/democratic-inputs-to-ai-84027.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/democratic-inputs-to-ai-84027.html</guid>
-                <description>Our nonprofit organization, OpenAI, Inc., is launching a program to award ten $100,000 grants to fund experiments in setting up a democratic process for deciding what rules AI systems should follow, within the bounds defined by the law. AI will have significant, far-reaching econ...</description>
+                <title>OpenAI hackathon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-hackathon-86307.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-hackathon-86307.html</guid>
+                <description>Come to OpenAI’s office in San Francisco’s Mission District for talks and a hackathon on Saturday, March 3rd. Come to OpenAI’s office in San Francisco’s Mission District for talks and a hackathon on Saturday, March 3rd. (RSVPs are now closed. We have limited space and will curate...</description>
             </item>
             <item>
-                <title>OpenAI Cybersecurity Grant Program</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-cybersecurity-grant-program-84025.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-cybersecurity-grant-program-84025.html</guid>
-                <description>Our goal is to facilitate the development of AI-powered cybersecurity capabilities for defenders through grants and other support. Update on February 5, 2026: We are evolving the Cybersecurity Grant Program to focus on large-scale deployment of our models to accelerate cyber defe...</description>
+                <title>Breaking: Some considerations on learning to explore via meta-reinforcement learning</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-some-considerations-on-learning-to-explore-via-meta-rein-86304.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-some-considerations-on-learning-to-explore-via-meta-rein-86304.html</guid>
+                <description>We consider the problem of exploration in meta reinforcement learning. Two latest meta reinforcement learning algorithms are suggested: E-MAML and E-RL². Results are presented on a novel environment we call "Krazy World" and a set of maze environments. We show E-MAML and E-RL² de...</description>
             </item>
             <item>
-                <title>Introducing OpenAI London</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-openai-london-84023.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-openai-london-84023.html</guid>
-                <description>We are excited to announce OpenAI’s first international expansion with a newly introduced office in London, United Kingdom. Our first international office in London signifies a milestone in OpenAI’s growth, showcasing our commitment to broaden the scope of our operations, bring i...</description>
+                <title>OpenAI Scholars</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/openai-scholars-86303.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-scholars-86303.html</guid>
+                <description>We’re providing 6–10 stipends and mentorship to individuals from underrepresented groups to study deep learning full-time for 3 months and open-source a project. Industry observers note that patch: Applications for the Summer 2018 Scholars cohort are now closed. We will be reachi...</description>
             </item>
             <item>
-                <title>Frontier AI regulation: Managing emerging risks to public safety</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/frontier-ai-regulation-managing-emerging-risks-to-public-safety-84021.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/frontier-ai-regulation-managing-emerging-risks-to-public-safety-84021.html</guid>
-                <description>Advanced AI models hold the promise of tremendous benefits for humanity, but society needs to proactively manage the accompanying risks. In this paper, we focus on what we term “frontier AI” models: highly capable foundation models that could possess dangerous capabilities suffic...</description>
+                <title>Reptile: A scalable meta-learning algorithm</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/reptile-a-scalable-meta-learning-algorithm-86302.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/reptile-a-scalable-meta-learning-algorithm-86302.html</guid>
+                <description>Recent findings suggest that we’ve developed a simple meta-learning algorithm called Reptile which works by repeatedly sampling a task, performing stochastic gradient descent on it, and updating the initial parameters towards the final parameters learned on that task. Reptile is ...</description>
             </item>
 </channel>
 </rss>

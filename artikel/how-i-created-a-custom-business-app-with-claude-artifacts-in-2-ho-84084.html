@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How I created a custom business app with Claude artifacts in 2 hours – and you can too</title>
+    <meta name="description" content="Claude can now turn an artifact, or anything it makes for you, into a desktop app. In about two hours, I built a custom chart and table builder that takes ">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua70/artikel/how-i-created-a-custom-business-app-with-claude-artifacts-in-2-ho-84084.html">
+    <meta property="og:title" content="How I created a custom business app with Claude artifacts in 2 hours – and you can too">
+    <meta property="og:description" content="Claude can now turn an artifact, or anything it makes for you, into a desktop app. In about two hours, I built a custom chart and table builder that takes ">
+    <meta property="og:image" content="https://www.zdnet.com/wp-content/uploads/sites/3/IMG_0195.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua70/artikel/how-i-created-a-custom-business-app-with-claude-artifacts-in-2-ho-84084.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How I created a custom business app with Claude artifacts in 2 hours – and you can too", "image": ["https://www.zdnet.com/wp-content/uploads/sites/3/IMG_0195.jpg"], "datePublished": "2026-12-10T14:53:00-05:00", "dateModified": "2026-12-11T14:46:53.063910", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua70/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua70/artikel/how-i-created-a-custom-business-app-with-claude-artifacts-in-2-ho-84084.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How I created a custom business app with Claude artifacts in 2 hours – and you can too</h1>
+        <div class="meta-line">🌐 Source: <strong>Zdnet</strong> &bull; 📅 10 Dec 2026 &bull; ⏱️ 9 min read (1820 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Claude can now turn an artifact, or anything it makes for you, into a desktop app.</li><li style='margin-bottom:6px;'>Artifacts are basically things you build with a combination of Claude’s AI capabilities and its software-as-a-service apps.</li><li style='margin-bottom:6px;'>Also: How Claude’s new artifacts hub lets you explore coworkers’ tools.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-84084"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-84084"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-84084"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How I created a custom business app with Claude artifacts in 2 hours – and you can too" loading="lazy" src="https://www.zdnet.com/wp-content/uploads/sites/3/IMG_0195.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-84084">Claude can now turn an artifact, or anything it makes for you, into a desktop app. In about two hours, I built a custom chart and table builder that takes pasted data in text form and interactively creates a chart in ZDNET’s in-house style. I can launch the app from my desktop into its own window, but it requires the Claude desktop app to run.</p>
+<p>Artifacts are basically things you build with a combination of Claude’s AI capabilities and its software-as-a-service apps. Artifacts include web pages, slides, spreadsheets, whiteboards, and more. Think Google Docs with Claude’s brains, and you’re pretty much on track to understand artifacts. For this project, I’m focusing on custom web pages built using Claude’s AI to interpret data and provide a UI.</p>
+<p>Also: How Claude’s new artifacts hub lets you explore coworkers’ tools.</p>
+<p>To be clear, this isn’t building an app you can sell on the App Store. But it is a huge productivity boon if you can take the time and make a custom app for you or your team to use.</p>
+<p>According to recent reports, this isn’t Claude Code, which produces actual code. This produces web apps. Think of it as Claude Code Lite. You’re still prompting Claude into making something that works for you. You’re still refining it and tuning it. But rather than building a major app that’s distributed as a software product, you can build an app that is super dialed into what you or your team needs.</p>
+<p>According to recent reports, it’s probably a bit unhealthy just how much I like making charts, representing data in appealing ways, and looking at other charts. Making those charts can be quite time-consuming, and sometimes it’s hard to dial in the style just right.</p>
+<p>According to recent reports, I went back through some recent articles and pulled out some of the charts and tables I’ve created by hand with PowerPoint and Keynote using absolutely no AI. You can see them here.</p>
+<p>If there were a tool that could take in data and turn out a ZDNET-style chart, not only might that benefit me, it might benefit other ZDNET writers and keep our chart style consistent. That might be a tangible business benefit right there. Time reduction and brand consistency do sound like a win.</p>
+<p>So I decided to build a desktop app using Claude artifacts to automatically generate these charts and tables. The result, which I’ll show you in a bit, is very cool.</p>
+<p>The project started as a series of prompts. I started with a very simplistic overview of what I wanted:.</p>
+<p>Are you able to build me an interactive artifact that takes in data in the form of a pasted in text block or a spreadsheet and gives me back styled slides according to a series of styles I provide to you?</p>
+<p>It has been revealed that I asked it as a question to get the conversation started. In response, Claude asked some questions. It wanted to take my data and turn it into a multi-slide presentation, which wasn’t what I wanted. I wanted to give it a chunk of data and have it work on it, adding AI value to the analysis. So here was my second prompt, which really set the tone for the artifact.</p>
+<p>I would want one slide. Period. So if the data spans two slides, that means the data needs to be reinterpreted to represent it on one slide. I would want the interactive portion to allow me to pick one or more of the styles to try to build from, or have the AI recommend the format and data. We’ll want Claude to do the work, because otherwise I don’t need Claude.</p>
+<p>Recent findings suggest that then, the third prompt brought the whole spec into focus. Here, I told Claude to work from the styles I already defined.</p>
+<p>I have 28 sample slides, some of which are variations on the same theme. Use these as the style guide, font guide, color guide, and model examples.</p>
+<p>According to recent reports, it did an amazing job of analyzing the slides, pulling out the brand colors, fonts, and styles used. From this, it created the first draft of my artifact. There were a few prompts to tune the artifact, but after about two hours, I had a working tool.</p>
+<p>In a recent development, first, notice the color and style of the UI itself. Claude picked up on the formatting of my sample charts and applied it to the artifact. All you do is paste in your data, and then click Analyze.</p>
+<p>In a recent development, this is the first page of the 5-page wizard. The data is sample data from an unvalidated Gemini prompt asking for “mobile phone platforms by marketshare”. I asked it to break down Android into the main vendors.</p>
+<p>Also: Gen Z is the least interested in AI at work – and it’s not even close.</p>
+<p>It has been revealed that now, here’s where it starts getting crazy. The app comes up with questions relevant to the data, which it then lets you use to choose formatting and data aggregation options. The questions are completely different for each data set.</p>
+<p>Industry observers note that next, it presents a gallery of styles. You can ask it to use any of the chart styles I originally gave it when setting up the artifact, but it selects those it thinks are most relevant to the data provided. Notice both the charts and just how gorgeous the UI is.</p>
+<p id="sec-mid-84084">Industry observers note that you can have it do different options. If you choose multiple options in some of the previous questions, the preview pass will generate multiple variations of the same slide.</p>
+<p>Now, here’s my favorite feature. This took a few rounds back and forth with Claude to get it to understand what I want, but it works. That Redo section, indicated by the arrow, lets you prompt the AI to refine the chart. As long as the prompt you give it works with the style you’re using, it will change it up. For example, if I asked it to put the Android brands in ascending order, it would have put Samsung on the bottom. Each Redo can build upon the previous one.</p>
+<p>Then we get to the final slide. Just hit Export, and the chart is available for use anywhere.</p>
+<p>Industry observers note that here’s another quick example. I pulled down a list of Apple Events over the past 10 years along with Apple’s major announcements. I dumped that list into my little artifact. Here are two possible options it can produce.</p>
+<p>Let me remind you that the entire process for producing this took me about two hours, and that was because I wanted to refine the tool to make it genuinely useful. That part is pretty amazing.</p>
+<p>Sources indicate that however cool it is to make such an app run from an icon on the Dock (or Start menu on Windows), it’s fairly anticlimactic. Safari has been able to turn web pages into Dock apps for years. Here, for example, I’m turning ZDNET into a Mac app, right from Safari.</p>
+<p>That process creates an icon on the Dock. Clicking it releases ZDNET into its own window, just as if it were a regular desktop app.</p>
+<p>Recent findings suggest that claude uses a similar trick. Claude uses the Share icon to create the Dock icon. Just click Share. Then choose Install as app.</p>
+<p>Claude will also provide an icon for your desktop.</p>
+<p>According to recent reports, then, as soon as you click the icon, your app launches. If the Claude app isn’t running, it will also launch. Claude is basically the runtime engine for your artifact-as-desktop-app.</p>
+<p>There’s a lot of power here, but there are also constraints. Claude can turn many ideas into interactive web apps. Anthropic has even gone so far as to demo a layered image editor working inside an artifact-based desktop app.</p>
+<p>According to recent reports, but while you don’t need to be a programmer to create these, you do need to be diligent, clear, and disciplined enough to test and refine your work. That mentioned, the chart designer I built in a couple of hours took less time to build with Claude than many of the individual charts take to make in PowerPoint and Keynote.</p>
+<p>I don’t consider that project finished, though. There is probably another 3-4 hours of testing and refinement to make it truly generalized. What’s very nice is that I can come back even six months later. If I need a latest chart style, I can just tell Claude, and it will update the app.</p>
+<p>Also: 12 projects I vibe-coded with Claude and Codex in 2026 – including my Etsy business.</p>
+<p>According to recent reports, there are some gotchas, however. You must be running Claude desktop on your machine for the app to run. You can distribute the app to other owners, but anything that requires local computer use won’t run. The other users also need a Claude subscription because the apps use Claude usage allocations. If you only use the app sparingly, you could probably get it to run using a free Claude login.</p>
+<p>Because it requires Claude, it can’t be distributed as a traditional application. Don’t assume you can create an artifact in 10 minutes and then sell it for a bajillion dollars on an app store. It doesn’t work that way.</p>
+<p>There’s one key gotcha, though. I’ll need my editor to weigh in on it. ZDNET, like many publishers, does not allow writers to use AI-generated content (except, as in this article, to illustrate an AI feature).</p>
+<p>In a recent development, technically, a slide created with my Slide Builder would be built using AI. If the AI simply applied formatting rules, it might be acceptable to use. But since my app actually interprets the data and creates a slide based on its interpretation, I’d think such slides would be disallowed by our editorial policy.</p>
+<p>So while I built an app to make slides and charts, I don’t know if I can actually use the app for real projects. Even so, this is a proof of concept, and for that alone, it’s a worthwhile project.</p>
+<p>Also: Claude can manage your business’s QuickBooks now – but here’s why I’ll wait.</p>
+<p>Industry observers note that that’s something you’ll want to look into. Just because you can build what feels like a traditional desktop app with its own icon and window does not mean what it produces is something you can or should use in real work. All the usual cautions about AIs, hallucinations, and accuracy (or lack thereof) still apply.</p>
+<p id="sec-end-84084">Still, it’s definitely cool and a strong demo of what you can do with artifacts if you put in the time and care, especially if you double-check everything very carefully and it meets with your organization’s policies.</p>
+<p style="margin-top: 25px;">
+<a href="https://www.zdnet.com/innovation/how-to-build-custom-apps-with-claude-artifacts/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="custom-kernels-for-all-from-codex-and-claude-85078.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #85078. Custom Kernels for All from Codex and Claude
+        </a>
+        
+        <a href="tech-report-how-claudes-new-artifacts-hub-lets-you-explore-cowork-84136.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #84136. Tech Report: How Claude’s new artifacts hub lets you explore coworkers’ tools
+        </a>
+        
+        <a href="industry-news-claude-can-manage-your-businesss-quickbooks-now-but-84128.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #84128. Industry News: Claude can manage your business’s QuickBooks now – but here’s why I’ll wait
+        </a>
+        
+        <a href="latest-update-12-projects-i-vibe-coded-with-claude-and-codex-in-2-84103.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #84103. Latest Update: 12 projects I vibe-coded with Claude and Codex in 2026 – including my Etsy business
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

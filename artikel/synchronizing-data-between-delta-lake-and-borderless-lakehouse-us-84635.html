@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</title>
+    <meta name="description" content="The front door to AI in the workplace. As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between La">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua70/artikel/synchronizing-data-between-delta-lake-and-borderless-lakehouse-us-84635.html">
+    <meta property="og:title" content="Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow">
+    <meta property="og:description" content="The front door to AI in the workplace. As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between La">
+    <meta property="og:image" content="https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua70/artikel/synchronizing-data-between-delta-lake-and-borderless-lakehouse-us-84635.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow", "image": ["https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg"], "datePublished": "2026-12-09T17:00:00", "dateModified": "2026-12-11T14:48:21.644158", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua70/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua70/artikel/synchronizing-data-between-delta-lake-and-borderless-lakehouse-us-84635.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</h1>
+        <div class="meta-line">🌐 Source: <strong>Google</strong> &bull; 📅 09 Dec 2026 &bull; ⏱️ 5 min read (968 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between Lakehouse type storage solutions.</li><li style='margin-bottom:6px;'>Apache Iceberg and Delta Lake are open table formats that can be used to manage large scale data lakes.</li><li style='margin-bottom:6px;'>Industry observers note that apache Iceberg is designed to be vendor neutral and uses a tree based manifest structure to track data files.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-84635"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-84635"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-84635"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow" loading="lazy" src="https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-84635">The front door to AI in the workplace.</p>
+<p>As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between Lakehouse type storage solutions. One common scenario is syncing data between a Delta Lake lakehouse and Google's Apache Iceberg-powered borderless Lakehouse. Existing solutions do not provide a scalable and efficient mechanism to perform this synchronization. Google Cloud Dataflow, built on Apache Beam, provides a robust framework for large scale data processing through key features such as autoscaling and dynamic work rebalancing. These features allow Dataflow to perform both initial bulk data migrations from Delta Lake to borderless Lakehouse as well as subsequent continuous Change Data Capture (CDC) synchronizations in a scalable and efficient manner.</p>
+<p>Apache Iceberg and Delta Lake are open table formats that can be used to manage large scale data lakes. Both these formats add metadata on top of object storage systems such as Google Cloud Storage to provide features such as ACID transactions, schema evolution and time travel. Both products have a large open source ecosystem and are widely used in the industry.</p>
+<p>Industry observers note that apache Iceberg is designed to be vendor neutral and uses a tree based manifest structure to track data files. Delta Lake is primarily used by the Spark and Databricks ecosystem and uses write ahead transaction log files to track data.</p>
+<p>Apache Beam and Google Cloud Dataflow have introduced dedicated I/O connectors for Delta Lake and Iceberg, greatly simplifying pipeline construction:.</p>
+<p>Delta Lake Connector: Allows high-throughput reading of full Delta Lake tables as well as querying Delta Lake's Change Data Feed (CDF). See the Apache Beam Delta Lake Connector for source code and technical details.</p>
+<p>Lakehouse / Iceberg Connector: Enables direct ingestion of Beam records into Apache Iceberg tables. This connector can be used to write data to any Iceberg table through Iceberg REST catalog, including Iceberg tables available in borderless Lakehouse. See the Apache Beam Iceberg Connector for details.</p>
+<p>Both these connectors are implemented using Dataflow’s managed I/O architecture allowing Dataflow services to automatically bring in the latest updates and improvements to the connectors.</p>
+<p>Delta Lake to borderless Lakehouse data synchronization is done in two phases.</p>
+<p>An initial data synchronization to bring in data from Delta Lake to the borderless Lakehouse at a given version.</p>
+<p>A scheduled synchronization to bring in the change data after the initial synchronization. (Before performing this Delta Lake Change Data Feed has to be enabled.).</p>
+<p>Industry observers note that before starting continuous change synchronization, an initial bulk copy of existing table snapshots must be executed. Existing solutions like the Dataflow job builder for Delta Lake tables or custom Beam SQL, Java, or Python pipeline can be used to establish baseline table parity.</p>
+<p>For quick initial migration via Beam SQL shell:.</p>
+<p>For an end-to-end SQL script, please see the Apache Beam example.</p>
+<p>To propagate ongoing modifications without re-copying whole tables, you must enable Delta Lake's Change Data Feed (CDF):.</p>
+<p>Industry observers note that set the table property delta.enableChangeDataFeed = true on your Delta Lake table. Note that CDF captures changes produced after this setting is enabled.</p>
+<p>Dataflow jobs read CDC records between specified start and end commit IDs or timestamps (inclusive).</p>
+<p id="sec-mid-84635">Dataflow applies change records (insert, delete, upgrade pre-image, update post-image) to the downstream Lakehouse table using primary key identifiers and monotonically increasing commit versions to guarantee event ordering.</p>
+<p>Delta Lake to Lakehouse change data capture can be performed using Beam Java, Python, or SQL.</p>
+<p>For example, you can perform the following SQL query from the Beam SQL shell to migrate change data between commit versions my_start_version and my_end_version (inclusive).</p>
+<p>Or you can execute a Beam Java pipeline.</p>
+<p>For full end-to-end examples, please see the Apache Beam examples for Beam SQL and Java.</p>
+<p>You can perform the CDC migration even if the schema of the origin Delta Lake table updates. You just need to determine the commit ID or timestamp at which the schema changes in the source Delta Lake table. After this, the data with changed schema can be migrated by performing the following steps.</p>
+<p>Run the Dataflow CDC batch job up to the commit or timestamp preceding the schema change.</p>
+<p>Apply the corresponding schema alteration on the target Lakehouse table.</p>
+<p>Resume the subsequent CDC Dataflow job starting from the updated commit.</p>
+<p>This process can be repeated if you have more than one schema change in the Delta Lake table.</p>
+<p>Sources indicate that you can achieve continuous synchronization with batch Dataflow jobs by invoking Dataflow Flex Templates on a scheduled frequency. Orchestrators such as Managed Service for Apache Airflow can leverage the DataflowStartFlexTemplateOperator to pass advancing start and end commit bounds automatically. Note that, if the schema of the source table changes, you have to manually intervene and follow the steps given in the previous section. Otherwise, the Dataflow job will fail with validation errors to ensure that the data does not get migrated with an incorrect schema. For more details please see the Apache Beam example.</p>
+<p>Industry observers note that many customers need to synchronize their existing Delta Lake repositories with Iceberg tables, for example, tables available in borderless Lakehouse. Dataflow’s recent advancements on top of existing features such as autoscaling and dynamic work rebalancing provide a highly scalable and efficient solution for performing this synchronization. Dataflow can be used for an initial bulk migration as well as to schedule subsequent synchronizations to efficiently move change data between Delta Lake and Iceberg tables.</p>
+<p>For more information, please see the Borderless Lakehouse documentation on importing data from Delta Lake to Lakehouse using Job builder and migrating change data from Delta Lake to Lakehouse using Dataflow.</p>
+<p>By The Google Cloud Data Analytics, BI, and Database teams  • 37-minute read.</p>
+<p>By Mike DeAngelo • 6-minute read.</p>
+<p>By Snehanshu Shah • 6-minute read.</p>
+<p id="sec-end-84635">By Efesa Origbo • 6-minute read.</p>
+<p style="margin-top: 25px;">
+<a href="https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="using-thousands-of-ai-agents-to-uncover-new-leads-in-biological-d-85627.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #85627. Using thousands of AI agents to uncover new leads in biological data
+        </a>
+        
+        <a href="radxai-evidence-grounded-and-verifiable-reasoning-for-medical-vlm-85448.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #85448. RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data
+        </a>
+        
+        <a href="latest-update-activity-recognition-using-multimodal-data-and-arti-84966.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #84966. Latest Update: Activity Recognition Using Multimodal Data and Artificial Intelligence: Application to the Detection of the Impact Moment in Human Falls
+        </a>
+        
+        <a href="breaking-whats-new-with-google-data-cloud-84581.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #84581. Breaking: What’s new with Google Data Cloud
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
