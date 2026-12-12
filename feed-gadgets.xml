@@ -4,101 +4,100 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 14:57:09 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:26:25 -0000</lastBuildDate>
     
             <item>
-                <title>Latest Update: How We Used Codex to Ship Sora for Android in 28 Days</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-how-we-used-codex-to-ship-sora-for-android-in-28-da-85973.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-how-we-used-codex-to-ship-sora-for-android-in-28-da-85973.html</guid>
-                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. Recent findings suggest that in November, we launched the Sora Android app to the world, giving anyone with an Android device the ability to turn a short p...</description>
-            </item>
-            <item>
-                <title>Apple is getting this wrong</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-85795.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-85795.html</guid>
-                <description>It has been revealed that apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Sources indicate that apple had claimed tha...</description>
-            </item>
-            <item>
-                <title>Industry News: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-anylanguagemodel-one-api-for-local-and--85164.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-anylanguagemodel-one-api-for-local-and--85164.html</guid>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-87771.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-87771.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Self-Supervised Camera-Controllable World Models with Latent Transform Attention</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/self-supervised-camera-controllable-world-models-with-latent-tran-84837.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/self-supervised-camera-controllable-world-models-with-latent-tran-84837.html</guid>
-                <description>arXiv:2612.15909v1 Announce Type: cross 
-Abstract: Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be local...</description>
+                <title>Latest Update: Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-faster-stable-diffusion-with-core-ml-on-iphone-ipad-87655.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-faster-stable-diffusion-with-core-ml-on-iphone-ipad-87655.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-84699.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-84699.html</guid>
-                <description>Last November, we introduced AnyLanguageModel on this blog:
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-87620.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-87620.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-87225.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-87225.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Industry News: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-anylanguagemodel-10-one-year-of-local-models-on-app-86943.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-anylanguagemodel-10-one-year-of-local-models-on-app-86943.html</guid>
+                <description>It has been revealed that last November, we introduced AnyLanguageModel on this blog:
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but weren't always sure how to get...</description>
+but were...</description>
             </item>
             <item>
                 <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--84658.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--84658.html</guid>
-                <description>Industry observers note that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they mentioned (speech recognition). Th...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--86905.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--86905.html</guid>
+                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Recent findings suggest that say a customer calls your support line. First, you want to know what they stated (speech recognition). Then,...</description>
             </item>
             <item>
-                <title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-nam-84433.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-nam-84433.html</guid>
-                <description>Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedI...</description>
+                <title>Latest Update: Standard Intelligence: Training General Intelligence in Pixel Space</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-standard-intelligence-training-general-intelligence-86671.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-standard-intelligence-training-general-intelligence-86671.html</guid>
+                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? According to recent reports, the race to scale language models â and the agent ecosy...</description>
             </item>
             <item>
-                <title>Sharing files between Android and iOS just got easier – see if your phone can do it</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/sharing-files-between-android-and-ios-just-got-easier-see-if-your-84382.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/sharing-files-between-android-and-ios-just-got-easier-see-if-your-84382.html</guid>
-                <description>Have you ever wanted to easily share files from an Android to an iPhone (or vice versa), only to find third-party apps and annoying multi-step processes getting in the way? Consider that conundrum no more, as Android confirmed that Android Quick Share to Apple AirDrop is now easi...</description>
+                <title>Adorama Camera Coupon Codes &amp; Promo Codes: December 2026</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/adorama-camera-coupon-codes-promo-codes-december-2026-86591.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/adorama-camera-coupon-codes-promo-codes-december-2026-86591.html</guid>
+                <description>In a recent development, for professional photographers and photography enthusiasts, Adorama has long been the go-to for new and used cameras, lenses, accessories, and services such as repairs, rentals, and photo printing. The retailer has since expanded into home electronics, au...</description>
             </item>
             <item>
-                <title>Breaking: Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-standard-intelligence-training-general-intelligence-in-p-84342.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-standard-intelligence-training-general-intelligence-in-p-84342.html</guid>
-                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? Industry observers note that the race to scale language models â and the agent ecosy...</description>
-            </item>
-            <item>
-                <title>Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/android-autos-massive-overhaul-is-coming-soon-3-long-awaited-upgr-84202.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/android-autos-massive-overhaul-is-coming-soon-3-long-awaited-upgr-84202.html</guid>
-                <description>Industry observers note that google’s upcoming Android Auto redesign, known as Cielo, will introduce several changes. Multiple reports have offered a first look at the revamped platform, which delivers on several promises Google made at I/O 2026. All signs point to an early 2027 ...</description>
-            </item>
-            <item>
-                <title>How to use Firefox’s new free VPN on your iPhone – and when to upgrade</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/how-to-use-firefoxs-new-free-vpn-on-your-iphone-and-when-to-upgra-84174.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-to-use-firefoxs-new-free-vpn-on-your-iphone-and-when-to-upgra-84174.html</guid>
-                <description>Firefox’s free built-in browser VPN is now available to iOS people. In March, Mozilla announced plans to include a built-in VPN for its browser, and the feature first rolled out to Android users in May. The feature is available in 29 countries, including the US. Once you’ve insta...</description>
+                <title>How to use Firefox’s newly introduced free VPN on your iPhone – and when to upgrade</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-to-use-firefoxs-newly-introduced-free-vpn-on-your-iphone-and--86480.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-to-use-firefoxs-newly-introduced-free-vpn-on-your-iphone-and--86480.html</guid>
+                <description>Firefox’s free built-in browser VPN is now available to iOS customers. In March, Mozilla announced plans to include a built-in VPN for its browser, and the feature first rolled out to Android users in May. The feature is available in 29 countries, including the US. Once you’ve in...</description>
             </item>
             <item>
                 <title>YouTube is finally coming to Android Auto – with a catch</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/youtube-is-finally-coming-to-android-auto-with-a-catch-84157.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/youtube-is-finally-coming-to-android-auto-with-a-catch-84157.html</guid>
-                <description>Android Auto has lagged behind Apple CarPlay in supporting YouTube video playback, but that’s all about to change. According to recent reports, before now, Android users had to rely on third-party apps and annoying workarounds or purchase a “Google built-in” vehicle running Andro...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/youtube-is-finally-coming-to-android-auto-with-a-catch-86472.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/youtube-is-finally-coming-to-android-auto-with-a-catch-86472.html</guid>
+                <description>Android Auto has lagged behind Apple CarPlay in supporting YouTube video playback, but that’s all about to change. Before now, Android users had to rely on third-party apps and annoying workarounds or purchase a “Google built-in” vehicle running Android Automotive OS. However, 9t...</description>
             </item>
             <item>
-                <title>Two fresh Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/two-fresh-android-auto-and-carplay-adapters-pack-wi-fi-6-theyre-t-84147.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/two-fresh-android-auto-and-carplay-adapters-pack-wi-fi-6-theyre-t-84147.html</guid>
-                <description>AAWireless’ new pocket-sized adapters for Android Auto and Apple CarPlay are here. The Nano and Nexus adapters are each smaller than the traditional AAWireless Two and AAWireless Two Plus, and they’re now available for purchase after being confirmed in November. Also: YouTube is ...</description>
-            </item>
-            <item>
-                <title>I use this free Android app to hide my real email address and stop spam in its tracks</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/i-use-this-free-android-app-to-hide-my-real-email-address-and-sto-84125.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/i-use-this-free-android-app-to-hide-my-real-email-address-and-sto-84125.html</guid>
-                <description>Industry observers note that I’m tired of everything requiring an account. I have to provide an email address for everything from renting a moving truck to setting up a fridge. But the problem isn’t in typing an email address; it’s knowing that whatever manufacturer you’re handin...</description>
+                <title>Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/two-new-android-auto-and-carplay-adapters-pack-wi-fi-6-theyre-tin-86467.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/two-new-android-auto-and-carplay-adapters-pack-wi-fi-6-theyre-tin-86467.html</guid>
+                <description>AAWireless’ fresh pocket-sized adapters for Android Auto and Apple CarPlay are here. The Nano and Nexus adapters are each smaller than the traditional AAWireless Two and AAWireless Two Plus, and they’re now available for purchase after being announced in November. Also: YouTube i...</description>
             </item>
             <item>
                 <title>iPhone Duo vs. Samsung Galaxy Z Fold 8: I’ll take lighter and cheaper</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/iphone-duo-vs-samsung-galaxy-z-fold-8-ill-take-lighter-and-cheape-84098.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/iphone-duo-vs-samsung-galaxy-z-fold-8-ill-take-lighter-and-cheape-84098.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/iphone-duo-vs-samsung-galaxy-z-fold-8-ill-take-lighter-and-cheape-86435.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/iphone-duo-vs-samsung-galaxy-z-fold-8-ill-take-lighter-and-cheape-86435.html</guid>
                 <description>Palm-sized foldables have been some of my favorite devices of 2026. From Samsung’s Galaxy Z Fold 8 to Apple’s iPhone Duo (with the Xiaomi Fold 18 and Huawei Pura X Max in between), I’ve been on this form factor for six months now, and it’s made me read more on my phone with the t...</description>
+            </item>
+            <item>
+                <title>Need an iPhone Duo power bank? This is the best one I’ve found (and it works with other phones)</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/need-an-iphone-duo-power-bank-this-is-the-best-one-ive-found-and--86409.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/need-an-iphone-duo-power-bank-this-is-the-best-one-ive-found-and--86409.html</guid>
+                <description>It has been revealed that I’m a big fan of anything that makes power banks safer. You only need to watch one video of a power bank bursting into flames on a plane to realize how much energy is contained in these things — and how bad it can be when things go wrong. Also: Heat is k...</description>
+            </item>
+            <item>
+                <title>iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/iphone-duo-just-survived-1-million-folds-and-its-back-in-stock-wi-86392.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/iphone-duo-just-survived-1-million-folds-and-its-back-in-stock-wi-86392.html</guid>
+                <description>If you strategy to buy an iPhone Duo ahead of the holidays, now is the time. Apple’s first foldable phone recently surpassed 400,000 optimized apps, is outselling Samsung’s acclaimed Galaxy Z Fold 8, and survived 1 million folds on CNET’s custom fold-a-phone machine. Recent findi...</description>
+            </item>
+            <item>
+                <title>This 75-inch Hisense TV is $1,000 off – and beat Samsung and Sony in our lab tests</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/this-75-inch-hisense-tv-is-1000-off-and-beat-samsung-and-sony-in--86388.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/this-75-inch-hisense-tv-is-1000-off-and-beat-samsung-and-sony-in--86388.html</guid>
+                <description>In a recent development, the updated and refreshed Hisense UR8 is the latest version of one of our favorite Mini-LED TVs, featuring enhanced picture and audio quality, new smart features, and AI integration. And if you’ve been looking to upgrade your living room or home theater, ...</description>
             </item>
 </channel>
 </rss>

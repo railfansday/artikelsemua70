@@ -4,98 +4,97 @@
     <title>Portal Berita - Business & Policy</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Business & Policy.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 14:57:09 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:26:25 -0000</lastBuildDate>
     
             <item>
-                <title>Measuring Goodhart’s law</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/measuring-goodharts-law-86189.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/measuring-goodharts-law-86189.html</guid>
-                <description>Goodhart’s law famously indicates: “When a measure becomes a target, it ceases to be a good measure.” Although originally from economics, it’s something we have to grapple with at OpenAI when figuring out how to optimize objectives that are difficult or costly to measure. Goodhar...</description>
+                <title>GPTs are GPTs: An early look at the labor market impact potential of large language models</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/gpts-are-gpts-an-early-look-at-the-labor-market-impact-potential--88297.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/gpts-are-gpts-an-early-look-at-the-labor-market-impact-potential--88297.html</guid>
+                <description>We investigate the potential implications of Generative Pre-trained Transformer (GPT) models and related technologies on the U.S. labor market. Using a upcoming rubric, we assess occupations based on their correspondence with GPT capabilities, incorporating both human expertise a...</description>
             </item>
             <item>
-                <title>A $50 million fund to build with communities</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/a-50-million-fund-to-build-with-communities-86164.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/a-50-million-fund-to-build-with-communities-86164.html</guid>
-                <description>OpenAI is launching an initial $50 million fund that supports nonprofit and community organizations, informed by the independent OpenAI Nonprofit Commission report. At OpenAI, we believe AI should help people solve humanity’s hardest problems, and that includes empowering the org...</description>
+                <title>Operation "Spamouflage": China-linked influence activity</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/operation-spamouflage-china-linked-influence-activity-88207.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/operation-spamouflage-china-linked-influence-activity-88207.html</guid>
+                <description>OpenAI banned accounts associated with the PRC-origin operation "Spamouflage", using AI to research social media activity, generate posts, and debug a previously unreported website. This case study was originally published in OpenAI’s May 2024⁠(opens in a latest window) report. W...</description>
             </item>
             <item>
-                <title>“Cyber Special Operations”: China-linked influence planning</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/cyber-special-operations-china-linked-influence-planning-85917.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/cyber-special-operations-china-linked-influence-planning-85917.html</guid>
-                <description>OpenAI banned an account linked to an individual associated with Chinese law enforcement, using AI to blueprint influence activity, harassment, and online operations. This case study was originally published in OpenAI’s February 2026⁠(opens in a newly introduced window) report on...</description>
+                <title>Breaking: SweetSpecter: China-linked cyber activity</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-sweetspecter-china-linked-cyber-activity-88121.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-sweetspecter-china-linked-cyber-activity-88121.html</guid>
+                <description>OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing activity. This case study was originally published in OpenAI’s October 2024⁠(opens in a fresh window)...</description>
             </item>
             <item>
-                <title>Silver lining playbook: Likely China-origin activity targeting US persons</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/silver-lining-playbook-likely-china-origin-activity-targeting-us--85911.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/silver-lining-playbook-likely-china-origin-activity-targeting-us--85911.html</guid>
-                <description>OpenAI banned likely China-origin accounts using AI to research US persons, locations, and social-engineering tactics. This case study was originally published in OpenAI’s February 2026⁠(opens in a upcoming window) report on disrupting malicious uses of AI. According to recent re...</description>
-            </item>
-            <item>
-                <title>Confidential submission of draft S-1 to the SEC</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/confidential-submission-of-draft-s-1-to-the-sec-85876.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/confidential-submission-of-draft-s-1-to-the-sec-85876.html</guid>
-                <description>Recent findings suggest that we recently submitted a confidential S-1. We expect it to leak so we’re just announcing it. We have not decided on timing yet; it may be a while because there are things we want to do that are likely easier as a private company. But it’s a complicated...</description>
-            </item>
-            <item>
-                <title>Introducing Astra for Law</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-astra-for-law-85703.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-astra-for-law-85703.html</guid>
-                <description>Our most powerful model, configured into a new AI foundation for law. For the latest availability and benchmarks, read the November Astra for Law upgrade⁠. Today, we’re introducing Astra for Law: a upcoming foundation for law firms and legal technology companies to build AI produ...</description>
-            </item>
-            <item>
-                <title>Breaking: 1 Billion Classifications</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-1-billion-classifications-85401.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-1-billion-classifications-85401.html</guid>
+                <title>Large Language Models: A Upcoming Moore's Law?</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/large-language-models-a-upcoming-moores-law-87933.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/large-language-models-a-upcoming-moores-law-87933.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Journey to 1 Million Gradio Customers!</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/journey-to-1-million-gradio-customers-85337.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/journey-to-1-million-gradio-customers-85337.html</guid>
+                <title>Vixen and Keyhole Panda: China-linked cyber operations</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/vixen-and-keyhole-panda-china-linked-cyber-operations-87906.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/vixen-and-keyhole-panda-china-linked-cyber-operations-87906.html</guid>
+                <description>OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to support vulnerability research, scripting, translation, and operational troubleshooting. This case study was originally published in OpenAI’s June 2025⁠(opens in a upcoming window) re...</description>
+            </item>
+            <item>
+                <title>Latest Update: Operation “Sneer Review”: China-origin influence activity</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-operation-sneer-review-china-origin-influence-activ-87902.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-operation-sneer-review-china-origin-influence-activ-87902.html</guid>
+                <description>OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media influencer and related US topics. This case study was originally published in OpenAI’s June 2025⁠(opens in a new window) report. We banned ChatGPT accounts that we detected using our models to ...</description>
+            </item>
+            <item>
+                <title>Breaking: We Raised $100 Million for Open &amp; Collaborative Machine Learning 🚀</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-we-raised-100-million-for-open-collaborative-machine-lea-87882.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-we-raised-100-million-for-open-collaborative-machine-lea-87882.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Ulysses Sequence Parallelism: Training with Million-Token Contexts</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/ulysses-sequence-parallelism-training-with-million-token-contexts-85055.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/ulysses-sequence-parallelism-training-with-million-token-contexts-85055.html</guid>
+                <title>Journey to 1 Million Gradio Users!</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/journey-to-1-million-gradio-users-87414.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/journey-to-1-million-gradio-users-87414.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Breaking: Astra for Law leads in legal intelligence</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-astra-for-law-leads-in-legal-intelligence-85009.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-astra-for-law-leads-in-legal-intelligence-85009.html</guid>
-                <description>Our latest model configuration earned leading marks on multiple benchmarks. Every ChatGPT Enterprise customer can now request access. Industry observers note that today, we're releasing an updated Astra for Law that is state-of-the-art on Harvey LAB-AA and a top performer on Vals...</description>
-            </item>
-            <item>
-                <title>Latest Update: DeepSeek-V4: a million-token context that agents can actually use</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-deepseek-v4-a-million-token-context-that-agents-can-84996.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-deepseek-v4-a-million-token-context-that-agents-can-84996.html</guid>
+                <title>Industry News: Ulysses Sequence Parallelism: Training with Million-Token Contexts</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-ulysses-sequence-parallelism-training-with-million--87162.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-ulysses-sequence-parallelism-training-with-million--87162.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>China takes aim at Europe’s last shipbuilding stronghold</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/china-takes-aim-at-europes-last-shipbuilding-stronghold-84763.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/china-takes-aim-at-europes-last-shipbuilding-stronghold-84763.html</guid>
-                <description>Large cruise liners risk becoming the ‘automotive industry 2.0’, indicates MSC executive. → Read original article...</description>
+                <title>DeepSeek-V4: a million-token context that agents can actually use</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/deepseek-v4-a-million-token-context-that-agents-can-actually-use-87128.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/deepseek-v4-a-million-token-context-that-agents-can-actually-use-87128.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Astra for Law leads in legal intelligence</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/astra-for-law-leads-in-legal-intelligence-87092.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/astra-for-law-leads-in-legal-intelligence-87092.html</guid>
+                <description>Our latest model configuration earned leading marks on multiple benchmarks. Every ChatGPT Enterprise customer can now request access. Astra for Law is now powered by GPT‑6.3 Astra⁠, our most powerful model yet. Today, we're releasing an updated Astra for Law that is state-of-the-...</description>
+            </item>
+            <item>
+                <title>US Senate averts shutdown by passing short-term funding bill</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/us-senate-averts-shutdown-by-passing-short-term-funding-bill-86971.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/us-senate-averts-shutdown-by-passing-short-term-funding-bill-86971.html</guid>
+                <description>Deal to maintain government spending at current levels will now go to Donald Trump to be signed. → Read original article...</description>
+            </item>
+            <item>
+                <title>Latest Update: Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-trump-putin-and-zelenskyy-agree-to-ukraine-holiday--86965.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-trump-putin-and-zelenskyy-agree-to-ukraine-holiday--86965.html</guid>
+                <description>US president indicates Russian leader to pause fighting after ‘productive’ phone call. → Read original article...</description>
             </item>
             <item>
                 <title>Bessent’s market interventions fade as investors bet against ‘the house’</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/bessents-market-interventions-fade-as-investors-bet-against-the-h-84755.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/bessents-market-interventions-fade-as-investors-bet-against-the-h-84755.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/bessents-market-interventions-fade-as-investors-bet-against-the-h-86960.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/bessents-market-interventions-fade-as-investors-bet-against-the-h-86960.html</guid>
                 <description>The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-botpsy-on-device-personal-assistant-with-a-sub-bill-84576.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-botpsy-on-device-personal-assistant-with-a-sub-bill-84576.html</guid>
-                <description>According to recent reports, frontier cloud LLMs carry high operational costs that can fluctuate unexpectedly, and relying on such third-party models introduces vulnerabilities, as providers can modify, deny, or deprecate access at any time. Furthermore, proprietary models offer ...</description>
-            </item>
-            <item>
-                <title>Personal Agent Market with Verification</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/personal-agent-market-with-verification-84512.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/personal-agent-market-with-verification-84512.html</guid>
-                <description>arXiv:2612.15861v1 Announce Type: newly introduced 
-Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns pa...</description>
+                <title>Market strategists should be bolder</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/market-strategists-should-be-bolder-86915.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/market-strategists-should-be-bolder-86915.html</guid>
+                <description>If index targets are a signalling tool, what is the point of herding around the same number in the year-end ritual of forecasts? → Read original article...</description>
             </item>
 </channel>
 </rss>
