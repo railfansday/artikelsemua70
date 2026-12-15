@@ -4,8 +4,44 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 13:50:27 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:54:23 -0000</lastBuildDate>
     
+            <item>
+                <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-94896.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-94896.html</guid>
+                <description>In a recent development, the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and ...</description>
+            </item>
+            <item>
+                <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/what-you-can-build-in-24-hours-with-small-language-models-on-a-le-94861.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/what-you-can-build-in-24-hours-with-small-language-models-on-a-le-94861.html</guid>
+                <description>According to recent reports, dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the ...</description>
+            </item>
+            <item>
+                <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-94850.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-94850.html</guid>
+                <description>Sources indicate that today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on ever...</description>
+            </item>
+            <item>
+                <title>Tech Report: Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-nvidia-cuts-jensen-huangs-pay-to-1-warns-of-possible--94824.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-nvidia-cuts-jensen-huangs-pay-to-1-warns-of-possible--94824.html</guid>
+                <description>It has been revealed that markets via Jupiter. Odds are not certainty. → Read original article...</description>
+            </item>
+            <item>
+                <title>Perplexity raises at $35B valuation with participation from Nvidia</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/perplexity-raises-at-35b-valuation-with-participation-from-nvidia-94612.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/perplexity-raises-at-35b-valuation-with-participation-from-nvidia-94612.html</guid>
+                <description>In a LinkedIn post Monday morning, Perplexity CEO Aravind Srinivas shared a range of year-end manufacturer tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing ...</description>
+            </item>
+            <item>
+                <title>Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-94451.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-94451.html</guid>
+                <description>This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls. In a Department of Justice press release, officials alleged that text messages exposed a multib...</description>
+            </item>
             <item>
                 <title>Extensions and limitations of the neural GPU</title>
                 <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-94425.html</link>
@@ -58,42 +94,6 @@
                 <title>Introducing the AMD 5th Gen EPYC™ CPU</title>
                 <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-amd-5th-gen-epyc-cpu-93598.html</link>
                 <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-amd-5th-gen-epyc-cpu-93598.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Controlling Language Model Generation with NVIDIA's LogitsProcessorZoo</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/controlling-language-model-generation-with-nvidias-logitsprocesso-93540.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/controlling-language-model-generation-with-nvidias-logitsprocesso-93540.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Visualize and understand GPU memory in PyTorch</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/visualize-and-understand-gpu-memory-in-pytorch-93539.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/visualize-and-understand-gpu-memory-in-pytorch-93539.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Accelerate a World of LLMs on Hugging Face with NVIDIA NIM</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerate-a-world-of-llms-on-hugging-face-with-nvidia-nim-93477.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerate-a-world-of-llms-on-hugging-face-with-nvidia-nim-93477.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Accelerating Qwen3-8B Agent on Intel® Core™ Ultra with Depth-Pruned Draft Models</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerating-qwen3-8b-agent-on-intel-core-ultra-with-depth-pruned-93453.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerating-qwen3-8b-agent-on-intel-core-ultra-with-depth-pruned-93453.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Get your VLM running in 3 simple steps on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/get-your-vlm-running-in-3-simple-steps-on-intel-cpus-93444.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/get-your-vlm-running-in-3-simple-steps-on-intel-cpus-93444.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Join the AMD Open Robotics Hackathon</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/join-the-amd-open-robotics-hackathon-93419.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/join-the-amd-open-robotics-hackathon-93419.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
 </channel>
