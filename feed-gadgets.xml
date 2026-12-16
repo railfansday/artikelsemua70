@@ -4,8 +4,89 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 13:54:23 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:39:58 -0000</lastBuildDate>
     
+            <item>
+                <title>Apple is getting this wrong</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-96395.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-96395.html</guid>
+                <description>Apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Recent findings suggest that apple had claimed that they contacted Op...</description>
+            </item>
+            <item>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-96059.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-96059.html</guid>
+                <description>Thanks to Apple engineers, you can now run Stable Diffusion on Apple Silicon using Core ML! Recent findings suggest that this Apple repo provides conversion scripts and inference code based on 🧨 Diffusers, and we love it! To make it as easy as possible for you, we converted the w...</description>
+            </item>
+            <item>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-95944.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-95944.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-95914.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-95914.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Tech Report: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-introducing-anylanguagemodel-one-api-for-local-and-re-95415.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-introducing-anylanguagemodel-one-api-for-local-and-re-95415.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-95132.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-95132.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but weren't always sure how to get...</description>
+            </item>
+            <item>
+                <title>Latest Update: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-anyspeechrecognizer-and-anydecisionmode-95125.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-anyspeechrecognizer-and-anydecisionmode-95125.html</guid>
+                <description>Recent findings suggest that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Sources indicate that say a customer calls your support line. First, you want to know what they said (speech...</description>
+            </item>
+            <item>
+                <title>Breaking: Apple expands the App Store’s business model by letting devs offer group subscriptions</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-expands-the-app-stores-business-model-by-letting-d-95036.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-apple-expands-the-app-stores-business-model-by-letting-d-95036.html</guid>
+                <description>It has been revealed that apple is turning its App Store into a platform with which developers can sell software to teams and businesses, not just individual consumers. The manufacturer mentioned on Tuesday that it will now support Group Purchases, which lets people buy multiple ...</description>
+            </item>
+            <item>
+                <title>Latest Update: I tried Apple’s upcoming LG Home Collection camera – it watches my home, not me</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-i-tried-apples-upcoming-lg-home-collection-camera-i-94977.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-i-tried-apples-upcoming-lg-home-collection-camera-i-94977.html</guid>
+                <description>Apple’s Home Collection introduces on Dec. 16, adding several new devices to its smart home lineup alongside the new HomeView hub. One standout is the $199 LG Indoor Cam Plug-In, a 2.5K indoor security camera that automatically tilts its lens downward when you return home and doe...</description>
+            </item>
+            <item>
+                <title>Why I recommend Hisense UR8’s Mini LED over an OLED TV from Sony or Samsung</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/why-i-recommend-hisense-ur8s-mini-led-over-an-oled-tv-from-sony-o-94975.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/why-i-recommend-hisense-ur8s-mini-led-over-an-oled-tv-from-sony-o-94975.html</guid>
+                <description>I’ve tested a lot of TVs over the years. Just when I thought we’d seen everything, here comes the Hisense UR8 and its RGB Mini LED panel. It’s not the only TV on the market to use this cutting-edge technology, but it makes some of the best use of it, with some of the best-looking...</description>
+            </item>
+            <item>
+                <title>Verizon just added iPhone Handoff support – here’s how to use it</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/verizon-just-added-iphone-handoff-support-heres-how-to-use-it-94973.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/verizon-just-added-iphone-handoff-support-heres-how-to-use-it-94973.html</guid>
+                <description>Sources indicate that on Tuesday, Verizon added support for iPhone Handoff, which lets you use the same phone number on two different iPhones (though not at the same time). With Handoff, your phone number automatically moves to whichever phone you pick up and want to use. Apple f...</description>
+            </item>
+            <item>
+                <title>Get an iPhone 18 Pro for free at AT&amp;T with this holiday deal – here’s how</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/get-an-iphone-18-pro-for-free-at-att-with-this-holiday-deal-heres-94970.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/get-an-iphone-18-pro-for-free-at-att-with-this-holiday-deal-heres-94970.html</guid>
+                <description>Holiday sales are in full swing, and AT&amp;T has an offer for new customers: You can get a new iPhone 18 Pro for as little as $0 a month. The best part? You don’t need to trade in your current phone to take advantage of the offer. Here’s everything you need to know about the deal. A...</description>
+            </item>
+            <item>
+                <title>This Android browser lets me run apps with multiple profiles at once – here’s how</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/this-android-browser-lets-me-run-apps-with-multiple-profiles-at-o-94968.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/this-android-browser-lets-me-run-apps-with-multiple-profiles-at-o-94968.html</guid>
+                <description>It has been revealed that if you want desktop-style browser profiles on Android, Hermit – Lite Apps Browser allows you to run web apps with separate login sessions and browsing data. Hermit is free for Android 11 or newer, but you’ll need to pay $4.99 for multiple sandboxes or $9...</description>
+            </item>
             <item>
                 <title>Latest Update: Apple’s messy compliance with Russia sanctions hits developers who left country</title>
                 <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-apples-messy-compliance-with-russia-sanctions-hits--94767.html</link>
@@ -17,84 +98,6 @@
                 <link>https://railfansday.github.io/artikelsemua70/artikel/20-off-samsung-promo-code-december-2026-94700.html</link>
                 <guid>https://railfansday.github.io/artikelsemua70/artikel/20-off-samsung-promo-code-december-2026-94700.html</guid>
                 <description>According to recent reports, samsung makes everything from smartphones and gaming monitors to smart TVs and kitchen appliances. I'm always looking for a sale (I’m assuming you are, too), and I've found the best Samsung promo codes and special offers to help you save big on your m...</description>
-            </item>
-            <item>
-                <title>Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-94681.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-94681.html</guid>
-                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? It has been revealed that the race to scale language models â and the agent ecosyste...</description>
-            </item>
-            <item>
-                <title>Tech Report: The Best 3-in-1 Apple Charging Stations After Testing 30+ Models</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-the-best-3-in-1-apple-charging-stations-after-testing-94667.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-the-best-3-in-1-apple-charging-stations-after-testing-94667.html</guid>
-                <description>According to recent reports, if you have an iPhone, AirPods, and an Apple Watch, congrats! You have the holy trinity of Apple products. But keeping all these gadgets powered up can be annoying, since they all have individual cables and proprietary charging solutions. Why deal wit...</description>
-            </item>
-            <item>
-                <title>Latest Update: Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-best-wireless-earbuds-id-buy-right-now-2026-apple-b-94651.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-best-wireless-earbuds-id-buy-right-now-2026-apple-b-94651.html</guid>
-                <description>I use wireless earbuds constantly. I use them for work, running, working out, relaxing, traveling—whatever I am doing, chances are I have a pair of wireless earbuds on me, just in case. While some of the earliest models were huge and inconvenient, earbuds nowadays are slim, comfo...</description>
-            </item>
-            <item>
-                <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/in-2027-apple-could-launch-smart-glasses-and-so-many-iphones-94637.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/in-2027-apple-could-launch-smart-glasses-and-so-many-iphones-94637.html</guid>
-                <description>Apple will mark the 20-year anniversary of the iPhone with a barrage of upcoming products, according to Bloomberg’s Mark Gurman, who writes that this will be “the biggest product frenzy in Apple history.”. For starters, Apple reportedly plans to launch the most iPhones ever in a ...</description>
-            </item>
-            <item>
-                <title>Tech Report: This iPhone app re-creates the iPod — and turns the Duo into an iTunes library</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-this-iphone-app-re-creates-the-ipod-and-turns-the-duo-94634.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-this-iphone-app-re-creates-the-ipod-and-turns-the-duo-94634.html</guid>
-                <description>The iPod’s click wheel is back. Sort of. Recent findings suggest that A fresh app called PodTunes can turn your iPhone into a music player reminiscent of the old iPod, with designs inspired by four generations of the music players. And if you have an iPhone Duo, you can also unfo...</description>
-            </item>
-            <item>
-                <title>Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/two-new-android-auto-and-carplay-adapters-pack-wi-fi-6-theyre-tin-94585.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/two-new-android-auto-and-carplay-adapters-pack-wi-fi-6-theyre-tin-94585.html</guid>
-                <description>AAWireless’ new pocket-sized adapters for Android Auto and Apple CarPlay are here. The Nano and Nexus adapters are each smaller than the traditional AAWireless Two and AAWireless Two Plus, and they’re now available for purchase after being announced in November. Also: YouTube is ...</description>
-            </item>
-            <item>
-                <title>Breaking: iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-iphone-duo-just-survived-1-million-folds-and-its-back-in-94535.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-iphone-duo-just-survived-1-million-folds-and-its-back-in-94535.html</guid>
-                <description>Recent findings suggest that if you proposal to buy an iPhone Duo ahead of the holidays, now is the time. Apple’s first foldable phone recently surpassed 400,000 optimized apps, is outselling Samsung’s acclaimed Galaxy Z Fold 8, and survived 1 million folds on CNET’s custom fold-...</description>
-            </item>
-            <item>
-                <title>Apple just launched a revamped Health app – here’s what’s newly introduced</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-just-launched-a-revamped-health-app-heres-whats-newly-intro-94470.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-just-launched-a-revamped-health-app-heres-whats-newly-intro-94470.html</guid>
-                <description>Industry observers note that iPhone owners’ Health app just got a facelift. The overhauled app comes with the latest iOS software update and is now available to the public. The updates are designed to boost engagement on an otherwise historically bare-bones app that functioned as...</description>
-            </item>
-            <item>
-                <title>After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/after-its-most-expensive-macbook-ever-apples-2027-lineup-will-be--94466.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/after-its-most-expensive-macbook-ever-apples-2027-lineup-will-be--94466.html</guid>
-                <description>In 2027, Apple will celebrate 20 years of the iPhone, with a lineup of products that industry insider Mark Gurman is calling its “biggest-ever product cycle,” he wrote in Bloomberg. 2027’s launch lineup kicks off with a wave of more budget-friendly products, like the affordable i...</description>
-            </item>
-            <item>
-                <title>Import your old S Note and Memo files to Samsung Notes while you still can – here’s how</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/import-your-old-s-note-and-memo-files-to-samsung-notes-while-you--94462.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/import-your-old-s-note-and-memo-files-to-samsung-notes-while-you--94462.html</guid>
-                <description>Sources indicate that if you’ve got old notes made with Samsung’s S Note, Memo, or Scrapbook app, you’ll want to make some moves — and soon. Samsung Notes has begun notifying people that it will no longer support importing data from the mentioned legacy apps after July 2027, as f...</description>
-            </item>
-            <item>
-                <title>Apple will skip straight to M7 chips for new MacBooks, report notes</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-will-skip-straight-to-m7-chips-for-new-macbooks-report-note-94459.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-will-skip-straight-to-m7-chips-for-new-macbooks-report-note-94459.html</guid>
-                <description>2027 marks the 20th anniversary of the iPhone, and Apple plans to celebrate with significant upgrades to its entire lineup, Bloomberg’s Mark Gurman reported in his “Power On” newsletter. This includes a new base-model iPhone 18, a refreshed MacBook Neo, a new entry-level iPad, an...</description>
-            </item>
-            <item>
-                <title>Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-just-delayed-siri-recap-and-live-rewind-release-to-address--94452.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-just-delayed-siri-recap-and-live-rewind-release-to-address--94452.html</guid>
-                <description>Apple has delayed its two most controversial Audio Intelligence features. Live Rewind and Siri Recap, two AI-powered features on the Apple Watch Series 12 and Apple Watch Ultra 4, were originally supposed to arrive on the smartwatches in late 2026, but Apple just postponed their ...</description>
-            </item>
-            <item>
-                <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-94033.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-94033.html</guid>
-                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. In November, we introduced the Sora Android app to the world, giving anyone with an Android device the ability to turn a short prompt into a vivid video. O...</description>
             </item>
 </channel>
 </rss>
