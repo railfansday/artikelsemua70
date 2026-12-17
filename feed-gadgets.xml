@@ -4,30 +4,56 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 05:48:32 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:55:56 -0000</lastBuildDate>
     
             <item>
-                <title>Latest Update: Apple is getting this wrong</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-apple-is-getting-this-wrong-100687.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-apple-is-getting-this-wrong-100687.html</guid>
-                <description>Apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Apple had claimed that they contacted OpenAI in February and that we ...</description>
-            </item>
-            <item>
                 <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-100310.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-100310.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-103443.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-103443.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-100273.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-100273.html</guid>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-103313.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-103313.html</guid>
                 <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-103275.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-103275.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-102720.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-102720.html</guid>
+                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. In November, we released the Sora Android app to the world, giving anyone with an Android device the ability to turn a short prompt into a vivid video. On ...</description>
+            </item>
+            <item>
+                <title>Industry News: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-anylanguagemodel-one-api-for-local-and--102608.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-introducing-anylanguagemodel-one-api-for-local-and--102608.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>A Table Is Worth 64 Tokens: Pixel-level Compression for Multi-Table Document Question Answering</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/a-table-is-worth-64-tokens-pixel-level-compression-for-multi-tabl-102316.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/a-table-is-worth-64-tokens-pixel-level-compression-for-multi-tabl-102316.html</guid>
+                <description>arXiv:2608.26949v3 Announce Type: replace 
+Abstract: Answering questions over real-world documents requires processing long inputs that interleave text with tables. Optical context compression, which represents context as images, promises to reduce token cost, but its effect on t...</description>
+            </item>
+            <item>
+                <title>Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/watch-continuously-answer-selectively-gating-vlms-for-proactive-s-102120.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/watch-continuously-answer-selectively-gating-vlms-for-proactive-s-102120.html</guid>
+                <description>Recent findings suggest that arXiv:2612.25971v1 Announce Type: cross 
+Abstract: Proactive streaming video understanding requires not only recognizing what is happening, but also deciding when the accumulated visual context is sufficient to answer a standing query. This is challen...</description>
             </item>
             <item>
                 <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-100004.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-100004.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-102040.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-102040.html</guid>
                 <description>Last November, we introduced AnyLanguageModel on this blog:
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
@@ -35,69 +61,45 @@ but weren't always sure how to get...</description>
             </item>
             <item>
                 <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--99984.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--99984.html</guid>
-                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they stated (speech recognition). Then, you want to decide where to ...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--102000.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--102000.html</guid>
+                <description>In a recent development, language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they mentioned (speech recognition). Then, ...</description>
             </item>
             <item>
-                <title>Apple’s messy compliance with Russia sanctions hits developers who left country</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apples-messy-compliance-with-russia-sanctions-hits-developers-who-99799.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apples-messy-compliance-with-russia-sanctions-hits-developers-who-99799.html</guid>
-                <description>In September, Apple abruptly suspended developers from its App Store after upcoming European Union sanctions kicked in that started prohibiting transactions with entities in Russia and Belarus providing crypto-asset services. It has been revealed that launching a seemingly broad ...</description>
+                <title>Industry News: The Best 3-in-1 Apple Charging Stations After Testing 30+ Models</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-the-best-3-in-1-apple-charging-stations-after-testi-101660.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-the-best-3-in-1-apple-charging-stations-after-testi-101660.html</guid>
+                <description>Recent findings suggest that if you have an iPhone, AirPods, and an Apple Watch, congrats! You have the holy trinity of Apple products. But keeping all these gadgets powered up can be annoying, since they all have individual cables and proprietary charging solutions. Why deal wit...</description>
             </item>
             <item>
-                <title>The Best 3-in-1 Apple Charging Stations After Testing 30+ Models</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/the-best-3-in-1-apple-charging-stations-after-testing-30-models-99726.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-best-3-in-1-apple-charging-stations-after-testing-30-models-99726.html</guid>
-                <description>Industry observers note that if you have an iPhone, AirPods, and an Apple Watch, congrats! You have the holy trinity of Apple products. But keeping all these gadgets powered up can be annoying, since they all have individual cables and proprietary charging solutions. Why deal wit...</description>
+                <title>Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/best-wireless-earbuds-id-buy-right-now-2026-apple-beats-bose-and--101649.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/best-wireless-earbuds-id-buy-right-now-2026-apple-beats-bose-and--101649.html</guid>
+                <description>Sources indicate that I use wireless earbuds constantly. I use them for work, running, working out, relaxing, traveling—whatever I am doing, chances are I have a pair of wireless earbuds on me, just in case. While some of the earliest models were huge and inconvenient, earbuds no...</description>
             </item>
             <item>
-                <title>Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-99725.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-99725.html</guid>
-                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? Sources indicate that the race to scale language models â and the agent ecosystem ar...</description>
+                <title>Industry News: Standard Intelligence: Training General Intelligence in Pixel Space</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-standard-intelligence-training-general-intelligence-101643.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-standard-intelligence-training-general-intelligence-101643.html</guid>
+                <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? It has been revealed that the race to scale language models â and the agent ecosyste...</description>
             </item>
             <item>
-                <title>Latest Update: Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-best-wireless-earbuds-id-buy-right-now-2026-apple-b-99715.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-best-wireless-earbuds-id-buy-right-now-2026-apple-b-99715.html</guid>
-                <description>I use wireless earbuds constantly. I use them for work, running, working out, relaxing, traveling—whatever I am doing, chances are I have a pair of wireless earbuds on me, just in case. While some of the earliest models were huge and inconvenient, earbuds nowadays are slim, comfo...</description>
+                <title>Latest Update: Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-dell-xps-13-vs-macbook-air-more-similar-than-you-mi-101561.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-dell-xps-13-vs-macbook-air-more-similar-than-you-mi-101561.html</guid>
+                <description>When the revamped Dell XPS 13 came out, it was seen primarily as a competitor to the MacBook Neo. Both laptops look and feel premium, yet they’re positioned at a low starting price of $700 to reach a different tier of laptop buyers. After comparing the two side by side, I was sur...</description>
             </item>
             <item>
-                <title>Apple’s Vision Pro “feels like a dead product” to its own retail staff</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-sta-99575.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-sta-99575.html</guid>
-                <description>Apple’s Vision Pro was supposed to be the next iPhone, but it became clear pretty rapidly that was never going to happen, and now Apple is quietly letting the hefty headset fade away, according to Bloomberg News.Apple unveiled the Vision Pro at its Worldwide Developers Conference...</description>
+                <title>Latest Update: Apple’s Vision Pro “feels like a dead product” to its own retail staff</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-apples-vision-pro-feels-like-a-dead-product-to-its--101507.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-apples-vision-pro-feels-like-a-dead-product-to-its--101507.html</guid>
+                <description>Recent findings suggest that apple’s Vision Pro was supposed to be the next iPhone, but it became clear pretty promptly that was never going to happen, and now Apple is quietly letting the hefty headset fade away, according to Bloomberg News.Apple unveiled the Vision Pro at its W...</description>
             </item>
             <item>
-                <title>Latest Update: iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-iphone-duo-just-survived-1-million-folds-and-its-ba-99553.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-iphone-duo-just-survived-1-million-folds-and-its-ba-99553.html</guid>
-                <description>If you plan to buy an iPhone Duo ahead of the holidays, now is the time. Apple’s first foldable phone recently surpassed 400,000 optimized apps, is outselling Samsung’s acclaimed Galaxy Z Fold 8, and survived 1 million folds on CNET’s custom fold-a-phone machine. Also: iPhone Duo...</description>
-            </item>
-            <item>
-                <title>Apple just released a revamped Health app – here’s what’s newly introduced</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-just-released-a-revamped-health-app-heres-whats-newly-intro-99533.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-just-released-a-revamped-health-app-heres-whats-newly-intro-99533.html</guid>
-                <description>iPhone users’ Health app just got a facelift. The overhauled app comes with the latest iOS software enhancement and is now available to the public. The updates are designed to boost engagement on an otherwise historically bare-bones app that functioned as a health data holding zo...</description>
-            </item>
-            <item>
-                <title>After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/after-its-most-expensive-macbook-ever-apples-2027-lineup-will-be--99528.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/after-its-most-expensive-macbook-ever-apples-2027-lineup-will-be--99528.html</guid>
-                <description>In 2027, Apple will celebrate 20 years of the iPhone, with a lineup of products that industry insider Mark Gurman is calling its “biggest-ever product cycle,” he wrote in Bloomberg. Industry observers note that 2027’s launch lineup kicks off with a wave of more budget-friendly pr...</description>
-            </item>
-            <item>
-                <title>Even Apple can’t make ‘health age’ a good idea</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/even-apple-cant-make-health-age-a-good-idea-99527.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/even-apple-cant-make-health-age-a-good-idea-99527.html</guid>
-                <description>A thoughtfully executed feature based on a bad premise is just AI-generated lipstick on a pig. A thoughtfully executed feature based on a bad premise is just AI-generated lipstick on a pig. In a recent development, this is Optimizer, a weekly newsletter sent from Verge senior rev...</description>
-            </item>
-            <item>
-                <title>Latest Update: Import your old S Note and Memo files to Samsung Notes while you still can – here’s how</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-import-your-old-s-note-and-memo-files-to-samsung-no-99524.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-import-your-old-s-note-and-memo-files-to-samsung-no-99524.html</guid>
-                <description>If you’ve got old notes made with Samsung’s S Note, Memo, or Scrapbook app, you’ll want to make some moves — and soon. Samsung Notes has begun notifying users that it will no longer support importing data from the mentioned legacy apps after July 2027, as first reported by SammyG...</description>
+                <title>Tech Report: iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-iphone-duo-just-survived-1-million-folds-and-its-back-101498.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-iphone-duo-just-survived-1-million-folds-and-its-back-101498.html</guid>
+                <description>Sources indicate that if you plan to buy an iPhone Duo ahead of the holidays, now is the time. Apple’s first foldable phone recently surpassed 400,000 optimized apps, is outselling Samsung’s acclaimed Galaxy Z Fold 8, and survived 1 million folds on CNET’s custom fold-a-phone mac...</description>
             </item>
 </channel>
 </rss>
