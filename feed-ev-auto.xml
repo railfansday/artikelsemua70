@@ -4,84 +4,91 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 12:55:56 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:50:32 -0000</lastBuildDate>
     
             <item>
-                <title>Industry News: Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-used-car-salesbots-honesty-and-credulity-of-llms-as-102428.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-used-car-salesbots-honesty-and-credulity-of-llms-as-102428.html</guid>
+                <title>Building an autonomous financial analyst with o1 and o3-mini</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-105660.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-105660.html</guid>
+                <description>Sources indicate that endex⁠(opens in a fresh window), an AI platform for financial firms, is developing an AI Analyst that retrieves, synthesizes, and reasons through complex financial data. They work closely with OpenAI to reinvent the workflow of investment professionals. Acco...</description>
+            </item>
+            <item>
+                <title>DevRev delivers autonomous self-service with GPT-6.1 Sol</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-104910.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-104910.html</guid>
+                <description>DevRev uses GPT‑6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service. In a recent development, devRev⁠(opens in a new window) built Computer and Operator to help service and operations teams carry even the hardest customer and employ...</description>
+            </item>
+            <item>
+                <title>Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/used-car-salesbots-honesty-and-credulity-of-llms-as-bargaining-ag-104693.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/used-car-salesbots-honesty-and-credulity-of-llms-as-bargaining-ag-104693.html</guid>
                 <description>arXiv:2605.31445v3 Announce Type: replace-cross 
 Abstract: In this work we study agents in simulated bargaining scenarios, where a buyer and a seller communicate through a text channel and attempt to negotiate mutually beneficial trades, under different information regimes (compl...</description>
             </item>
             <item>
-                <title>Latest Update: cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-cognition-neurosymbolic-foundation-for-trustworthy--102348.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-cognition-neurosymbolic-foundation-for-trustworthy--102348.html</guid>
-                <description>arXiv:2612.15388v2 Announce Type: replace 
-Abstract: Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, output...</description>
+                <title>cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/cognition-neurosymbolic-foundation-for-trustworthy-autonomous-age-104619.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/cognition-neurosymbolic-foundation-for-trustworthy-autonomous-age-104619.html</guid>
+                <description>Industry observers note that arXiv:2612.15388v2 Announce Type: replace 
+Abstract: Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrade...</description>
             </item>
             <item>
                 <title>Multi-objective molecular inverse design through weighted and autonomous preference optimization</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/multi-objective-molecular-inverse-design-through-weighted-and-aut-102097.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/multi-objective-molecular-inverse-design-through-weighted-and-aut-102097.html</guid>
-                <description>It has been revealed that arXiv:2612.25761v1 Announce Type: cross 
-Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct pref...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/multi-objective-molecular-inverse-design-through-weighted-and-aut-104362.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/multi-objective-molecular-inverse-design-through-weighted-and-aut-104362.html</guid>
+                <description>Recent findings suggest that arXiv:2612.25761v1 Announce Type: cross 
+Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct p...</description>
             </item>
             <item>
-                <title>Latest Update: When Does Surrounding Traffic Help Vehicle Re-Identification?</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-when-does-surrounding-traffic-help-vehicle-re-ident-102069.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-when-does-surrounding-traffic-help-vehicle-re-ident-102069.html</guid>
-                <description>arXiv:2612.25573v1 Announce Type: cross 
-Abstract: Can the traffic around a vehicle help to identify it across cameras? Vehicle re-identification finds the same vehicle in different cameras, mostly by how it looks, and this often fails when many vehicles look alike. The vehicles ...</description>
+                <title>When Does Surrounding Traffic Help Vehicle Re-Identification?</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/when-does-surrounding-traffic-help-vehicle-re-identification-104324.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/when-does-surrounding-traffic-help-vehicle-re-identification-104324.html</guid>
+                <description>According to recent reports, arXiv:2612.25573v1 Announce Type: cross 
+Abstract: Can the traffic around a vehicle help to identify it across cameras? Vehicle re-identification finds the same vehicle in different cameras, mostly by how it looks, and this often fails when many vehic...</description>
             </item>
             <item>
-                <title>Latest Update: Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-codar-bio-bench-evaluating-autonomous-agents-on-ope-101823.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-codar-bio-bench-evaluating-autonomous-agents-on-ope-101823.html</guid>
-                <description>Industry observers note that arXiv:2612.25928v1 Announce Type: new 
-Abstract: In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single r...</description>
+                <title>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/codar-bio-bench-evaluating-autonomous-agents-on-open-ended-bioinf-104175.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/codar-bio-bench-evaluating-autonomous-agents-on-open-ended-bioinf-104175.html</guid>
+                <description>In a recent development, arXiv:2612.25928v1 Announce Type: latest 
+Abstract: In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single re...</description>
             </item>
             <item>
-                <title>Partnering with Waymo to Reshape how the World Moves</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-101667.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-101667.html</guid>
-                <description>Sources indicate that 1,190,000. Thatâs the number of road traffic deaths in a year. They are a leading cause of death for children and young adults worldwide. In a recent development, ninety percent. Thatâs the reduction in serious injury crashes Waymo has achieved across 12...</description>
+                <title>The Averaging Principle for Non-autonomous Slow-fast Stochastic Differential Equations and an Application to a Local Stochastic Volatility Model</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/the-averaging-principle-for-non-autonomous-slow-fast-stochastic-d-104121.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-averaging-principle-for-non-autonomous-slow-fast-stochastic-d-104121.html</guid>
+                <description>It has been revealed that arXiv:2012.09082v3 Announce Type: replace-cross 
+Abstract: In this work we study the averaging principle for non-autonomous slow-fast systems of stochastic differential equations. In particular in the first part we prove the averaging principle assuming ...</description>
             </item>
             <item>
                 <title>Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-driver-assistance-gets-the-green-light-in-europewith-a-more-101633.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-driver-assistance-gets-the-green-light-in-europewith-a-more-101633.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-driver-assistance-gets-the-green-light-in-europewith-a-more-103934.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-driver-assistance-gets-the-green-light-in-europewith-a-more-103934.html</guid>
                 <description>It has been revealed that tesla’s advanced driver-assistance feature won approval in Europe on Tuesday after a vote by a committee made up of European Union member states. While the feature is called Full Self-Driving (Supervised) elsewhere, Tesla agreed before the vote to rename...</description>
             </item>
             <item>
+                <title>Latest Update: Partnering with Waymo to Reshape how the World Moves</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-partnering-with-waymo-to-reshape-how-the-world-move-103915.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-partnering-with-waymo-to-reshape-how-the-world-move-103915.html</guid>
+                <description>1,190,000. Thatâs the number of road traffic deaths in a year. They are a leading cause of death for children and young adults worldwide. Ninety percent. Thatâs the reduction in serious injury crashes Waymo has achieved across 127 million fully autonomous miles. The technolog...</description>
+            </item>
+            <item>
                 <title>Partnering with Empirik: Building the Autonomous Infrastructure Engineer</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-101582.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-101582.html</guid>
-                <description>It has been revealed that change has always been the fundamental operational signal in infrastructure. Empirik is turning that signal into the foundation for autonomous, agentic infrastructure engineering. Change has always been the fundamental operational signal in infrastructur...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-103862.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-103862.html</guid>
+                <description>Sources indicate that change has always been the fundamental operational signal in infrastructure. Empirik is turning that signal into the foundation for autonomous, agentic infrastructure engineering. Change has always been the fundamental operational signal in infrastructure. E...</description>
             </item>
             <item>
-                <title>Tesla kicks off regulatory push to bring robotaxi service to California</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-cali-101514.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-cali-101514.html</guid>
-                <description>Tesla has applied for a permit to test driverless vehicles on public roads in California, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state. Tesla’s application was first reported by Bloomberg. The application was submitted to th...</description>
+                <title>Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least--103838.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least--103838.html</guid>
+                <description>China is set to export some 12 million cars in 2026, building on its reputation for cheap, well-made vehicles, especially electric ones. Virtually none have made it to the US—and now, that’s unlikely to change anytime soon. On Thursday, the US House of Representatives overwhelmin...</description>
             </item>
             <item>
-                <title>Tesla spent 2026 quietly quitting the car business</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-spent-2026-quietly-quitting-the-car-business-101382.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-spent-2026-quietly-quitting-the-car-business-101382.html</guid>
-                <description>By killing off the Model S, Model X, and Cybertruck to make room for self-driving cars and humanoid robots, Elon Musk is betting the organization’s future on products that barely exist.﻿. By killing off the Model S, Model X, and Cybertruck to make room for self-driving cars and h...</description>
-            </item>
-            <item>
-                <title>Building an autonomous financial analyst with o1 and o3-mini</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-101062.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-101062.html</guid>
-                <description>Endex⁠(opens in a fresh window), an AI platform for financial firms, is developing an AI Analyst that retrieves, synthesizes, and reasons through complex financial data. They work closely with OpenAI to reinvent the workflow of investment professionals. "Finance professionals don...</description>
-            </item>
-            <item>
-                <title>DevRev delivers autonomous self-service with GPT-6.1 Sol</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-100392.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-100392.html</guid>
-                <description>DevRev uses GPT‑6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service. DevRev⁠(opens in a new window) built Computer and Operator to help service and operations teams carry even the hardest customer and employee requests through to co...</description>
+                <title>Hoto’s electric PixelDrive screwdriver is matching its lowest price to date</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/hotos-electric-pixeldrive-screwdriver-is-matching-its-lowest-pric-103683.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/hotos-electric-pixeldrive-screwdriver-is-matching-its-lowest-pric-103683.html</guid>
+                <description>We also found discounts on the Nex Playground, a wireless gaming keyboard from Logitech, and a 20,000mAh power bank. We also found discounts on the Nex Playground, a wireless gaming keyboard from Logitech, and a 20,000mAh power bank. In a recent development, if you buy something ...</description>
             </item>
 </channel>
 </rss>
