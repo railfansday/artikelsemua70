@@ -4,71 +4,43 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 21:06:08 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:48:32 -0000</lastBuildDate>
     
             <item>
+                <title>Building an autonomous financial analyst with o1 and o3-mini</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-101062.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-101062.html</guid>
+                <description>Endex⁠(opens in a fresh window), an AI platform for financial firms, is developing an AI Analyst that retrieves, synthesizes, and reasons through complex financial data. They work closely with OpenAI to reinvent the workflow of investment professionals. "Finance professionals don...</description>
+            </item>
+            <item>
                 <title>DevRev delivers autonomous self-service with GPT-6.1 Sol</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-98354.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-98354.html</guid>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-100392.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/devrev-delivers-autonomous-self-service-with-gpt-61-sol-100392.html</guid>
                 <description>DevRev uses GPT‑6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service. DevRev⁠(opens in a new window) built Computer and Operator to help service and operations teams carry even the hardest customer and employee requests through to co...</description>
             </item>
             <item>
-                <title>VLAAD: Learning Collision-Aware Representations from Driving Failures for Closed-Loop Autonomous Driving</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/vlaad-learning-collision-aware-representations-from-driving-failu-98170.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/vlaad-learning-collision-aware-representations-from-driving-failu-98170.html</guid>
-                <description>arXiv:2603.25946v2 Announce Type: replace-cross 
-Abstract: High infraction rates remain a major bottleneck for end-to-end (E2E) autonomous driving, as evidenced by the persistent gap between strong open-loop performance and limited closed-loop driving performance on the CARLA Lea...</description>
-            </item>
-            <item>
-                <title>Open Perception Error Models for Connected and Autonomous Driving</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/open-perception-error-models-for-connected-and-autonomous-driving-97869.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/open-perception-error-models-for-connected-and-autonomous-driving-97869.html</guid>
-                <description>arXiv:2612.23484v1 Announce Type: cross 
-Abstract: Connected and Autonomous Vehicles (CAVs) rely on sensing and perception systems to detect and characterize objects in their surroundings. Modelling the performance of these systems by explicitly reproducing the underlying sensing...</description>
-            </item>
-            <item>
-                <title>Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/autonomous-intracardiac-echocardiography-view-acquisition-by-clos-97801.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/autonomous-intracardiac-echocardiography-view-acquisition-by-clos-97801.html</guid>
-                <description>In a recent development, arXiv:2612.23042v1 Announce Type: cross 
-Abstract: Intracardiac echocardiography (ICE) guides many cardiac interventions, yet acquiring and re-acquiring diagnostic views remains technically demanding and operator dependent because the imaging sensor is em...</description>
-            </item>
-            <item>
-                <title>MPs slam UK regulator over botched car finance compensation scheme</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/mps-slam-uk-regulator-over-botched-car-finance-compensation-schem-97613.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/mps-slam-uk-regulator-over-botched-car-finance-compensation-schem-97613.html</guid>
-                <description>Financial Conduct Authority officials grilled about data errors that preceded its decision to ditch redress proposal. → Read original article...</description>
-            </item>
-            <item>
-                <title>End-to-End Condition Monitoring of a VFD-Driven Induction Motor Using Commercial IO-Link Vibration Sensors and a 1D Convolutional Neural Network</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/end-to-end-condition-monitoring-of-a-vfd-driven-induction-motor-u-97534.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/end-to-end-condition-monitoring-of-a-vfd-driven-induction-motor-u-97534.html</guid>
-                <description>arXiv:2612.23637v1 Announce Type: latest 
-Abstract: Automated monitoring of variable-frequency-drive (VFD) induction motors requires moving beyond static alarm thresholds and offline benchmarks. We build and stress-test an operating-regime monitoring pipeline on commercial hardwa...</description>
-            </item>
-            <item>
                 <title>Partnering with Waymo to Reshape how the World Moves</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-97331.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-97331.html</guid>
-                <description>According to recent reports, 1,190,000. Thatâs the number of road traffic deaths in a year. They are a leading cause of death for children and young adults worldwide. Sources indicate that ninety percent. Thatâs the reduction in serious injury crashes Waymo has achieved acros...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-99753.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-waymo-to-reshape-how-the-world-moves-99753.html</guid>
+                <description>In a recent development, 1,190,000. Thatâs the number of road traffic deaths in a year. They are a leading cause of death for children and young adults worldwide. Sources indicate that ninety percent. Thatâs the reduction in serious injury crashes Waymo has achieved across 12...</description>
             </item>
             <item>
                 <title>Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-driver-assistance-gets-the-green-light-in-europewith-a-more-97318.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-driver-assistance-gets-the-green-light-in-europewith-a-more-97318.html</guid>
-                <description>Tesla’s advanced driver-assistance feature won approval in Europe on Tuesday after a vote by a committee made up of European Union member states. While the feature is called Full Self-Driving (Supervised) elsewhere, Tesla agreed before the vote to rename it Tesla Assisted Driving...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-driver-assistance-gets-the-green-light-in-europewith-a-more-99698.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-driver-assistance-gets-the-green-light-in-europewith-a-more-99698.html</guid>
+                <description>In a recent development, tesla’s advanced driver-assistance feature won approval in Europe on Tuesday after a vote by a committee made up of European Union member states. While the feature is called Full Self-Driving (Supervised) elsewhere, Tesla agreed before the vote to rename ...</description>
             </item>
             <item>
-                <title>Latest Update: Partnering with Empirik: Building the Autonomous Infrastructure Engineer</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-partnering-with-empirik-building-the-autonomous-inf-97270.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-partnering-with-empirik-building-the-autonomous-inf-97270.html</guid>
-                <description>Change has always been the fundamental operational signal in infrastructure. Empirik is turning that signal into the foundation for autonomous, agentic infrastructure engineering. Change has always been the fundamental operational signal in infrastructure. Empirik is turning that...</description>
+                <title>Partnering with Empirik: Building the Autonomous Infrastructure Engineer</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-99660.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/partnering-with-empirik-building-the-autonomous-infrastructure-en-99660.html</guid>
+                <description>It has been revealed that change has always been the fundamental operational signal in infrastructure. Empirik is turning that signal into the foundation for autonomous, agentic infrastructure engineering. Recent findings suggest that change has always been the fundamental operat...</description>
             </item>
             <item>
-                <title>Building an autonomous financial analyst with o1 and o3-mini</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-96770.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/building-an-autonomous-financial-analyst-with-o1-and-o3-mini-96770.html</guid>
-                <description>Endex⁠(opens in a new window), an AI platform for financial firms, is developing an AI Analyst that retrieves, synthesizes, and reasons through complex financial data. They work closely with OpenAI to reinvent the workflow of investment professionals. Industry observers note that...</description>
+                <title>Tesla kicks off regulatory push to bring robotaxi service to California</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-cali-99582.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-cali-99582.html</guid>
+                <description>Tesla has applied for a permit to test driverless vehicles on public roads in California, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state. Tesla’s application was first reported by Bloomberg. The application was submitted to th...</description>
             </item>
 </channel>
 </rss>

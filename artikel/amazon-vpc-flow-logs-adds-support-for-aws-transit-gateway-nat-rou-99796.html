@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context</title>
+    <meta name="description" content="Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest cap">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua70/artikel/amazon-vpc-flow-logs-adds-support-for-aws-transit-gateway-nat-rou-99796.html">
+    <meta property="og:title" content="Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context">
+    <meta property="og:description" content="Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest cap">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua70/artikel/amazon-vpc-flow-logs-adds-support-for-aws-transit-gateway-nat-rou-99796.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2026-12-15T08:00:00", "dateModified": "2026-12-17T05:41:48.936995", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua70/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua70/artikel/amazon-vpc-flow-logs-adds-support-for-aws-transit-gateway-nat-rou-99796.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 15 Dec 2026 &bull; ⏱️ 1 min read (296 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks.</li><li style='margin-bottom:6px;'>Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic.</li><li style='margin-bottom:6px;'>It has been revealed that to get started, create a flow log for your transit gateway or attachment and add the new fields to the log format.</li></ul>
+        </div>
+        
+        
+            <div style="text-align:center; margin-bottom:20px;"><img src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" alt="Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context" style="max-width:100%; height:auto; border-radius:8px;" loading="lazy"></div>
+            
+<div style="text-align:center; margin:20px 0;">
+    <script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+    <script type="text/javascript" src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js"></script>
+</div>
+
+            <div class="article-body" style="line-height: 1.8;">
+                <p>Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT, policy-based routing, and context sharing with firewalls, VPC Flow Logs adds four fresh fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster.</p>
+<p>Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connection through Transit Gateway and your firewall meant stitching together NAT rules, policy tables, and firewall logs, which could take hours and put business continuity at risk. With 1:1 NAT, you can now see the NAT addresses for each flow, next to the original addresses, so you can trace translated traffic back to its source. With policy-based routing, you can see how many packets were dropped because no policy rule matched, so you can find traffic your policies don't cover. With context sharing, you can see the encoded source context, such as subnet and security groups, so your firewall vendor or AWS Support can verify what the firewall received. This makes it faster to troubleshoot overlapping networks, routing policies, and firewall decisions.</p>
+<p>It has been revealed that to get started, create a flow log for your transit gateway or attachment and add the new fields to the log format. Logs go to the same destinations as before: Amazon CloudWatch Logs, Amazon S3, or Amazon Data Firehose. The new fields are available at no additional charge in all AWS Commercial, AWS GovCloud (US), and China Regions. Standard VPC Flow Logs charges for delivery and storage still apply. For more information, visit Amazon VPC Flow Logs.</p>
+                <p style="margin-top: 25px;">
+                    <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/" target="_blank" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;">
+                        &rarr; Read original article
+                    </a>
+                </p>
+            </div>
+            
+<div style="text-align:center; margin:20px 0;">
+    <script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+    <script type="text/javascript" src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js"></script>
+</div>
+
+            
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="aws-confirms-general-availability-of-policy-based-routing-on-aws--99805.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #99805. AWS confirms general availability of Policy-Based Routing on AWS Transit Gateway
+        </a>
+        
+        <a href="amazon-cloudfront-vpc-origins-now-support-nlbs-with-tls-listeners-99863.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #99863. Amazon CloudFront VPC origins now support NLBs with TLS listeners
+        </a>
+        
+        <a href="aws-network-firewall-adds-logical-operators-for-container-attribu-99812.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #99812. AWS Network Firewall adds logical operators for container attribute filters
+        </a>
+        
+        <a href="amazon-bedrock-adds-claude-sonnet-55-and-claude-haiku-55-in-regio-99810.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #99810. Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
