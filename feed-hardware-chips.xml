@@ -4,97 +4,100 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 05:16:46 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:23:20 -0000</lastBuildDate>
     
             <item>
-                <title>Extensions and limitations of the neural GPU</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-107859.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-107859.html</guid>
-                <description>According to recent reports, the Neural GPU is a recent model that can learn algorithms such as multi-digit binary addition and binary multiplication in a way that generalizes to inputs of arbitrary length. We show that there are two simple ways of improving the performance of th...</description>
+                <title>How NVIDIA engineers and researchers build with Codex</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-109354.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-109354.html</guid>
+                <description>Teams use Codex with GPT‑5.5 to ship production systems and turn research ideas into runnable experiments. Speed improvement in end-to-end research workflows. At NVIDIA, engineers are using Codex as their default tool for complex engineering work, and to run end-to-end machine le...</description>
             </item>
             <item>
-                <title>Block-sparse GPU kernels</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/block-sparse-gpu-kernels-107807.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/block-sparse-gpu-kernels-107807.html</guid>
-                <description>Recent findings suggest that we’re releasing highly-optimized GPU kernels for an underexplored class of neural network architectures: networks with block-sparse weights. Depending on the chosen sparsity, these kernels can run orders of magnitude faster than cuBLAS or cuSPARSE. We...</description>
+                <title>Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/bilge-9b-on-a-single-laptop-a-local-evaluation-of-a-turkish-base--108802.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/bilge-9b-on-a-single-laptop-a-local-evaluation-of-a-turkish-base--108802.html</guid>
+                <description>arXiv:2612.28947v1 Announce Type: cross 
+Abstract: Bilge-9B-Base is an open-weight Turkish base model that T"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol behind the benchmark scores on its model card. We evaluate the model on one l...</description>
             </item>
             <item>
-                <title>Breaking: Introducing Triton: Open-source GPU programming for neural networks</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-triton-open-source-gpu-programming-for-neura-107700.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-triton-open-source-gpu-programming-for-neura-107700.html</guid>
-                <description>We’re releasing Triton 1.0, an open-source Python-like programming language which enables researchers with no CUDA experience to write highly efficient GPU code—most of the time on par with what an expert would be able to produce. Triton makes it possible to reach peak hardware p...</description>
+                <title>FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/flowshard-breaking-serialization-bottlenecks-in-gpu-graph-based-s-108784.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/flowshard-breaking-serialization-bottlenecks-in-gpu-graph-based-s-108784.html</guid>
+                <description>arXiv:2612.28755v1 Announce Type: cross 
+Abstract: GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is often limited by stateful candidate management. Generated candidates must claim query-local visite...</description>
             </item>
             <item>
-                <title>Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerate-your-models-with-optimum-intel-and-openvino-107370.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerate-your-models-with-optimum-intel-and-openvino-107370.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Tech Report: DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-dic-decoupling-gpu-initiated-communication-from-rnic--108498.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-dic-decoupling-gpu-initiated-communication-from-rnic--108498.html</guid>
+                <description>In a recent development, arXiv:2612.28874v1 Announce Type: newly introduced 
+Abstract: In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software paths use host proxy threads or GPU threads to build work...</description>
             </item>
             <item>
-                <title>Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-107351.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-107351.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-108334.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-108334.html</guid>
+                <description>Recent findings suggest that the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen ...</description>
             </item>
             <item>
-                <title>Breaking: Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 1</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-accelerating-pytorch-transformers-with-intel-sapphire-ra-107345.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-accelerating-pytorch-transformers-with-intel-sapphire-ra-107345.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Latest Update: What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-what-you-can-build-in-24-hours-with-small-language--108308.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-what-you-can-build-in-24-hours-with-small-language--108308.html</guid>
+                <description>According to recent reports, dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the ...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 2</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-107329.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-107329.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-108301.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-108301.html</guid>
+                <description>In a recent development, today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on e...</description>
             </item>
             <item>
-                <title>Breaking: Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-gpu-107312.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-gpu-107312.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-108265.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-108265.html</guid>
+                <description>If the prompt already states “Use Arabic script only,” does it matter whether it’s written in English or Arabic? Industry observers note that for Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER)...</description>
             </item>
             <item>
-                <title>Tech Report: Accelerating Stable Diffusion Inference on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-accelerating-stable-diffusion-inference-on-intel-cpus-107306.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-accelerating-stable-diffusion-inference-on-intel-cpus-107306.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-california-cops-arrest-cargo-thieves-accused-of-ste-108217.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-california-cops-arrest-cargo-thieves-accused-of-ste-108217.html</guid>
+                <description>At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops revealed that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million. In a recent development, in a post on X, th...</description>
             </item>
             <item>
-                <title>Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-107274.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-107274.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Best Laptop Deals (2026): 5 Winners I’ve Tested Myself</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/best-laptop-deals-2026-5-winners-ive-tested-myself-108180.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/best-laptop-deals-2026-5-winners-ive-tested-myself-108180.html</guid>
+                <description>Industry observers note that laptops have gotten very expensive lately. That's true of a lot of tech right now, but with memory prices where they're at, computers have been particularly affected. That's why monitoring deals has never been more key if you're shopping for a fresh l...</description>
             </item>
             <item>
-                <title>Industry News: Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-hugging-face-and-amd-partner-on-accelerating-state--107263.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-hugging-face-and-amd-partner-on-accelerating-state--107263.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Latest Update: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-chi-108150.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-chi-108150.html</guid>
+                <description>Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft → Read original article...</description>
             </item>
             <item>
-                <title>Fine-tuning Stable Diffusion models on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-107245.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-107245.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fau-108104.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fau-108104.html</guid>
+                <description>Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning, and he followed a familiar playbook: deny, deflect, and distract. Lutnick, a former Wall Street executive, repeatedly laid the blame for the metastas...</description>
             </item>
             <item>
-                <title>AMD + 🤗: Large Language Models Out-of-the-Box Acceleration with AMD GPU</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-107179.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-107179.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Nvidia’s board told to testify publicly about chip smuggling next year</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next--108065.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next--108065.html</guid>
+                <description>Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company’s advanced AI chips were smuggled into China. Senator Tim Scott, the Republican chair of the Senate Banking Committee, and Senator Elizabeth Warren, the Democratic rankin...</description>
             </item>
             <item>
-                <title>Accelerate StarCoder with 🤗 Optimum Intel on Xeon: Q8/Q4 and Speculative Decoding</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-107157.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-107157.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-china-chip-optimi-108050.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-china-chip-optimi-108050.html</guid>
+                <description>Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft → Read original article...</description>
             </item>
             <item>
-                <title>Tech Report: CPU Optimized Embeddings with 🤗 Optimum Intel and fastRAG</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-cpu-optimized-embeddings-with-optimum-intel-and-fastr-107131.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-cpu-optimized-embeddings-with-optimum-intel-and-fastr-107131.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-108047.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-108047.html</guid>
+                <description>Industry observers note that united States Secretary of Commerce Howard Lutnick stood by Nvidia CEO Jensen Huang as he testified before the Senate Banking Committee on Thursday. Across three hours of questioning, Lutnick maintained that he knows of no way in which Huang put natio...</description>
             </item>
 </channel>
 </rss>
