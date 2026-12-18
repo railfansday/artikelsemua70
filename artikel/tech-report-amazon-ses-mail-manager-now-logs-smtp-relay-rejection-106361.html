@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Amazon SES Mail Manager now logs SMTP relay rejections</title>
+    <meta name="description" content="Industry observers note that amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server reject">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua70/artikel/tech-report-amazon-ses-mail-manager-now-logs-smtp-relay-rejection-106361.html">
+    <meta property="og:title" content="Tech Report: Amazon SES Mail Manager now logs SMTP relay rejections">
+    <meta property="og:description" content="Industry observers note that amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server reject">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua70/artikel/tech-report-amazon-ses-mail-manager-now-logs-smtp-relay-rejection-106361.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Amazon SES Mail Manager now logs SMTP relay rejections", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2026-12-15T08:00:00", "dateModified": "2026-12-18T05:10:04.912670", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua70/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua70/artikel/tech-report-amazon-ses-mail-manager-now-logs-smtp-relay-rejection-106361.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Amazon SES Mail Manager now logs SMTP relay rejections</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 15 Dec 2026 &bull; ⏱️ 1 min read (258 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used.</li><li style='margin-bottom:6px;'>Recent findings suggest that an SMTP relay action now records a failure when the destination rejects any recipient, and the log entry lists each rejected recipient with the SMTP response the server returned, such as 550 5.1.1 user unknown.</li><li style='margin-bottom:6px;'>These enhancements are available in all AWS Regions where SES Mail Manager is available.</li></ul>
+        </div>
+        
+        
+            <div style="text-align:center; margin-bottom:20px;"><img src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" alt="Tech Report: Amazon SES Mail Manager now logs SMTP relay rejections" style="max-width:100%; height:auto; border-radius:8px;" loading="lazy"></div>
+            
+<div style="text-align:center; margin:20px 0;">
+    <script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+    <script type="text/javascript" src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js"></script>
+</div>
+
+            <div class="article-body" style="line-height: 1.8;">
+                <p>Industry observers note that amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage inbound and outbound email traffic with routing, filtering, and archiving capabilities. Organizations commonly use it to replace legacy hosted SMTP relays or to simplify integration with third-party mailbox providers. Previously, SMTP relay log entries didn't identify which recipients the destination rejected or why, so customers couldn't tell which messages needed follow-up.</p>
+<p>Recent findings suggest that an SMTP relay action now records a failure when the destination rejects any recipient, and the log entry lists each rejected recipient with the SMTP response the server returned, such as 550 5.1.1 user unknown. Log entries for rule actions also include an action context, such as the SMTP relay ID, the Amazon S3 bucket and object key a message was written to, the Amazon SNS topic it was published to, the AWS Lambda request ID and returned disposition, and the IDs of emails that SES sent. IT and messaging teams can use these logs to alert on failed deliveries, send non-delivery notices to the original sender, and trace each message to the resources it reached.</p>
+<p>These enhancements are available in all AWS Regions where SES Mail Manager is available.</p>
+<p>To learn more, see SES Mail Manager logging in the Amazon SES Developer Guide, or visit the Amazon SES product page.</p>
+                <p style="margin-top: 25px;">
+                    <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/" target="_blank" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;">
+                        &rarr; Read original article
+                    </a>
+                </p>
+            </div>
+            
+<div style="text-align:center; margin:20px 0;">
+    <script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+    <script type="text/javascript" src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js"></script>
+</div>
+
+            
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-amazon-msk-express-brokers-including-data-delivery-to-106387.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #106387. Tech Report: Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region
+        </a>
+        
+        <a href="tech-report-amazon-dynamodb-caching-is-now-available-in-the-aws-e-106331.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #106331. Tech Report: Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud
+        </a>
+        
+        <a href="amazon-cloudwatch-logs-subscription-filters-now-support-opentelem-106326.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #106326. Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery
+        </a>
+        
+        <a href="tech-report-amazon-ec2-m8a-instances-now-available-in-the-europe--106315.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #106315. Tech Report: Amazon EC2 M8a instances now available in the Europe (Stockholm) Region
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

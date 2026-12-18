@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI</title>
+    <meta name="description" content="The front door to AI in the workplace. It has been revealed that most engineering teams do not standardize every AI agent on one framework or language. One">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua70/artikel/running-langgraph-claude-agent-sdk-and-custom-hooks-with-agents-c-106649.html">
+    <meta property="og:title" content="Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI">
+    <meta property="og:description" content="The front door to AI in the workplace. It has been revealed that most engineering teams do not standardize every AI agent on one framework or language. One">
+    <meta property="og:image" content="https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-2500x2500.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua70/artikel/running-langgraph-claude-agent-sdk-and-custom-hooks-with-agents-c-106649.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI", "image": ["https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-2500x2500.jpg"], "datePublished": "2026-12-15T17:00:00", "dateModified": "2026-12-18T05:10:29.903055", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua70/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua70/artikel/running-langgraph-claude-agent-sdk-and-custom-hooks-with-agents-c-106649.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI</h1>
+        <div class="meta-line">🌐 Source: <strong>Google</strong> &bull; 📅 15 Dec 2026 &bull; ⏱️ 10 min read (1977 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that most engineering teams do not standardize every AI agent on one framework or language.</li><li style='margin-bottom:6px;'>Maintaining separate evaluation and deployment pipelines for each framework.</li><li style='margin-bottom:6px;'>Wrapping the CLI in custom shell scripts that coding agents forget to invoke.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-106649"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-106649"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-106649"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI" loading="lazy" src="https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-2500x2500.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-106649">The front door to AI in the workplace.</p>
+<p>It has been revealed that most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK), where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph workflow toward production, and a third builds with the Claude Agent SDK. Supporting them all usually pushes platform teams toward awkward workarounds:.</p>
+<p>Maintaining separate evaluation and deployment pipelines for each framework.</p>
+<p>Wrapping the CLI in custom shell scripts that coding agents forget to invoke.</p>
+<p>Forking upstream tooling and absorbing merge overhead on every release.</p>
+<p>Industry observers note that since v1.15.0, Agents CLI for the Gemini platform solves this with a standalone extensions catalog that packages first-party framework templates and lifecycle hooks in google/agents-cli-extensions on GitHub and google-agents-cli-extensions on PyPI. Now teams keep one core CLI and pin framework templates or custom guardrails in CI/CD without forking. In v1.17.0, we also rewrote the bundled coding-agent skills installed by agents-cli setup to be 54% shorter and framework-neutral.</p>
+<p>It has been revealed that in this walkthrough, we scaffold and evaluate the two experimental first-party templates (LangChain/LangGraph and the Claude Agent SDK), pin extensions from PyPI with version ranges and SHA-256 digests, and add a custom pre-deploy governance hook using agents-cli-extension.yaml. We also recorded a companion video covering the workflow from local scaffolding and evaluation to Cloud Run and Agent Runtime (Google Cloud's managed agent hosting runtime):.</p>
+<p>Sources indicate that most of the work required to operate an agent in production has little to do with how its prompt loop is wired in Python. Once an agent implements the Agent2Agent (A2A) protocol, a standard HTTP and JSON-RPC contract for agent communication, the surrounding platform lifecycle looks the same across frameworks. Agents CLI can then generate Terraform with infra, grade traces against rubrics with eval grade and eval compare, run pre-flight build checks during deploy, and bind Agent Identity principals (managed per-agent IAM identities).</p>
+<p>Figure 1: The six overridden command paths (left) adapt framework-specific steps over A2A, while native Google Cloud lifecycle commands (right) remain shared.</p>
+<p>Recent findings suggest that as Figure 1 reveals, only six command paths assume an ADK runtime. An extension is a directory with an agents-cli-extension.yaml manifest that replaces those commands (or registers new ones) while leaving the rest of the CLI intact. Because each template writes that manifest at the project root, both engineers and coding agents (such as Google Antigravity) run the same commands across every repository.</p>
+<p>Invokes the compiled graph in-process.</p>
+<p>Runs the agent locally or queries a remote URL.</p>
+<p>Starts langgraph dev on port 8080.</p>
+<p>Refused with explanation (no local SDK UI).</p>
+<p>Writes traces in EvaluationDataset format.</p>
+<p>Writes traces in EvaluationDataset format.</p>
+<p>Registers over A2A (refused on Agent Runtime).</p>
+<p>Registers over A2A (refused on Agent Runtime).</p>
+<p>Refused with explanation (requires ADK).</p>
+<p>Refused with explanation (requires ADK).</p>
+<p>Refused with explanation (requires ADK).</p>
+<p>Refused with explanation (requires ADK).</p>
+<p>It has been revealed that to bypass a project override and run the built-in command instead (such as querying a deployed LangGraph service over A2A), prefix the call with AGENTS_CLI_DISABLE_OVERRIDES=1. The framework-neutral coding-agent skills stay lean by routing ADK projects to the ADK skill and extension projects to the skill inside each template's .agents/skills/ folder.</p>
+<p>In a recent development, before running the commands below, install or upgrade Agents CLI v1.18.0 with uv and authenticate with Application Default Credentials via agents-cli login (or gcloud auth application-default login). The sample logs below substitute my-cloud-project for a real project ID:.</p>
+<p>Both first-party templates build on empty_py (the minimal, framework-neutral Python base template) with no ADK dependency, wire OpenTelemetry traces to Cloud Trace, and bundle coding-agent skills under .agents/skills/. Because the manifest schema (agents-cli-extension/v1alpha1) is experimental, we recommend pinning an explicit release tag in CI/CD pipelines.</p>
+<p>The LangChain template deploys to Cloud Run and Google Kubernetes Engine (GKE), and supports LangChain agents, LangGraph graphs, and Deep Agents (LangChain's multi-step agent pattern). Passing -d sets the deployment target, -y accepts default prompts, and --session-type cloud_sql wires AsyncPostgresSaver and AsyncPostgresStore to Cloud SQL for PostgreSQL so conversation checkpoints and cross-thread store items survive restarts and replica scale-out:.</p>
+<p>Next, we move into the scaffolded folder and sync the locked uv.lock environment:.</p>
+<p>Industry observers note that when database credentials are unset locally, the FastAPI lifespan falls back automatically to InMemorySaver and InMemoryStore, so local runs work without provisioning PostgreSQL first. The default app/agent.py ships a Gemini 3.8 Flash ReAct agent with a placeholder weather tool. To match our deal-desk flow from the companion video, replace that starter tool and create_agent call in app/agent.py with a renewal policy checker:.</p>
+<p>Now test the renewal checker locally with a single prompt:.</p>
+<p>It has been revealed that because eval generate emits traces in the standard EvaluationDataset JSON shape, the native eval grade command evaluates LangGraph runs without extra glue code. You can run both steps together with agents-cli eval run like in the video, or run them separately starting with trace generation:.</p>
+<p id="sec-mid-106649">According to recent reports, now we grade that generated trace file (substituting your own timestamped filename) with the native eval grade command. Passing --fail-under makes CI exit with code 1 if quality drops below our bar. Without a threshold, the CLI prints RESULT: NOT GATED and a warning instead of reporting PASS:.</p>
+<p>It has been revealed that commands that depend on ADK object introspection fail cleanly instead of throwing import tracebacks. For example, running agents-cli eval dataset exits with code 2 and explains that the user simulator requires ADK in the project virtual environment.</p>
+<p>The Claude template brings the same lifecycle to Python agents built on the Claude Agent SDK. Models run through Claude on Gemini platform (enabled via Model Garden), and each conversation executes in an isolated working directory so concurrent sessions never share local files or inspect application source code. The service deploys over A2A to Agent Runtime or Cloud Run.</p>
+<p>To migrate an existing Claude Agent SDK script without starting over, run agents-cli scaffold enhance google/agents-cli-extensions/core/claude/template -d cloud_run inside that repository. The command adds the server wrapper, Dockerfile, deployment configuration, and extension manifest while moving replaced files into .agents-cli-original/.</p>
+<p>To scaffold a new project from our workspace root (cd .. if you are still inside deal-desk-agent), we can pass --session-type agent_platform_sessions (alongside cloud_sql and in_memory) together with --memory-bank on Agent Runtime:.</p>
+<p>The scaffold wires three managed capabilities into the template out of the box:.</p>
+<p>With Agent Platform Sessions via agent_platform_sessions, conversation state persists across restarts and redeploys. Agent Runtime exposes session lifecycle methods (create, get, list, and delete) on :query alongside :streamQuery to drive the Google Cloud console playground and Sessions view.</p>
+<p>Adding --memory-bank attaches per-user long-term memory in Memory Bank, so the agent recalls saved memories at the start of each turn, records new facts after completion, and receives a search_memory tool.</p>
+<p>The template exports gen_ai.invoke_workflow.duration and defaults the OpenTelemetry service.name automatically when unset, so workflow latency, QPS, and P95 latency charts populate alongside Cloud Trace spans and optional --bq-analytics rows in BigQuery Agent Analytics. On Agent Runtime, the query endpoints also let an ingress Agent Gateway screen prompts and responses through Model Armor.</p>
+<p>After installing dependencies, we can verify the agent locally and get a resumable session ID (startup logs trimmed below):.</p>
+<p>For day-to-day runs, agents-cli run --help surfaces both local options (--session-id, -v) and remote client flags (--url, --mode) for targeting a deployed service.</p>
+<p>Recent findings suggest that teams adding overrides to an existing project, or building inside restricted CI networks, can install extensions from a Python wheel instead of cloning GitHub. Every release is published on PyPI as google-agents-cli-extensions. When UV_DEFAULT_INDEX, UV_INDEX_URL, or PIP_INDEX_URL is set, Agents CLI pulls the wheel from that internal package mirror instead.</p>
+<p>In a recent development, inside any project directory containing an agents-cli-manifest.yaml, both extension add and extension upgrade --to accept version ranges as well as exact pins, picking the newest compatible release at or below the installed CLI version. The #core/langchain fragment selects the extension subfolder inside the wheel (omitting /template, which the resolver appends automatically):.</p>
+<p>During installation, Agents CLI extracts files from the wheel without running any package code and writes the resolved version and SHA-256 digest into agents-cli-extensions.yaml (for an exact pin, replace the range with ==1.17.0):.</p>
+<p>In a recent development, because extension commands run local code when invoked, Agents CLI prompts for approval unless the source is verified. The google-agents-cli-extensions wheel installs without a prompt when fetched directly from PyPI, while custom mirror indexes prompt unless --yes is passed. First-party GitHub repositories auto-trust at a concrete release tag such as v1.17.0, whereas tracking a moving branch like main always prompts.</p>
+<p>Industry observers note that by default, extensions install at project scope (agents-cli-extensions.yaml plus a vendored copy stored locally under extensions/), though --global applies an override before a project exists. On a fresh checkout or in CI, agents-cli install restores that local copy strictly from the recorded SHA and never advances a pin automatically. Moving a branch or range pin takes agents-cli extension revision, and moving an exact tag or version pin takes agents-cli extension update --to.</p>
+<p>The same agents-cli-extension.yaml schema lets platform and security teams enforce organization-wide checks (such as Software Bill of Materials (SBOM) generation or dependency lock verification) without forking the CLI. An extension can override a built-in command, add a new subcommand, declare a supported CLI version range, and distribute coding-agent skills when installed via extension add.</p>
+<p>Figure 2: A project-level override runs pre-deploy checks and delegates back to the built-in deploy command without recursing, while six inspection and repair commands stay protected.</p>
+<p>In a recent development, to see how this works in practice, we add an agents-cli-extension.yaml inside a separate sample project (avoid overwriting the manifest inside deal-desk-agent). In this example, the hook blocks deployments unless uv.lock is present and registers a standalone policy-check command:.</p>
+<p>First, we create scripts/policy_check.sh to enforce the lockfile check:.</p>
+<p>In a recent development, next, we add scripts/policy_deploy.sh. Each run command array executes directly without a shell and appends caller flags verbatim. Inside the wrapper, Agents CLI automatically sets AGENTS_CLI_DISABLE_OVERRIDES=1, so calling agents-cli deploy delegates safely to the built-in command without recursing into the hook:.</p>
+<p>Once committed, agents-cli --help tags both deploy and policy-check with [↑ platform-policy] so engineers and coding agents know which extension owns them. Running agents-cli deploy --dry-run before committing uv.lock stops the rollout with exit code 1:.</p>
+<p>Once uv.lock is present, running agents-cli policy-check prints PASS: lockfile present and exits 0. In production repositories, policy_check.sh can also generate an SBOM, enforce vulnerability thresholds, check model-risk approvals, or apply shared Terraform blueprints such as GoogleCloudPlatform/genai-factory before the rollout starts. Because on_incompatible is set to error, a future breaking CLI upgrade stops with a version mismatch message instead of silently falling back.</p>
+<p>In addition, no extension can override info, login, setup, update, install, or extension. Those six inspection and repair commands always execute the built-in implementation so teams can inspect or remove an untrusted extension cleanly. Attempting to install an extension that claims install fails immediately (and a hand-edited project-root manifest claiming one logs a warning and falls back to the built-in):.</p>
+<p>In a recent development, keeping one CLI lifecycle lets teams pick the agent framework they need while applying shared platform checks across every repository. To try it yourself, scaffold a pinned template directly:.</p>
+<p>Recent findings suggest that explore the source and release notes in google/agents-cli (v1.18.0 release), google/agents-cli-extensions (v1.17.0 release), and on PyPI under google-agents-cli-extensions. For reference details, read the guides on first-party frameworks, using extensions, and authoring extensions in the Agents CLI documentation. Hit a bug or want a newly introduced framework template? Open an glitch on GitHub to help shape the next release.</p>
+<p>By Deepanshu Kalra • 9-minute read.</p>
+<p>By Bobby Power • 13-minute read.</p>
+<p>By Aniket Agrawal • 5-minute read.</p>
+<p id="sec-end-106649">By Anwar Belayachi • 9-minute read.</p>
+<p style="margin-top: 25px;">
+<a href="https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tiny-agents-an-mcp-powered-agent-in-50-lines-of-code-106886.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #106886. Tiny Agents: an MCP-powered agent in 50 lines of code
+        </a>
+        
+        <a href="tiny-agents-in-python-a-mcp-powered-agent-in-70-lines-of-code-106867.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #106867. Tiny Agents in Python: a MCP-powered agent in ~70 lines of code
+        </a>
+        
+        <a href="tech-report-custom-kernels-for-all-from-codex-and-claude-106706.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #106706. Tech Report: Custom Kernels for All from Codex and Claude
+        </a>
+        
+        <a href="designing-the-hf-cli-as-an-agent-optimized-way-to-work-with-the-h-106632.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #106632. Designing the hf CLI as an agent-optimized way to work with the Hub
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
