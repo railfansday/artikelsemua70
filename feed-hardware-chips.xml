@@ -4,8 +4,74 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 17:39:32 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:25:19 -0000</lastBuildDate>
     
+            <item>
+                <title>Extensions and limitations of the neural GPU</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-116183.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-116183.html</guid>
+                <description>The Neural GPU is a recent model that can learn algorithms such as multi-digit binary addition and binary multiplication in a way that generalizes to inputs of arbitrary length. We show that there are two simple ways of improving the performance of the Neural GPU: by carefully de...</description>
+            </item>
+            <item>
+                <title>Block-sparse GPU kernels</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/block-sparse-gpu-kernels-116131.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/block-sparse-gpu-kernels-116131.html</guid>
+                <description>In a recent development, we’re releasing highly-optimized GPU kernels for an underexplored class of neural network architectures: networks with block-sparse weights. Depending on the chosen sparsity, these kernels can run orders of magnitude faster than cuBLAS or cuSPARSE. We’ve ...</description>
+            </item>
+            <item>
+                <title>Introducing Triton: Open-source GPU programming for neural networks</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-triton-open-source-gpu-programming-for-neural-network-116024.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-triton-open-source-gpu-programming-for-neural-network-116024.html</guid>
+                <description>We’re releasing Triton 1.0, an open-source Python-like programming language which enables researchers with no CUDA experience to write highly efficient GPU code—most of the time on par with what an expert would be able to produce. Triton makes it possible to reach peak hardware p...</description>
+            </item>
+            <item>
+                <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/what-you-can-build-in-24-hours-with-small-language-models-on-a-le-115539.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/what-you-can-build-in-24-hours-with-small-language-models-on-a-le-115539.html</guid>
+                <description>Industry observers note that dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the ...</description>
+            </item>
+            <item>
+                <title>Tech Report: QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-qvac-transcribepsy2-more-accurate-multilingual-speech-115530.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-qvac-transcribepsy2-more-accurate-multilingual-speech-115530.html</guid>
+                <description>Sources indicate that today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on ever...</description>
+            </item>
+            <item>
+                <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-115489.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-115489.html</guid>
+                <description>If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabi...</description>
+            </item>
+            <item>
+                <title>Tech Report: Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-howard-lutnick-tells-senators-the-nvidia-scandal-is-e-115368.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-howard-lutnick-tells-senators-the-nvidia-scandal-is-e-115368.html</guid>
+                <description>Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning, and he followed a familiar playbook: deny, deflect, and distract. Lutnick, a former Wall Street executive, repeatedly laid the blame for the metastas...</description>
+            </item>
+            <item>
+                <title>Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-115297.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-115297.html</guid>
+                <description>United States Secretary of Commerce Howard Lutnick stood by Nvidia CEO Jensen Huang as he testified before the Senate Banking Committee on Thursday. Across three hours of questioning, Lutnick maintained that he knows of no way in which Huang put national security at risk. Accordi...</description>
+            </item>
+            <item>
+                <title>Breaking: Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-nvidias-jensen-huang-admits-to-more-affairs-as-legal-tro-115240.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-nvidias-jensen-huang-admits-to-more-affairs-as-legal-tro-115240.html</guid>
+                <description>Industry observers note that markets via Jupiter. Odds are not certainty. → Read original article...</description>
+            </item>
+            <item>
+                <title>Breaking: Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-unsealed-texts-show-alice-huangs-alleged-role-in-smuggli-115178.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-unsealed-texts-show-alice-huangs-alleged-role-in-smuggli-115178.html</guid>
+                <description>This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls. In a Department of Justice press release, officials alleged that text messages exposed a multib...</description>
+            </item>
+            <item>
+                <title>Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-cen-115174.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-cen-115174.html</guid>
+                <description>Recent findings suggest that markets via Jupiter. Odds are not certainty. → Read original article...</description>
+            </item>
             <item>
                 <title>How NVIDIA engineers and researchers build with Codex</title>
                 <link>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-114549.html</link>
@@ -17,72 +83,6 @@
                 <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-114166.html</link>
                 <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-114166.html</guid>
                 <description>According to recent reports, the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen ...</description>
-            </item>
-            <item>
-                <title>Latest Update: Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-unsealed-texts-show-alice-huangs-alleged-role-in-sm-114085.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-unsealed-texts-show-alice-huangs-alleged-role-in-sm-114085.html</guid>
-                <description>This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls. In a Department of Justice press release, officials alleged that text messages exposed a multib...</description>
-            </item>
-            <item>
-                <title>Extensions and limitations of the neural GPU</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-114005.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-114005.html</guid>
-                <description>Sources indicate that the Neural GPU is a recent model that can learn algorithms such as multi-digit binary addition and binary multiplication in a way that generalizes to inputs of arbitrary length. We show that there are two simple ways of improving the performance of the Neura...</description>
-            </item>
-            <item>
-                <title>Breaking: Block-sparse GPU kernels</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-block-sparse-gpu-kernels-113953.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-block-sparse-gpu-kernels-113953.html</guid>
-                <description>Sources indicate that we’re releasing highly-optimized GPU kernels for an underexplored class of neural network architectures: networks with block-sparse weights. Depending on the chosen sparsity, these kernels can run orders of magnitude faster than cuBLAS or cuSPARSE. We’ve use...</description>
-            </item>
-            <item>
-                <title>Introducing Triton: Open-source GPU programming for neural networks</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-triton-open-source-gpu-programming-for-neural-network-113846.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-triton-open-source-gpu-programming-for-neural-network-113846.html</guid>
-                <description>We’re releasing Triton 1.0, an open-source Python-like programming language which enables researchers with no CUDA experience to write highly efficient GPU code—most of the time on par with what an expert would be able to produce. Industry observers note that triton makes it poss...</description>
-            </item>
-            <item>
-                <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/what-you-can-build-in-24-hours-with-small-language-models-on-a-le-113361.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/what-you-can-build-in-24-hours-with-small-language-models-on-a-le-113361.html</guid>
-                <description>Recent findings suggest that dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the ...</description>
-            </item>
-            <item>
-                <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-113357.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-113357.html</guid>
-                <description>Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on every test set of the Open...</description>
-            </item>
-            <item>
-                <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-113333.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-113333.html</guid>
-                <description>If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabi...</description>
-            </item>
-            <item>
-                <title>Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fau-113173.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fau-113173.html</guid>
-                <description>Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning, and he followed a familiar playbook: deny, deflect, and distract. Lutnick, a former Wall Street executive, repeatedly laid the blame for the metastas...</description>
-            </item>
-            <item>
-                <title>Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-113120.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-113120.html</guid>
-                <description>It has been revealed that united States Secretary of Commerce Howard Lutnick stood by Nvidia CEO Jensen Huang as he testified before the Senate Banking Committee on Thursday. Across three hours of questioning, Lutnick maintained that he knows of no way in which Huang put national...</description>
-            </item>
-            <item>
-                <title>Breaking: Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-nvidias-jensen-huang-admits-to-more-affairs-as-legal-tro-113068.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-nvidias-jensen-huang-admits-to-more-affairs-as-legal-tro-113068.html</guid>
-                <description>According to recent reports, markets via Jupiter. Odds are not certainty. → Read original article...</description>
-            </item>
-            <item>
-                <title>Latest Update: Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-lutnick-expects-indictment-very-soon-for-alice-huan-113041.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-lutnick-expects-indictment-very-soon-for-alice-huan-113041.html</guid>
-                <description>Markets via Jupiter. Odds are not certainty. → Read original article...</description>
             </item>
 </channel>
 </rss>
