@@ -4,187 +4,187 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 05:27:07 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:45:53 -0000</lastBuildDate>
     
         <item>
-            <title>Efficient training of language models to fill in the middle</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/efficient-training-of-language-models-to-fill-in-the-middle-112925.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/efficient-training-of-language-models-to-fill-in-the-middle-112925.html</guid>
-            <description>In a recent development, we show that autoregressive language models can learn to infill text after we apply a straightforward transformation to the dataset, which simply moves a span of text from the middle of a document to its end. While this data augmentation has garnered much...</description>
+            <title>Latest Update: Introducing OpenAI</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-openai-114022.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-openai-114022.html</guid>
+            <description>In a recent development, openAI is a non-profit artificial intelligence research firm. Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole, unconstrained by a need to generate financial return. Since our research is free from ...</description>
         </item>
         <item>
-            <title>New and improved content moderation tooling</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/new-and-improved-content-moderation-tooling-112924.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/new-and-improved-content-moderation-tooling-112924.html</guid>
-            <description>Sources indicate that to help developers protect their applications against possible misuse, we are introducing the faster and more accurate Moderation endpoint⁠(opens in a new window). This endpoint provides OpenAI API developers with free access to GPT‑based⁠ classifiers that d...</description>
+            <title>Latest Update: Weight normalization: A simple reparameterization to accelerate training of deep neural networks</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-weight-normalization-a-simple-reparameterization-to-114021.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-weight-normalization-a-simple-reparameterization-to-114021.html</guid>
+            <description>Recent findings suggest that we present weight normalization: a reparameterization of the weight vectors in a neural network that decouples the length of those weight vectors from their direction. By reparameterizing the weights in this way we improve the conditioning of the opti...</description>
         </item>
         <item>
-            <title>Our approach to alignment research</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/our-approach-to-alignment-research-112923.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/our-approach-to-alignment-research-112923.html</guid>
-            <description>In a recent development, we are improving our AI systems’ ability to learn from human feedback and to assist humans at evaluating AI. Our goal is to build a sufficiently aligned AI system that can help us solve all other alignment problems. In a recent development, our alignment ...</description>
+            <title>Team++</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/team-114020.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/team-114020.html</guid>
+            <description>It has been revealed that we’ve had some fantastic people join over the past few months (and we’re still hiring). Welcome, everyone! Illustration: Justin Jay Wang × DALL·E. In a recent development, yura Burda. Yura⁠(opens in a upcoming window) finished a math PhD at the age of 24...</description>
         </item>
         <item>
-            <title>DALL·E: Introducing outpainting</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/dalle-introducing-outpainting-112922.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/dalle-introducing-outpainting-112922.html</guid>
-            <description>Extend creativity and tell a bigger story with DALL·E images of any size. Illustration: August Kamp × DALL·E, outpainted from Girl with a Pearl Earring by Johannes Vermeer. Today we’re introducing Outpainting, a newly introduced feature which helps owners extend their creativity ...</description>
+            <title>Welcome, Pieter and Shivon!</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/welcome-pieter-and-shivon-114019.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/welcome-pieter-and-shivon-114019.html</guid>
+            <description>Illustration: Justin Jay Wang × DALL·E. Recent findings suggest that pieter Abbeel. Pieter⁠(opens in a new window) is a professor at UC Berkeley specializing in making robots learn. He’s been giving us advice since before OpenAI was born, and now he’s taking a leave from Berkeley...</description>
         </item>
         <item>
-            <title>Introducing Whisper</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-whisper-112921.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-whisper-112921.html</guid>
-            <description>We’ve trained and are open-sourcing a neural net called Whisper that approaches human level robustness and accuracy on English speech recognition. For current audio and transcription capabilities:. Whisper is an automatic speech recognition (ASR) system trained on 680,000 hours o...</description>
+            <title>OpenAI Gym Beta</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/openai-gym-beta-114018.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-gym-beta-114018.html</guid>
+            <description>According to recent reports, we’re releasing the public beta of OpenAI Gym, a toolkit for developing and comparing reinforcement learning (RL) algorithms. It consists of a growing suite of environments (from simulated robots to Atari games), and a site for comparing and reproduci...</description>
         </item>
         <item>
-            <title>DALL·E now available without waitlist</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/dalle-now-available-without-waitlist-112920.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/dalle-now-available-without-waitlist-112920.html</guid>
-            <description>Illustration: Justin Jay Wang × DALL·E. Responsibly scaling a system as powerful and complex as DALL·E—while learning about all the creative ways it can be used and misused—has required an iterative deployment approach. Since we first previewed the DALL·E research to users in Apr...</description>
+            <title>Breaking: Adversarial training methods for semi-supervised text classification</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-adversarial-training-methods-for-semi-supervised-text-cl-114017.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-adversarial-training-methods-for-semi-supervised-text-cl-114017.html</guid>
+            <description>Sources indicate that adversarial training provides a means of regularizing supervised learning algorithms while virtual adversarial training is able to extend supervised learning algorithms to the semi-supervised setting. However, both methods require making small perturbations ...</description>
         </item>
         <item>
-            <title>Scaling laws for reward model overoptimization</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/scaling-laws-for-reward-model-overoptimization-112919.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/scaling-laws-for-reward-model-overoptimization-112919.html</guid>
-            <description>Recent findings suggest that in reinforcement learning from human feedback, it is common to optimize against a reward model trained to predict human preferences. Because the reward model is an imperfect proxy, optimizing its value too much can hinder ground truth performance, in ...</description>
+            <title>Industry News: Team revision</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-team-revision-114016.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-team-revision-114016.html</guid>
+            <description>We’d like to welcome the latest set of team members to OpenAI (and we’re still hiring!). Recent findings suggest that marcin Andrychowicz. Marcin⁠(opens in a new window) received 3 gold medals in the IOI⁠(opens in a new window), and has been a top participant in programming compe...</description>
         </item>
         <item>
-            <title>DALL·E API now available in public beta</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/dalle-api-now-available-in-public-beta-112918.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/dalle-api-now-available-in-public-beta-112918.html</guid>
-            <description>Starting today, developers can begin building apps with the DALL·E API. In a recent development, developers can now integrate DALL·E⁠ directly into their apps and products through our API. More than 3 million people are already using DALL·E to extend their creativity and speed up...</description>
+            <title>Generative models</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/generative-models-114015.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/generative-models-114015.html</guid>
+            <description>Illustration: Ludwig Pettersson. In a recent development, this post describes four projects that share a common theme of enhancing or using generative models, a branch of unsupervised learning techniques in machine learning. In addition to describing our work, this post will tell...</description>
         </item>
         <item>
-            <title>Breaking: Introducing ChatGPT</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-chatgpt-112917.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-introducing-chatgpt-112917.html</guid>
-            <description>Looking for more about ChatGPT:. It has been revealed that we’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject in...</description>
+            <title>Latest Update: OpenAI technical goals</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-openai-technical-goals-114014.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-openai-technical-goals-114014.html</guid>
+            <description>OpenAI’s mission is to build safe AI, and ensure AI’s benefits are as widely and evenly distributed as possible. We’re trying to build AI as part of a larger community, and we want to share our aims and capabilities along the way. We’re also working to solidify our organization’s...</description>
         </item>
         <item>
-            <title>Discovering the minutiae of backend systems</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/discovering-the-minutiae-of-backend-systems-112916.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/discovering-the-minutiae-of-backend-systems-112916.html</guid>
-            <description>In a recent development, I was fortunate to discover programming at a young age and used that as a gateway to explore other topics. In middle school, a friend introduced me to the particular flavor of the BASIC programming language included with Texas Instruments calculators (my ...</description>
+            <title>Concrete AI safety problems</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/concrete-ai-safety-problems-114013.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/concrete-ai-safety-problems-114013.html</guid>
+            <description>Recent findings suggest that we (along with researchers from Berkeley and Stanford) are co-authors on today’s paper led by Google Brain researchers, Concrete Problems in AI Safety⁠(opens in a new window). The paper explores many research problems around ensuring that modern machi...</description>
         </item>
         <item>
-            <title>New and improved embedding model</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/new-and-improved-embedding-model-112915.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/new-and-improved-embedding-model-112915.html</guid>
-            <description>The upcoming model, text-embedding-ada-002, replaces five separate models for text search, text similarity, and code search, and outperforms our previous most capable model, Davinci, at most tasks, while being priced 99.8% lower. Industry observers note that embeddings are numeri...</description>
+            <title>Special projects</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/special-projects-114012.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/special-projects-114012.html</guid>
+            <description>Impactful scientific work requires working on the right problems—problems which are not just interesting, but whose solutions matter. Impactful scientific work requires working on the right problems—problems which are not just interesting, but whose solutions matter. In this post...</description>
         </item>
         <item>
-            <title>Industry News: Point-E: A system for generating 3D point clouds from complex prompts</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-point-e-a-system-for-generating-3d-point-clouds-fro-112914.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-point-e-a-system-for-generating-3d-point-clouds-fro-112914.html</guid>
-            <description>While recent work on text-conditional 3D object generation has shown promising results, the state-of-the-art methods typically require multiple GPU-hours to produce a single sample. This is in stark contrast to state-of-the-art generative image models, which produce samples in a ...</description>
+            <title>Team update</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/team-update-114011.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/team-update-114011.html</guid>
+            <description>We’ve hired more great people to help us achieve our goals. Welcome, everyone! Sources indicate that we’ve hired⁠ more great people to help us achieve our goals⁠. Welcome, everyone! Dario Amodei. Dario⁠(opens in a new window) was one of the lead authors of Deep Speech 2⁠(opens in...</description>
         </item>
         <item>
-            <title>The power of continuous learning</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/the-power-of-continuous-learning-112913.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/the-power-of-continuous-learning-112913.html</guid>
-            <description>Lilian Weng works on Applied AI Research at OpenAI. Artificial general intelligence (AGI) should outperform humans at most economically valuable work. I’m looking forward to seeing AGI help human society in these ways:. Fully automate or significantly reduce human efforts on task...</description>
+            <title>Machine Learning Unconference</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/machine-learning-unconference-114010.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/machine-learning-unconference-114010.html</guid>
+            <description>The latest information about the Unconference is now available at the Unconference wiki, which will be periodically updated with more information for attendees. The latest information about the Unconference is now available at the Unconference wiki⁠(opens in a fresh window), whic...</description>
         </item>
         <item>
-            <title>Creating next-gen characters</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/creating-next-gen-characters-112912.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/creating-next-gen-characters-112912.html</guid>
-            <description>Using GPT-3 to create the next generation of AI-powered characters. Using GPT-3 to create the next generation of AI-powered characters. → Read original article...</description>
+            <title>Latest Update: Infrastructure for deep learning</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-infrastructure-for-deep-learning-114009.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-infrastructure-for-deep-learning-114009.html</guid>
+            <description>Illustration: Ludwig Pettersson. Recent findings suggest that deep learning is an empirical science, and the quality of a group’s infrastructure is a multiplier on progress. Fortunately, today’s open-source ecosystem makes it possible for anyone to build great deep learning infra...</description>
         </item>
         <item>
-            <title>Fine-tuning GPT-3 to scale video creation</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/fine-tuning-gpt-3-to-scale-video-creation-112911.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/fine-tuning-gpt-3-to-scale-video-creation-112911.html</guid>
-            <description>According to recent reports, waymark was perfecting their easy-to-use video creation platform. GPT‑3 helped them consistently produce stronger, more relevant scripts. Recent findings suggest that since launching in 2017, Waymark has established itself as the leading platform to c...</description>
+            <title>Latest Update: Transfer from simulation to real world through learning deep inverse dynamics model</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-transfer-from-simulation-to-real-world-through-lear-114008.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-transfer-from-simulation-to-real-world-through-lear-114008.html</guid>
+            <description>Developing control policies in simulation is often more practical and safer than directly running experiments in the real world. This applies to policies obtained from planning and optimization, and even more so to policies obtained from reinforcement learning, which is often ver...</description>
         </item>
         <item>
-            <title>Delivering nuanced insights from customer feedback</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/delivering-nuanced-insights-from-customer-feedback-112910.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/delivering-nuanced-insights-from-customer-feedback-112910.html</guid>
-            <description>Using GPT‑3 to deliver fast, nuanced insights from customer feedback. Yabble equips its owners with vital customer insights to inform their business strategy. With OpenAI’s GPT‑3, they can deliver richer results more promptly. Any smart business decision is grounded in actionable...</description>
+            <title>Report from the self-organizing conference</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/report-from-the-self-organizing-conference-114007.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/report-from-the-self-organizing-conference-114007.html</guid>
+            <description>Last week we hosted over a hundred and fifty AI practitioners in our offices for our first self-organizing conference on machine learning. According to recent reports, our first group learning experiment! Last week we hosted over a hundred and fifty AI practitioners in our office...</description>
         </item>
         <item>
-            <title>Tech Report: Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-forecasting-potential-misuses-of-language-models-for--112909.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-forecasting-potential-misuses-of-language-models-for--112909.html</guid>
-            <description>Recent findings suggest that openAI researchers collaborated with Georgetown University’s Center for Security and Emerging Technology and the Stanford Internet Observatory to investigate how large language models might be misused for disinformation purposes. The collaboration inc...</description>
+            <title>Semi-supervised knowledge transfer for deep learning from private training data</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/semi-supervised-knowledge-transfer-for-deep-learning-from-private-114006.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/semi-supervised-knowledge-transfer-for-deep-learning-from-private-114006.html</guid>
+            <description>Some machine learning applications involve training data that is sensitive, such as the medical histories of patients in a clinical trial. A model may inadvertently and implicitly store some of its training data; careful analysis of the model may therefore reveal sensitive inform...</description>
         </item>
         <item>
-            <title>Breaking: OpenAI and Microsoft extend partnership</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-openai-and-microsoft-extend-partnership-112908.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-openai-and-microsoft-extend-partnership-112908.html</guid>
-            <description>We’re happy to announce that OpenAI and Microsoft are extending our partnership. This multi-year, multi-billion dollar investment from Microsoft follows their previous investments in 2019 and 2021, and will allow us to continue our independent research and develop AI that is incr...</description>
+            <title>Extensions and limitations of the neural GPU</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-114005.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-114005.html</guid>
+            <description>Sources indicate that the Neural GPU is a recent model that can learn algorithms such as multi-digit binary addition and binary multiplication in a way that generalizes to inputs of arbitrary length. We show that there are two simple ways of improving the performance of the Neura...</description>
         </item>
         <item>
-            <title>New AI classifier for indicating AI-written text</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/new-ai-classifier-for-indicating-ai-written-text-112907.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/new-ai-classifier-for-indicating-ai-written-text-112907.html</guid>
-            <description>According to recent reports, as of July 20, 2023, the AI classifier is no longer available due to its low rate of accuracy. We are working to incorporate feedback and are currently researching more effective provenance techniques for text, and have made a commitment to develop an...</description>
+            <title>Variational lossy autoencoder</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/variational-lossy-autoencoder-114004.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/variational-lossy-autoencoder-114004.html</guid>
+            <description>Representation learning seeks to expose certain aspects of observed data in a learned representation that’s amenable to downstream tasks like classification. For instance, a good representation for 2D images might be one that describes only global structure and discards informati...</description>
         </item>
         <item>
-            <title>Introducing ChatGPT Plus</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-chatgpt-plus-112906.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-chatgpt-plus-112906.html</guid>
-            <description>We’re launching a pilot subscription strategy for ChatGPT, a conversational AI that can chat with you, answer follow-up questions, and challenge incorrect assumptions. For current aims and features, see:. General access to ChatGPT, even during peak times. Priority access to upcom...</description>
+            <title>Breaking: RL²: Fast reinforcement learning via slow reinforcement learning</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-rl-fast-reinforcement-learning-via-slow-reinforcement-le-114003.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-rl-fast-reinforcement-learning-via-slow-reinforcement-le-114003.html</guid>
+            <description>Deep reinforcement learning (deep RL) has been successful in learning sophisticated behaviors automatically; however, the learning process requires a huge number of trials. In contrast, animals can learn upcoming tasks in just a few trials, benefiting from their prior knowledge a...</description>
         </item>
         <item>
-            <title>Latest Update: How should AI systems behave, and who should decide?</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-how-should-ai-systems-behave-and-who-should-decide-112905.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-how-should-ai-systems-behave-and-who-should-decide-112905.html</guid>
-            <description>We’re clarifying how ChatGPT’s behavior is shaped and our prepares for improving that behavior, allowing more user customization, and getting more public input into our decision-making in these areas. According to recent reports, openAI’s mission⁠ is to ensure that artificial gen...</description>
+            <title>A connection between generative adversarial networks, inverse reinforcement learning, and energy-based models</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/a-connection-between-generative-adversarial-networks-inverse-rein-114002.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/a-connection-between-generative-adversarial-networks-inverse-rein-114002.html</guid>
+            <description>It has been revealed that generative adversarial networks (GANs) are a recently proposed class of generative models in which a generator is trained to optimize a cost function that is being simultaneously learned by a discriminator. While the idea of learning cost functions is re...</description>
         </item>
         <item>
-            <title>Breaking: Planning for AGI and beyond</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-planning-for-agi-and-beyond-112904.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-planning-for-agi-and-beyond-112904.html</guid>
-            <description>Our mission is to ensure that artificial general intelligence—AI systems that are generally smarter than humans—benefits all of humanity. Illustration: Justin Jay Wang × DALL·E. Updated October 28, 2025: This post contains outdated information about our structure. Please refer to...</description>
+            <title>On the quantitative analysis of decoder-based generative models</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/on-the-quantitative-analysis-of-decoder-based-generative-models-114001.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/on-the-quantitative-analysis-of-decoder-based-generative-models-114001.html</guid>
+            <description>The past several years have seen remarkable progress in generative models which produce convincing samples of images and other modalities. A shared component of many powerful generative models is a decoder network, a parametric deep neural net that defines a generative distributi...</description>
         </item>
         <item>
-            <title>GPT-4</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/gpt-4-112903.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/gpt-4-112903.html</guid>
-            <description>Learn about OpenAI’s latest model:. Following the research path from GPT, GPT‑2, and GPT‑3, our deep learning approach leverages more data and more computation to create increasingly sophisticated and capable language models. We spent 6 months making GPT‑4 safer and more aligned....</description>
+            <title>Tech Report: #Exploration: A study of count-based exploration for deep reinforcement learning</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-exploration-a-study-of-count-based-exploration-for-de-114000.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-exploration-a-study-of-count-based-exploration-for-de-114000.html</guid>
+            <description>Count-based exploration algorithms are known to perform near-optimally when used in conjunction with tabular reinforcement learning (RL) methods for solving small discrete Markov decision processes (MDPs). It is generally thought that count-based methods cannot be applied in high...</description>
         </item>
         <item>
-            <title>Transforming visual accessibility</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/transforming-visual-accessibility-112902.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/transforming-visual-accessibility-112902.html</guid>
-            <description>Be My Eyes uses GPT‑4 to transform visual accessibility. Recent findings suggest that since 2012, Be My Eyes has been creating technology for the community of over 250 million people who are blind or have low vision. The Danish startup connects people who are blind or have low vi...</description>
+            <title>OpenAI and Microsoft</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/openai-and-microsoft-113999.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/openai-and-microsoft-113999.html</guid>
+            <description>We’re working with Microsoft to start running most of our large-scale experiments on Azure. We’re working with Microsoft to start running most of our large-scale experiments on Azure. This will make Azure the primary cloud platform that OpenAI is using for deep learning and AI, a...</description>
         </item>
         <item>
-            <title>Preserving languages for the future</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/preserving-languages-for-the-future-112901.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/preserving-languages-for-the-future-112901.html</guid>
-            <description>Iceland, an island nation in the middle of the North Atlantic, has a vibrant technology industry and booming tourism. Yet while most of its roughly 370,000 citizens speak English or another second language, its integration with the United States and Europe has put the country’s n...</description>
+            <title>Tech Report: Universe</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-universe-113998.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-universe-113998.html</guid>
+            <description>We’re releasing Universe, a software platform for measuring and training an AI’s general intelligence across the world’s supply of games, websites and other applications. Universe allows an AI agent⁠(opens in a new window) to use a computer like a human does: by looking at screen...</description>
         </item>
         <item>
-            <title>Breaking: Stripe</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-stripe-112900.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-stripe-112900.html</guid>
-            <description>Stripe uses GPT‑4 to improve developer support, understand user businesses faster, and strengthen fraud detection across its platform and community workflows. Employees mobilized to prototype GPT-4-powered features. GPT-4 outperformed human reviewers in business classification ta...</description>
+            <title>Tech Report: Faulty reward functions in the wild</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-faulty-reward-functions-in-the-wild-113997.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-faulty-reward-functions-in-the-wild-113997.html</guid>
+            <description>In a recent development, reinforcement learning algorithms can break in surprising, counterintuitive ways. In this post we’ll explore one failure mode, which is where you misspecify your reward function. According to recent reports, at OpenAI, we’ve recently started using Univers...</description>
         </item>
         <item>
-            <title>Breaking: Powering virtual education for the classroom</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-powering-virtual-education-for-the-classroom-112899.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-powering-virtual-education-for-the-classroom-112899.html</guid>
-            <description>Khan Academy explores the potential for GPT‑4 in a limited pilot program. Khan Academy is a nonprofit with a mission to provide a free, world-class education for anyone, anywhere. The organization offers thousands of lessons in math, science and the humanities for students of all...</description>
+            <title>PixelCNN++: Improving the PixelCNN with discretized logistic mixture likelihood and other modifications</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/pixelcnn-improving-the-pixelcnn-with-discretized-logistic-mixture-113996.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/pixelcnn-improving-the-pixelcnn-with-discretized-logistic-mixture-113996.html</guid>
+            <description>It has been revealed that pixelCNNs are a recently proposed class of powerful generative models with tractable likelihood. Here we discuss our implementation of PixelCNNs which we make available at this https URL⁠(opens in a new window). Our implementation contains a number of mo...</description>
         </item>
         <item>
-            <title>Filling crucial language learning gaps</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/filling-crucial-language-learning-gaps-112898.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/filling-crucial-language-learning-gaps-112898.html</guid>
-            <description>GPT‑4 deepens the conversation on Duolingo. Over 50 million learners rely on Duolingo every month to teach them a second language. With a simple user interface and fun-but-competitive leaderboards, Duolingo supports 40 languages across 100+ courses. Learners advance from simple v...</description>
+            <title>Team enhancement</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/team-enhancement-113995.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/team-enhancement-113995.html</guid>
+            <description>Recent findings suggest that the OpenAI team is now 45 people. Together, we’re pushing the frontier of AI capabilities—whether by validating novel ideas, creating fresh software systems, or deploying machine learning on robots. It has been revealed that the OpenAI team is now 45 ...</description>
         </item>
         <item>
-            <title>GPT-4</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/gpt-4-112897.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/gpt-4-112897.html</guid>
-            <description>Industry observers note that we’ve created GPT‑4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT‑4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exh...</description>
+            <title>Adversarial attacks on neural network policies</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/adversarial-attacks-on-neural-network-policies-113994.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/adversarial-attacks-on-neural-network-policies-113994.html</guid>
+            <description>Industry observers note that machine learning classifiers are known to be vulnerable to inputs maliciously constructed by adversaries to force misclassification. Such adversarial examples have been extensively studied in the context of computer vision applications. In this work, ...</description>
         </item>
         <item>
-            <title>GPTs are GPTs: An early look at the labor market impact potential of large language models</title>
-            <link>https://railfansday.github.io/artikelsemua70/artikel/gpts-are-gpts-an-early-look-at-the-labor-market-impact-potential--112896.html</link>
-            <guid>https://railfansday.github.io/artikelsemua70/artikel/gpts-are-gpts-an-early-look-at-the-labor-market-impact-potential--112896.html</guid>
-            <description>Sources indicate that we investigate the potential implications of Generative Pre-trained Transformer (GPT) models and related technologies on the U.S. labor market. Using a latest rubric, we assess occupations based on their correspondence with GPT capabilities, incorporating bo...</description>
+            <title>Attacking machine learning with adversarial examples</title>
+            <link>https://railfansday.github.io/artikelsemua70/artikel/attacking-machine-learning-with-adversarial-examples-113993.html</link>
+            <guid>https://railfansday.github.io/artikelsemua70/artikel/attacking-machine-learning-with-adversarial-examples-113993.html</guid>
+            <description>In a recent development, adversarial examples are inputs to machine learning models that an attacker has intentionally designed to cause the model to make a mistake; they’re like optical illusions for machines. In this post we’ll show how adversarial examples work across differen...</description>
         </item>
 </channel>
 </rss>
