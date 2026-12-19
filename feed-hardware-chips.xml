@@ -4,8 +4,26 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 12:45:53 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:39:32 -0000</lastBuildDate>
     
+            <item>
+                <title>How NVIDIA engineers and researchers build with Codex</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-114549.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-114549.html</guid>
+                <description>Teams use Codex with GPT‑5.5 to ship production systems and turn research ideas into runnable experiments. Speed improvement in end-to-end research workflows. According to recent reports, at NVIDIA, engineers are using Codex as their default tool for complex engineering work, and...</description>
+            </item>
+            <item>
+                <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-114166.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-114166.html</guid>
+                <description>According to recent reports, the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen ...</description>
+            </item>
+            <item>
+                <title>Latest Update: Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-unsealed-texts-show-alice-huangs-alleged-role-in-sm-114085.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-unsealed-texts-show-alice-huangs-alleged-role-in-sm-114085.html</guid>
+                <description>This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls. In a Department of Justice press release, officials alleged that text messages exposed a multib...</description>
+            </item>
             <item>
                 <title>Extensions and limitations of the neural GPU</title>
                 <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-114005.html</link>
@@ -65,24 +83,6 @@
                 <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-lutnick-expects-indictment-very-soon-for-alice-huan-113041.html</link>
                 <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-lutnick-expects-indictment-very-soon-for-alice-huan-113041.html</guid>
                 <description>Markets via Jupiter. Odds are not certainty. → Read original article...</description>
-            </item>
-            <item>
-                <title>Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-112977.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-112977.html</guid>
-                <description>This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls. In a Department of Justice press release, officials alleged that text messages exposed a multib...</description>
-            </item>
-            <item>
-                <title>How NVIDIA engineers and researchers build with Codex</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-112360.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-112360.html</guid>
-                <description>Teams use Codex with GPT‑5.5 to ship production systems and turn research ideas into runnable experiments. Speed improvement in end-to-end research workflows. At NVIDIA, engineers are using Codex as their default tool for complex engineering work, and to run end-to-end machine le...</description>
-            </item>
-            <item>
-                <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-111940.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-111940.html</guid>
-                <description>In a recent development, the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and ...</description>
             </item>
 </channel>
 </rss>
