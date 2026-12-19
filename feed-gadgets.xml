@@ -4,101 +4,97 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:14:03 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:27:07 -0000</lastBuildDate>
     
             <item>
-                <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-111077.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-we-used-codex-to-ship-sora-for-android-in-28-days-111077.html</guid>
-                <description>By Patrick Hum and RJ Marsan, Members of the Technical Staff. As of April 26, 2026, the Sora product is no longer available. In November, we introduced the Sora Android app to the world, giving anyone with an Android device the ability to turn a short prompt into a vivid video. O...</description>
+                <title>Apple is getting this wrong</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-112228.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-is-getting-this-wrong-112228.html</guid>
+                <description>It has been revealed that apple is one of the greatest companies of all time, and built a reputation for obsessing over the smallest details. This careless, aggressive and oddly personal lawsuit sadly doesn’t live up to that reputation. Apple had claimed that they contacted OpenA...</description>
             </item>
             <item>
-                <title>Label-Efficient Driver Behavior Assessment through Self-Supervised Multiscale Learning from Smartphone Inertial Signals</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/label-efficient-driver-behavior-assessment-through-self-supervise-110824.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/label-efficient-driver-behavior-assessment-through-self-supervise-110824.html</guid>
-                <description>It has been revealed that arXiv:2612.28500v1 Announce Type: cross 
-Abstract: Expert assessment of driving behavior requires contextual review, whereas smartphone inertial signals can be collected without trip-level ratings. We propose a two-stage framework for learning from this ...</description>
+                <title>Tech Report: Apple and Micron announce $8.5 billion deal for American-made memory</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-apple-and-micron-announce-85-billion-deal-for-america-111843.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-apple-and-micron-announce-85-billion-deal-for-america-111843.html</guid>
+                <description>Micron and Apple have unveiled an expansion of their existing partnership to bring domestically produced LPDDR5X memory to Apple’s cellular modems, with production expected to begin in 2028. The agreement will see Micron commit more than $1 billion to the expansion of an existing...</description>
             </item>
             <item>
-                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-110517.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-110517.html</guid>
-                <description>Last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but weren't always sure how to get...</description>
+                <title>Latest Update: Will Bluetooth 7.0 come to iPhone, Pixel, or Galaxy phones first? I dug into the clues to find out</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-will-bluetooth-70-come-to-iphone-pixel-or-galaxy-ph-111809.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-will-bluetooth-70-come-to-iphone-pixel-or-galaxy-ph-111809.html</guid>
+                <description>According to recent reports, the Bluetooth Special Interest Group (SIG) finalized and adopted the Bluetooth Core 7.0 specification just over a month ago. The new specification’s standout feature, High Data Throughput, promises to increase Bluetooth transmission speeds nearly four...</description>
             </item>
             <item>
-                <title>Latest Update: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-anyspeechrecognizer-and-anydecisionmode-110496.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-introducing-anyspeechrecognizer-and-anydecisionmode-110496.html</guid>
-                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they remarked (speech recognition). Then, you want to decide where t...</description>
-            </item>
-            <item>
-                <title>Industry News: Apple and Micron announce $8.5 billion deal for American-made memory</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apple-and-micron-announce-85-billion-deal-for-ameri-110279.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-apple-and-micron-announce-85-billion-deal-for-ameri-110279.html</guid>
-                <description>Micron and Apple have confirmed an expansion of their existing partnership to bring domestically produced LPDDR5X memory to Apple’s cellular modems, with production expected to begin in 2028. The agreement will see Micron commit more than $1 billion to the expansion of an existin...</description>
-            </item>
-            <item>
-                <title>Will Bluetooth 7.0 come to iPhone, Pixel, or Galaxy phones first? I dug into the clues to find out</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/will-bluetooth-70-come-to-iphone-pixel-or-galaxy-phones-first-i-d-110248.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/will-bluetooth-70-come-to-iphone-pixel-or-galaxy-phones-first-i-d-110248.html</guid>
-                <description>According to recent reports, the Bluetooth Special Interest Group (SIG) finalized and adopted the Bluetooth Core 7.0 specification just over a month ago. The latest specification’s standout feature, High Data Throughput, promises to increase Bluetooth transmission speeds nearly f...</description>
-            </item>
-            <item>
-                <title>Standard Intelligence: Training General Intelligence in Pixel Space</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-110197.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/standard-intelligence-training-general-intelligence-in-pixel-spac-110197.html</guid>
+                <title>Breaking: Standard Intelligence: Training General Intelligence in Pixel Space</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-standard-intelligence-training-general-intelligence-in-p-111757.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-standard-intelligence-training-general-intelligence-in-p-111757.html</guid>
                 <description>The future of useful agents may begin not with text, but with pixels. The future of useful agents may begin not with text, but with pixels. Could pixels hold the keys to training useful agents? Recent findings suggest that the race to scale language models â and the agent ecosy...</description>
             </item>
             <item>
                 <title>Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/dell-xps-13-vs-macbook-air-more-similar-than-you-might-think-110167.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/dell-xps-13-vs-macbook-air-more-similar-than-you-might-think-110167.html</guid>
-                <description>When the revamped Dell XPS 13 came out, it was seen primarily as a competitor to the MacBook Neo. Both laptops look and feel premium, yet they’re positioned at a low starting price of $700 to reach a different tier of laptop buyers. After comparing the two side by side, I was sur...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/dell-xps-13-vs-macbook-air-more-similar-than-you-might-think-111750.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/dell-xps-13-vs-macbook-air-more-similar-than-you-might-think-111750.html</guid>
+                <description>According to recent reports, when the revamped Dell XPS 13 came out, it was seen primarily as a competitor to the MacBook Neo. Both laptops look and feel premium, yet they’re positioned at a low starting price of $700 to reach a different tier of laptop buyers. After comparing th...</description>
             </item>
             <item>
                 <title>Industry News: The Best Internet and Cell Phone Bundles (2026)</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-the-best-internet-and-cell-phone-bundles-2026-110137.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-the-best-internet-and-cell-phone-bundles-2026-110137.html</guid>
-                <description>Like many people, I right now pay separate bills for my cell phone and home internet. This isn’t for any particular reason, mind you—when I first enrolled in my prepares, my internet provider didn't offer cell phone service, and vice versa. Bundles weren’t even an option. Now, ma...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-the-best-internet-and-cell-phone-bundles-2026-111704.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-the-best-internet-and-cell-phone-bundles-2026-111704.html</guid>
+                <description>Industry observers note that like many people, I right now pay separate bills for my cell phone and home internet. This isn’t for any particular reason, mind you—when I first enrolled in my intends, my internet provider didn't offer cell phone service, and vice versa. Bundles wer...</description>
             </item>
             <item>
-                <title>Lovable now lets you vibe-code native iOS and Android apps</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/lovable-now-lets-you-vibe-code-native-ios-and-android-apps-110120.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/lovable-now-lets-you-vibe-code-native-ios-and-android-apps-110120.html</guid>
-                <description>Sources indicate that lovable, the no-code AI builder, announced on Thursday that it now lets users to build and launch native iOS and Android apps, not just web applications. The new offering, which is being made available across all of Lovable’s subscription aims, will allow us...</description>
+                <title>Verizon Is Offering Bundles on Our Favorite Android Phones</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/verizon-is-offering-bundles-on-our-favorite-android-phones-111695.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/verizon-is-offering-bundles-on-our-favorite-android-phones-111695.html</guid>
+                <description>Verizon is offering a limited-time deal that you might want to consider if you’re thinking about switching carriers or you want to get the most out of your phone proposal. Right now, with your Android phone purchase and a qualifying Verizon Simplicity Plan, you’ll get two devices...</description>
             </item>
             <item>
                 <title>Import your old S Note and Memo files to Samsung Notes while you still can – here’s how</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/import-your-old-s-note-and-memo-files-to-samsung-notes-while-you--110071.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/import-your-old-s-note-and-memo-files-to-samsung-notes-while-you--110071.html</guid>
-                <description>Industry observers note that if you’ve got old notes made with Samsung’s S Note, Memo, or Scrapbook app, you’ll want to make some moves — and soon. Samsung Notes has begun notifying consumers that it will no longer support importing data from the mentioned legacy apps after July ...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/import-your-old-s-note-and-memo-files-to-samsung-notes-while-you--111625.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/import-your-old-s-note-and-memo-files-to-samsung-notes-while-you--111625.html</guid>
+                <description>Sources indicate that if you’ve got old notes made with Samsung’s S Note, Memo, or Scrapbook app, you’ll want to make some moves — and soon. Samsung Notes has begun notifying people that it will no longer support importing data from the mentioned legacy apps after July 2027, as f...</description>
             </item>
             <item>
                 <title>Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-just-delayed-siri-recap-and-live-rewind-release-to-address--110070.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-just-delayed-siri-recap-and-live-rewind-release-to-address--110070.html</guid>
-                <description>Apple has delayed its two most controversial Audio Intelligence features. Live Rewind and Siri Recap, two AI-powered features on the Apple Watch Series 12 and Apple Watch Ultra 4, were originally supposed to arrive on the smartwatches in late 2026, but Apple just postponed their ...</description>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/apple-just-delayed-siri-recap-and-live-rewind-release-to-address--111623.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/apple-just-delayed-siri-recap-and-live-rewind-release-to-address--111623.html</guid>
+                <description>It has been revealed that apple has delayed its two most controversial Audio Intelligence features. Live Rewind and Siri Recap, two AI-powered features on the Apple Watch Series 12 and Apple Watch Ultra 4, were originally supposed to arrive on the smartwatches in late 2026, but A...</description>
             </item>
             <item>
-                <title>Industry News: Verizon just added iPhone Handoff support – here’s how to use it</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-verizon-just-added-iphone-handoff-support-heres-how-110066.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-verizon-just-added-iphone-handoff-support-heres-how-110066.html</guid>
+                <title>Latest Update: Verizon just added iPhone Handoff support – here’s how to use it</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-verizon-just-added-iphone-handoff-support-heres-how-111618.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-verizon-just-added-iphone-handoff-support-heres-how-111618.html</guid>
                 <description>On Tuesday, Verizon added support for iPhone Handoff, which lets you use the same phone number on two different iPhones (though not at the same time). With Handoff, your phone number automatically moves to whichever phone you pick up and want to use. Apple first introduced iPhone...</description>
             </item>
             <item>
-                <title>Tech Report: Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-your-android-phone-and-old-earbuds-could-get-a-big-bl-110052.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-your-android-phone-and-old-earbuds-could-get-a-big-bl-110052.html</guid>
+                <title>The MacBook Neo just went on sale again – grab this deal now for holiday delivery</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/the-macbook-neo-just-went-on-sale-again-grab-this-deal-now-for-ho-111590.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-macbook-neo-just-went-on-sale-again-grab-this-deal-now-for-ho-111590.html</guid>
+                <description>The MacBook Neo is one of our favorite laptops of 2026, and it’s now on sale. Whether you need a new machine for yourself or as a gift, you can pick up the MacBook Neo for $719 at Amazon for a limited time. This deal represents a modest 10% discount, but it’s one of the best pric...</description>
+            </item>
+            <item>
+                <title>Tech Report: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-from-apple-shares-to-treasuries-coinbase-adds-blackro-111577.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-from-apple-shares-to-treasuries-coinbase-adds-blackro-111577.html</guid>
+                <description>Recent findings suggest that markets via Jupiter. Odds are not certainty. → Read original article...</description>
+            </item>
+            <item>
+                <title>Industry News: Your Android phone and old earbuds could get a major Bluetooth audio upgrade in 2027</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-your-android-phone-and-old-earbuds-could-get-a-majo-111574.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-your-android-phone-and-old-earbuds-could-get-a-majo-111574.html</guid>
                 <description>The Android 18 beta went live earlier this month, with biweekly builds scheduled to let developers and early adopters see what’s ahead. In a deep dive into Android 18 Beta 1, Android Authority found an interesting Bluetooth audio upgrade: SBC Dual Channel mode. Also: Android Auto...</description>
             </item>
             <item>
-                <title>I tested AAWireless’ newly introduced Android Auto adapters, and my old one’s in the rearview mirror</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/i-tested-aawireless-newly-introduced-android-auto-adapters-and-my-110051.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/i-tested-aawireless-newly-introduced-android-auto-adapters-and-my-110051.html</guid>
-                <description>According to recent reports, the AAWireless Nano and Nexus are small but mighty Android Auto and CarPlay adapters. Just make sure you buy the right one. → Read original article...</description>
+                <title>Here are the Apple products reportedly coming in 2027</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/here-are-the-apple-products-reportedly-coming-in-2027-111557.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/here-are-the-apple-products-reportedly-coming-in-2027-111557.html</guid>
+                <description>Newly introduced budget-friendly iPhones and MacBook Neos could kick off the new year, but the biggest products may be new Apple Glasses and the iPhone 20. Bridget Carey runs down the hottest rumors on what’s expected to land in 2027. Read more about Apple’s rumored 2027 lineup, ...</description>
+            </item>
+            <item>
+                <title>The fastest way to delete Android apps you don’t need – and why you must</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/the-fastest-way-to-delete-android-apps-you-dont-need-and-why-you--111553.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/the-fastest-way-to-delete-android-apps-you-dont-need-and-why-you--111553.html</guid>
+                <description>Have you ever opened your Android App Drawer to find more apps than you remember having? Some of those apps you probably haven’t used in months (if ever), and they’ve just been sitting there collecting dust and doing nothing. Or have they? Also: Slow Android phone? How to speed i...</description>
             </item>
 </channel>
 </rss>

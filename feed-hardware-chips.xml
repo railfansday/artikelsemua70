@@ -4,8 +4,74 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua70/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:14:03 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:27:07 -0000</lastBuildDate>
     
+            <item>
+                <title>How NVIDIA engineers and researchers build with Codex</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-112360.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/how-nvidia-engineers-and-researchers-build-with-codex-112360.html</guid>
+                <description>Teams use Codex with GPT‑5.5 to ship production systems and turn research ideas into runnable experiments. Speed improvement in end-to-end research workflows. At NVIDIA, engineers are using Codex as their default tool for complex engineering work, and to run end-to-end machine le...</description>
+            </item>
+            <item>
+                <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-111940.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-111940.html</guid>
+                <description>In a recent development, the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and ...</description>
+            </item>
+            <item>
+                <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/what-you-can-build-in-24-hours-with-small-language-models-on-a-le-111915.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/what-you-can-build-in-24-hours-with-small-language-models-on-a-le-111915.html</guid>
+                <description>Recent findings suggest that dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the ...</description>
+            </item>
+            <item>
+                <title>Tech Report: QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/tech-report-qvac-transcribepsy2-more-accurate-multilingual-speech-111907.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/tech-report-qvac-transcribepsy2-more-accurate-multilingual-speech-111907.html</guid>
+                <description>In a recent development, today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on e...</description>
+            </item>
+            <item>
+                <title>Latest Update: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-arabic-asr-with-nvidia-nemotron-35-transcribe-why-t-111870.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-arabic-asr-with-nvidia-nemotron-35-transcribe-why-t-111870.html</guid>
+                <description>If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? According to recent reports, for Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) w...</description>
+            </item>
+            <item>
+                <title>Best Laptop Deals (2026): 5 Winners I’ve Tested Myself</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/best-laptop-deals-2026-5-winners-ive-tested-myself-111800.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/best-laptop-deals-2026-5-winners-ive-tested-myself-111800.html</guid>
+                <description>Laptops have gotten very expensive lately. That's true of a lot of tech right now, but with memory prices where they're at, computers have been particularly affected. That's why monitoring deals has never been more key if you're shopping for a fresh laptop. Let me do the hard wor...</description>
+            </item>
+            <item>
+                <title>Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fau-111724.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fau-111724.html</guid>
+                <description>Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning, and he followed a familiar playbook: deny, deflect, and distract. Lutnick, a former Wall Street executive, repeatedly laid the blame for the metastas...</description>
+            </item>
+            <item>
+                <title>Breaking: Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-111679.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-111679.html</guid>
+                <description>United States Secretary of Commerce Howard Lutnick stood by Nvidia CEO Jensen Huang as he testified before the Senate Banking Committee on Thursday. Across three hours of questioning, Lutnick maintained that he knows of no way in which Huang put national security at risk. “You re...</description>
+            </item>
+            <item>
+                <title>Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/nvidias-jensen-huang-admits-to-more-affairs-as-legal-troubles-mou-111570.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/nvidias-jensen-huang-admits-to-more-affairs-as-legal-troubles-mou-111570.html</guid>
+                <description>Recent findings suggest that markets via Jupiter. Odds are not certainty. → Read original article...</description>
+            </item>
+            <item>
+                <title>Breaking: Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-unsealed-texts-show-alice-huangs-alleged-role-in-smuggli-111568.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-unsealed-texts-show-alice-huangs-alleged-role-in-smuggli-111568.html</guid>
+                <description>This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls. In a Department of Justice press release, officials alleged that text messages exposed a multib...</description>
+            </item>
+            <item>
+                <title>Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal</title>
+                <link>https://railfansday.github.io/artikelsemua70/artikel/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-cen-111526.html</link>
+                <guid>https://railfansday.github.io/artikelsemua70/artikel/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-cen-111526.html</guid>
+                <description>Markets via Jupiter. Odds are not certainty. → Read original article...</description>
+            </item>
             <item>
                 <title>Extensions and limitations of the neural GPU</title>
                 <link>https://railfansday.github.io/artikelsemua70/artikel/extensions-and-limitations-of-the-neural-gpu-111470.html</link>
@@ -30,74 +96,6 @@
                 <guid>https://railfansday.github.io/artikelsemua70/artikel/bilge-9b-on-a-single-laptop-a-local-evaluation-of-a-turkish-base--110865.html</guid>
                 <description>Recent findings suggest that arXiv:2612.28947v1 Announce Type: cross 
 Abstract: Bilge-9B-Base is an open-weight Turkish base model that T"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol behind the benchmark scores on its model card. W...</description>
-            </item>
-            <item>
-                <title>Breaking: FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-flowshard-breaking-serialization-bottlenecks-in-gpu-grap-110849.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-flowshard-breaking-serialization-bottlenecks-in-gpu-grap-110849.html</guid>
-                <description>Sources indicate that arXiv:2612.28755v1 Announce Type: cross 
-Abstract: GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is often limited by stateful candidate management. Generated candidates must cl...</description>
-            </item>
-            <item>
-                <title>Industry News: DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-dic-decoupling-gpu-initiated-communication-from-rni-110558.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-dic-decoupling-gpu-initiated-communication-from-rni-110558.html</guid>
-                <description>arXiv:2612.28874v1 Announce Type: latest 
-Abstract: In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software paths use host proxy threads or GPU threads to build work-queue entries (WQEs) for a remote ...</description>
-            </item>
-            <item>
-                <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-110417.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-110417.html</guid>
-                <description>The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and Radeon hardware. Local in...</description>
-            </item>
-            <item>
-                <title>Breaking: What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-what-you-can-build-in-24-hours-with-small-language-model-110393.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-what-you-can-build-in-24-hours-with-small-language-model-110393.html</guid>
-                <description>Recent findings suggest that dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the ...</description>
-            </item>
-            <item>
-                <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-110389.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-110389.html</guid>
-                <description>Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on every test set of the Open...</description>
-            </item>
-            <item>
-                <title>Industry News: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/industry-news-arabic-asr-with-nvidia-nemotron-35-transcribe-why-t-110365.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/industry-news-arabic-asr-with-nvidia-nemotron-35-transcribe-why-t-110365.html</guid>
-                <description>If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? In a recent development, for Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 1...</description>
-            </item>
-            <item>
-                <title>Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-china-chip-optimi-110243.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-china-chip-optimi-110243.html</guid>
-                <description>Here’s what happened in crypto today → Read original article...</description>
-            </item>
-            <item>
-                <title>Breaking: Best Laptop Deals (2026): 5 Winners I’ve Tested Myself</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/breaking-best-laptop-deals-2026-5-winners-ive-tested-myself-110190.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/breaking-best-laptop-deals-2026-5-winners-ive-tested-myself-110190.html</guid>
-                <description>Sources indicate that laptops have gotten very expensive lately. That's true of a lot of tech right now, but with memory prices where they're at, computers have been particularly affected. That's why monitoring deals has never been more notable if you're shopping for a fresh lapt...</description>
-            </item>
-            <item>
-                <title>Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fau-110154.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fau-110154.html</guid>
-                <description>Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning, and he followed a familiar playbook: deny, deflect, and distract. Lutnick, a former Wall Street executive, repeatedly laid the blame for the metastas...</description>
-            </item>
-            <item>
-                <title>Latest Update: Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/latest-update-bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-chi-110133.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/latest-update-bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-chi-110133.html</guid>
-                <description>Here’s what happened in crypto today → Read original article...</description>
-            </item>
-            <item>
-                <title>Nvidia’s board told to testify publicly about chip smuggling next year</title>
-                <link>https://railfansday.github.io/artikelsemua70/artikel/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next--110125.html</link>
-                <guid>https://railfansday.github.io/artikelsemua70/artikel/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next--110125.html</guid>
-                <description>Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the manufacturer’s advanced AI chips were smuggled into China. Senator Tim Scott, the Republican chair of the Senate Banking Committee, and Senator Elizabeth Warren, the Democratic r...</description>
             </item>
 </channel>
 </rss>
